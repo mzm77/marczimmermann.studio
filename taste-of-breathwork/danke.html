@@ -50,10 +50,12 @@ h2,ol li span{font-family:QC,Georgia,serif;font-weight:700}
 
   <h2>In deinen Kalender eintragen</h2>
   <div class="cal">
-    <a class="btn" href="kalender/taste-of-breathwork-2026-10-24.ics" download>Sa, 24. Oktober</a>
-    <a class="btn" href="kalender/taste-of-breathwork-2026-11-15.ics" download>So, 15. November</a>
-    <a class="btn" href="kalender/taste-of-breathwork-2026-12-05.ics" download>Sa, 5. Dezember</a>
+    <a class="btn" href="kalender/taste-of-breathwork-2026-12-05.ics" data-date="2026-12-05" download>Sa, 5. Dezember</a>
+    <a class="btn" href="kalender/taste-of-breathwork-2027-01-09.ics" data-date="2027-01-09" download>Sa, 9. Januar</a>
+    <a class="btn" href="kalender/taste-of-breathwork-2027-02-13.ics" data-date="2027-02-13" download>Sa, 13. Februar</a>
+    <a class="btn" href="kalender/taste-of-breathwork-2027-03-20.ics" data-date="2027-03-20" download>Sa, 20. März</a>
   </div>
+  <script>document.querySelectorAll(".cal [data-date]").forEach(function(a){if(new Date(a.dataset.date+"T18:00")<new Date())a.remove()})</script>
 
   <h2>Was du mitbringst</h2>
   <p class="lead">Bequeme Kleidung, warme Socken, eine Flasche Wasser und einen nicht ganz vollen Bauch. Die letzte größere Mahlzeit gern zwei bis drei Stunden vorher. Matte, Kissen, Decke, Augenmaske und Tee liegen für dich bereit.</p>

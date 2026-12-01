@@ -1,0 +1,11 @@
+TASTE OF BREATHWORK – UPLOAD AUF HOSTINGER
+
+1. In Hostinger den Dateimanager öffnen und in public_html gehen.
+2. Den Inhalt dieser ZIP-Datei hochladen und entpacken. Vorhandene Dateien überschreiben.
+3. Die Seite tasteofbreathwork.de neu laden (bei Bedarf im Hostinger-Panel den Cache leeren).
+
+TERMINE ÄNDERN
+In index.html nach TERMINE-START suchen. Pro Termin ein <li>-Block.
+"Nächster Termin" setzt die Seite selbst, auch in Menü, Leiste unten und Schlusskarte.
+Vergangene Termine blendet sie automatisch aus.
+Zusätzlich im JSON-LD oben ("@type": "Event") und in taste-of-breathwork.md anpassen.

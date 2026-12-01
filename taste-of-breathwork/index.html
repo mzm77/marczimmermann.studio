@@ -2774,6 +2774,9 @@ footer a{display:inline-block;padding:11px 0}
 /* Bühne: Akzent läuft im Satz mit, nicht als eigene Zeile */
 .hero h1 .h1p .serif{display:inline!important}
 
+.offer .tp-list .tp-empty{padding:28px 0;font-size:var(--lead);color:#E6E6EE}
+.offer .tp-list .tp-empty a{color:#D9C8FA}
+
 /* Ohne Skripte (z. B. Datei-Vorschau): fertige Zustände statt grauer Schrift */
 html:not(.js) .qa,html.static .qa{height:auto!important;margin-top:var(--sec-s)!important}
 html:not(.js) .qa-pin,html.static .qa-pin{position:static!important;height:auto!important}
@@ -3252,6 +3255,14 @@ html:not(.js) .shift-card,html.static .shift-card{--sp:1}
     if (d && mb) mb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"long"}) + ", 15 Uhr";
     var fm = document.querySelector(".final .meta");
     if (d && fm) fm.innerHTML = "<b>Taste of Breathwork</b>, nächster Termin: " + d.toLocaleDateString("de-DE", {weekday:"long", day:"numeric", month:"long"}) + ", 15 Uhr";
+  }
+  else {
+    /* alle Termine vorbei: nichts Veraltetes zeigen */
+    var ul = document.querySelector(".dates");
+    if (ul){ var li = document.createElement("li"); li.className = "tp-empty"; li.innerHTML = 'Neue Termine folgen bald. <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">Frag gern per WhatsApp nach.</a>'; ul.appendChild(li); }
+    var sb2 = document.querySelector("#sticky .info b"); if (sb2) sb2.textContent = "Neue Termine folgen bald";
+    var mb2 = document.querySelector(".m-next b"); if (mb2) mb2.textContent = "folgen bald";
+    var fm2 = document.querySelector(".final .meta"); if (fm2) fm2.innerHTML = "<b>Taste of Breathwork</b>, neue Termine folgen bald.";
   }
 })();
 
