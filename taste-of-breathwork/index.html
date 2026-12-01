@@ -5,7 +5,7 @@
 <!-- Besucherstatistik (datenschutzfreundlich): nach Anmeldung bei plausible.io die folgende Zeile einkommentieren
 <script defer data-domain="tasteofbreathwork.de" src="https://plausible.io/js/script.js"></script>
 -->
-<script>document.documentElement.className+=" js"</script>
+<script>document.documentElement.className+=" js";addEventListener("load",function(){setTimeout(function(){var d=document.documentElement;if(!window.__tob){d.classList.remove("js");d.classList.add("static")}else if(window.self!==window.top&&innerHeight>2.5*(screen.height||900)){d.classList.add("static")}},60)})</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Breathwork Hamburg für Einsteiger | Taste of Breathwork</title>
 <meta name="description" content="Breathwork für Einsteiger und Anfänger in Hamburg-Ottensen: Taste of Breathwork ist deine erste geführte Breathwork-Session. Offline, kleine Gruppe, ohne Vorerfahrung, 49 €.">
@@ -26,9 +26,9 @@
 
 <!--
   PFLEGE-HINWEIS
-  - Termine stehen an drei Stellen: im Hero (NAECHSTER-TERMIN), in der Terminliste
-    (TERMINE-START) und im JSON-LD unten ("@type": "Event"). Dazu in taste-of-breathwork.md.
-    Vergangene Termine blendet die Seite automatisch aus.
+  - Termine stehen an zwei Stellen: in der Terminliste (TERMINE-START) und im JSON-LD
+    unten ("@type": "Event"). Menü, Leiste unten und Schlusskarte übernehmen den nächsten
+    Termin automatisch. Vergangene Termine blendet die Seite automatisch aus.
   - Stellen in [eckigen Klammern] musst du noch füllen (im Browser gestrichelt umrandet).
   - Alle Inhalte stehen bewusst fest im HTML: KI-Suchmaschinen lesen kein JavaScript.
 -->
@@ -90,88 +90,6 @@
       "@type": "Event",
       "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
       "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
-      "startDate": "2026-10-24T15:00:00+02:00",
-      "endDate": "2026-10-24T17:30:00+02:00",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "inLanguage": "de",
-      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
-      "location": {
-        "@type": "Place",
-        "name": "Breathwork Studio Hamburg, Alte Druckerei",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Alte Druckerei",
-          "addressLocality": "Hamburg",
-          "postalCode": "22765",
-          "addressCountry": "DE"
-        }
-      },
-      "organizer": {
-        "@id": "https://breathworkstudio-hamburg.de/#studio"
-      },
-      "performer": {
-        "@id": "https://breathworkstudio-hamburg.de/#marc"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "49",
-        "priceCurrency": "EUR",
-        "availability": "https://schema.org/InStock",
-        "url": "https://book.stripe.com/9B63cvfHO4tE4FN1nj7EQ0E",
-        "validFrom": "2026-10-01T00:00:00+02:00"
-      },
-      "audience": {
-        "@type": "PeopleAudience",
-        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
-      },
-      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
-    },
-    {
-      "@type": "Event",
-      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
-      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
-      "startDate": "2026-11-15T15:00:00+01:00",
-      "endDate": "2026-11-15T17:30:00+01:00",
-      "eventStatus": "https://schema.org/EventScheduled",
-      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-      "inLanguage": "de",
-      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
-      "location": {
-        "@type": "Place",
-        "name": "Breathwork Studio Hamburg, Alte Druckerei",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Alte Druckerei",
-          "addressLocality": "Hamburg",
-          "postalCode": "22765",
-          "addressCountry": "DE"
-        }
-      },
-      "organizer": {
-        "@id": "https://breathworkstudio-hamburg.de/#studio"
-      },
-      "performer": {
-        "@id": "https://breathworkstudio-hamburg.de/#marc"
-      },
-      "offers": {
-        "@type": "Offer",
-        "price": "49",
-        "priceCurrency": "EUR",
-        "availability": "https://schema.org/InStock",
-        "url": "https://book.stripe.com/aFa6oHanugcm7RZ3vr7EQ0u",
-        "validFrom": "2026-10-01T00:00:00+02:00"
-      },
-      "audience": {
-        "@type": "PeopleAudience",
-        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
-      },
-      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
-    },
-    {
-      "@type": "Event",
-      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
-      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
       "startDate": "2026-12-05T15:00:00+01:00",
       "endDate": "2026-12-05T17:30:00+01:00",
       "eventStatus": "https://schema.org/EventScheduled",
@@ -201,7 +119,130 @@
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock",
         "url": "https://book.stripe.com/00weVd7bi6BM5JR5Dz7EQ0v",
-        "validFrom": "2026-10-01T00:00:00+02:00"
+        "validFrom": "2026-12-01T00:00:00+01:00"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
+      },
+      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
+    },
+    {
+      "@type": "Event",
+      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
+      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
+      "startDate": "2027-01-09T15:00:00+01:00",
+      "endDate": "2027-01-09T17:30:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "de",
+      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Breathwork Studio Hamburg, Alte Druckerei",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Alte Druckerei",
+          "addressLocality": "Hamburg",
+          "postalCode": "22765",
+          "addressCountry": "DE"
+        }
+      },
+      "organizer": {
+        "@id": "https://breathworkstudio-hamburg.de/#studio"
+      },
+      "performer": {
+        "@id": "https://breathworkstudio-hamburg.de/#marc"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "49",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://book.stripe.com/9B614n0MUe4eegn3vr7EQ0G",
+        "validFrom": "2026-12-01T00:00:00+01:00"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
+      },
+      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
+    },
+    {
+      "@type": "Event",
+      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
+      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
+      "startDate": "2027-02-13T15:00:00+01:00",
+      "endDate": "2027-02-13T17:30:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "de",
+      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Breathwork Studio Hamburg, Alte Druckerei",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Alte Druckerei",
+          "addressLocality": "Hamburg",
+          "postalCode": "22765",
+          "addressCountry": "DE"
+        }
+      },
+      "organizer": {
+        "@id": "https://breathworkstudio-hamburg.de/#studio"
+      },
+      "performer": {
+        "@id": "https://breathworkstudio-hamburg.de/#marc"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "49",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://book.stripe.com/5kQ6oHfHO2lwc8f3vr7EQ0I",
+        "validFrom": "2026-12-01T00:00:00+01:00"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
+      },
+      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
+    },
+    {
+      "@type": "Event",
+      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
+      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
+      "startDate": "2027-03-20T15:00:00+01:00",
+      "endDate": "2027-03-20T17:30:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "de",
+      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Breathwork Studio Hamburg, Alte Druckerei",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Alte Druckerei",
+          "addressLocality": "Hamburg",
+          "postalCode": "22765",
+          "addressCountry": "DE"
+        }
+      },
+      "organizer": {
+        "@id": "https://breathworkstudio-hamburg.de/#studio"
+      },
+      "performer": {
+        "@id": "https://breathworkstudio-hamburg.de/#marc"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "49",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://book.stripe.com/8x2dR9dzGaS2fkr9TP7EQ0K",
+        "validFrom": "2026-12-01T00:00:00+01:00"
       },
       "audience": {
         "@type": "PeopleAudience",
@@ -214,15 +255,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Was ist Breathwork?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Breathwork ist bewusste Atemarbeit: Du atmest angeleitet und gezielt, um deinen Körper, dein Nervensystem und deine Gefühle direkt zu erfahren. Statt über Entspannung nachzudenken, erlebst du sie über den Atem."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Ist Breathwork für Anfänger geeignet?",
+          "name": "Brauche ich Vorerfahrung? Ist das für Anfänger geeignet?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ja. Taste of Breathwork ist genau dafür gemacht: Breathwork für Einsteiger und Anfänger, die es noch nie ausprobiert haben. Du brauchst keine Vorerfahrung, keine Technik und kein Wissen. Alles, was du brauchst, erkläre ich dir vor Ort, und du bestimmst jederzeit selbst dein Tempo."
@@ -234,38 +267,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Beim verbundenen Atmen, auch Conscious Connected Breathwork genannt, atmest du ohne Pause zwischen Ein- und Ausatmung, etwas tiefer als gewohnt. Nach einigen Minuten verändert sich die Wahrnehmung im Körper. Viele erleben dabei tiefe Ruhe, Wärme oder Emotionen, die sich lösen."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wo kann ich in Hamburg Breathwork machen?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Im Breathwork Studio Hamburg in der Alten Druckerei in Hamburg-Ottensen, gut erreichbar ab Bahnhof Altona. Für den Einstieg gibt es Taste of Breathwork: eine Breathwork-Session für Einsteiger und Anfänger: 90 bis 120 Minuten, davon etwa 45 Minuten aktive Atemerfahrung, offline in kleiner Gruppe, 49 Euro."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Wie lange dauert die Session?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Die Session dauert 90 bis 120 Minuten, die aktive Atemerfahrung davon etwa 45 Minuten. Plane insgesamt 15 bis 17:30 Uhr ein: mit Einführung, Ausklang, Sharing und Puffer, damit niemand in Zeitnot kommt."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Was, wenn ich es falsch mache?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Kannst du nicht. Ich leite dich Schritt für Schritt an und bin während der ganzen Atemreise im Raum. Wenn dein Atem einen Impuls braucht, bekommst du ihn, leise und nur für dich."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Was, wenn bei mir nichts passiert?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Dann passiert eben das. Es gibt kein Ergebnis, das du erreichen musst. Manche erleben große Wellen, andere eine tiefe Ruhe. Beides ist richtig."
           }
         },
         {
@@ -282,14 +283,6 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ja. Bitte sprich mich vorher an, wenn du schwanger bist, Epilepsie, Herz-Kreislauf-Erkrankungen, Bluthochdruck, ein Glaukom oder eine Netzhautablösung hast, schon einmal eine Psychose oder bipolare Störung hattest, eine diagnostizierte Traumafolgestörung hast oder Psychopharmaka nimmst. Das heißt nicht automatisch Nein. Es heißt, dass wir kurz sprechen, damit es für dich sicher ist: moin@breathworkstudio-hamburg.de."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Gibt es Taste of Breathwork auch online?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Unsere transformativen Atemsessions finden bewusst offline statt, mit echten Menschen in einem echten Raum. Einsteigerformate wie Taste of Breathwork kann es künftig zusätzlich online geben. Wer beim Termin vor Ort dabei war, erfährt als Erstes davon."
           }
         }
       ]
@@ -652,7 +645,7 @@ footer .legal{display:flex;gap:24px;flex-wrap:wrap}
 .sticky .info b{display:block;font-size:15px;color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sticky .pill{min-height:46px;padding:0 20px;font-size:15px;flex:none}
 @media (min-width:960px){.sticky{display:none}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){html{scroll-behavior:auto}}
 
 /* Kapitel und Blöcke */
 section.chapter{margin-top:0}
@@ -757,13 +750,13 @@ ul.nlist,ul.plist,ol.lsteps,ul.tags{list-style:none;padding:0}
 .breath{position:absolute;top:16px;left:16px;display:inline-flex;align-items:center;gap:10px;padding:8px 14px 8px 10px;border-radius:999px;background:rgba(255,255,255,.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);font-size:13.5px;font-weight:500;color:var(--ink)}
 .breath i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#B99CF0 70%);transform:scale(.6)}
 .bt{min-width:68px}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .hero .pic img{animation:inhale 10s ease-in-out infinite}
   .breath i{animation:dot 10s ease-in-out infinite}
 }
 @keyframes inhale{0%,100%{transform:scale(1)}40%{transform:scale(1.045)}}
 @keyframes dot{0%,100%{transform:scale(.55)}40%{transform:scale(1.15)}}
-@media (prefers-reduced-motion:reduce){.breath{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.breath{display:none}}
 /* Preiskarte: Lichtschein folgt der Maus */
 .box{position:relative;overflow:hidden}
 .box:before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(185,156,240,.20),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
@@ -825,7 +818,7 @@ summary:hover{color:var(--accent)}
 html.js .rv,html.js .rv-group > *{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 html.js .rv-group > *{transition-delay:calc(var(--i,0) * 90ms)}
 html.js .rv.in,html.js .rv-group.in > *{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html.js .rv,html.js .rv-group > *{transform:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){html.js .rv,html.js .rv-group > *{transform:none}}
 
 /* ===== Runde 9: Vergleich, Parallax, Fading, Microinteractions ===== */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -847,7 +840,7 @@ html.js .rv.in,html.js .rv-group.in > *{opacity:1;transform:none}
 .ic.x circle{fill:#FBECEB;stroke:none}.ic.x path{stroke:#C9534C}
 .ic.ok circle{fill:#2E9E6B;stroke:none}.ic.ok path{stroke:#fff;stroke-width:2.4}
 @media (max-width:640px){.cmp th{padding:12px 10px 8px}.cmp td{padding:12px 10px}.cmp td:first-child{font-size:14px}.cmp td:last-child{font-size:15px}.cell{gap:8px;align-items:flex-start}.ic{width:22px;height:22px}.cmp .hd{font-size:12px;padding:5px 9px}}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   html.js .compare.rv-group > table{opacity:1;transform:none}
   html.js .compare tbody tr{opacity:0;transform:translateX(-10px);transition:opacity .5s ease,transform .5s ease}
   html.js .compare.in tbody tr{opacity:1;transform:none}
@@ -858,7 +851,7 @@ html.js .rv.in,html.js .rv-group.in > *{opacity:1;transform:none}
   html.js .compare.in .ic.ok circle{transform:scale(1)}
 }
 /* Seitenaufbau im Einstieg */
-@media (prefers-reduced-motion:no-preference){
+@media all{
   html.js [data-in]{opacity:0;transform:translateY(16px);animation:enter .9s cubic-bezier(.2,.7,.2,1) forwards}
   html.js [data-in="1"]{animation-delay:.08s}html.js [data-in="2"]{animation-delay:.18s}html.js [data-in="3"]{animation-delay:.3s}html.js [data-in="4"]{animation-delay:.42s}html.js [data-in="5"]{animation-delay:.54s}html.js [data-in="6"]{animation-delay:.66s}
 }
@@ -895,7 +888,7 @@ body{background:#fff;isolation:isolate}
 
 .stats li{transition:transform .3s ease}
 .stats li:hover{transform:translateY(-3px)}
-@media (prefers-reduced-motion:reduce){.orbs{display:none}.pill:after{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.orbs{display:none}.pill:after{display:none}}
 
 /* ===== Runde 10: Scroll-gesteuerte Animationen direkt in CSS (ohne JavaScript) ===== */
 @supports (animation-timeline: view()){
@@ -931,7 +924,7 @@ body{background:#fff;isolation:isolate}
   .stats li{animation:fio linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
 }
 /* Bei "Bewegung reduzieren": nur weiche Überblendung, kein Schieben, kein Parallax */
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (max-width:0px){
   @supports (animation-timeline: view()){
     .rv,.rv-group > *,.fio,.stats li{animation-name:fadeOnly}
     @keyframes fadeOnly{0%{opacity:0}24%{opacity:1}80%{opacity:1}100%{opacity:.3}}
@@ -954,7 +947,7 @@ body{background:#fff;isolation:isolate}
 .orbs .o4{width:50vw;height:50vw;max-width:640px;max-height:640px;right:-12vw;top:340vh}
 .orbs .o4 i{background:radial-gradient(circle at 50% 50%,#FFE0CF,#FBE4EE 60%,transparent 72%)}
 @media (max-width:760px){.orbs i{filter:blur(50px);opacity:.5}}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .orbs .o1 i{animation:float1 14s ease-in-out infinite}
   .orbs .o2 i{animation:float2 17s ease-in-out infinite}
   .orbs .o3 i{animation:float1 19s ease-in-out infinite reverse}
@@ -986,7 +979,7 @@ body{background:#fff;isolation:isolate}
   @keyframes orbC{to{transform:translate3d(30vw,-220vh,0) scale(1.3)}}
   @keyframes orbD{to{transform:translate3d(-35vw,-260vh,0) scale(.85)}}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (max-width:0px){
   @supports (animation-timeline: view()){
     .rv,.rv-group > *,.fio,.stats li,h2.rv,.zoom{animation-name:fadeIn2}
     @keyframes fadeIn2{from{opacity:0}to{opacity:1}}
@@ -1036,7 +1029,7 @@ body{background:#fff;isolation:isolate}
   radial-gradient(42vmax 42vmax at 70% 80%,rgba(150,205,255,.40),transparent 60%),
   radial-gradient(36vmax 36vmax at 25% 80%,rgba(160,235,205,.40),transparent 60%);
   filter:blur(40px) saturate(1.1)}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .aura span{animation:auraSpin 28s linear infinite,auraHue 16s ease-in-out infinite alternate}
   .orbs .o1 i{animation-duration:9s}.orbs .o2 i{animation-duration:11s}.orbs .o3 i{animation-duration:12s}.orbs .o4 i{animation-duration:10s}
 }
@@ -1046,7 +1039,7 @@ body{background:#fff;isolation:isolate}
 @keyframes float2{0%,100%{transform:translate(0,0) scale(1.05)}33%{transform:translate(-11vw,7vh) scale(.88)}66%{transform:translate(8vw,-5vh) scale(1.18)}}
 .orbs i{opacity:.7}
 @media (max-width:760px){.aura{opacity:.45}}
-@media (prefers-reduced-motion:reduce){.aura span{animation:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.aura span{animation:none}}
 
 /* ===== Runde 13: ruhiger Hintergrund, nur Parallax und Einblenden ===== */
 .aura,.orbs{display:none!important}
@@ -1064,7 +1057,7 @@ body{background:#fff;isolation:isolate}
 }
 /* Bühnenbild scrollt langsamer mit (Parallax im Rahmen) */
 .hero .pic img{position:absolute;left:0;top:-20%;width:100%;height:140%;object-position:50% 55%}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   @supports (animation-timeline: scroll()){
     .hero .pic img{animation:inhale 10s ease-in-out infinite,heroPar linear both;animation-timeline:auto,scroll(root);animation-range:normal,0 100vh}
   }
@@ -1078,7 +1071,7 @@ body{background:#fff;isolation:isolate}
 .rail .fill{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,#C59BF2,var(--accent) 55%,#5B2FB0);transform-origin:top;transform:scaleY(var(--p))}
 .rail .head{position:absolute;left:50%;top:calc(var(--p) * 100%);width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--accent);border:5px solid #fff;box-shadow:0 0 0 2px var(--accent),0 6px 18px rgba(122,75,201,.45);z-index:2}
 .rail .head:after{content:"";position:absolute;inset:-9px;border-radius:50%;border:2px solid rgba(122,75,201,.5)}
-@media (prefers-reduced-motion:no-preference){.rail .head:after{animation:ping 1.8s ease-out infinite}}
+@media all{.rail .head:after{animation:ping 1.8s ease-out infinite}}
 @keyframes ping{from{transform:scale(.6);opacity:1}to{transform:scale(1.6);opacity:0}}
 @media (max-width:560px){.rail{left:11.5px}}
 @supports (animation-timeline: view()){
@@ -1115,7 +1108,7 @@ body{background:#fff;isolation:isolate}
 .lava .l3{left:10vw;bottom:-35vmax;background:radial-gradient(closest-side,rgba(150,225,200,.6),rgba(150,225,200,0))}
 .lava .l4{right:-10vmax;bottom:-30vmax;background:radial-gradient(closest-side,rgba(255,200,170,.55),rgba(255,200,170,0))}
 .lava .l5{left:25vw;top:20vh;width:50vmax;height:50vmax;background:radial-gradient(closest-side,rgba(160,190,255,.45),rgba(160,190,255,0))}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .lava .l1{animation:lv1 19s ease-in-out infinite alternate}
   .lava .l2{animation:lv2 23s ease-in-out infinite alternate}
   .lava .l3{animation:lv3 17s ease-in-out infinite alternate}
@@ -1157,13 +1150,13 @@ body{background:#fff;isolation:isolate}
 }
 /* Titel schimmert sanft */
 .hero h1 .serif{background:linear-gradient(100deg,#6A3BBE 0%,#B14E9C 30%,#7A4BC9 55%,#5B2FB0 80%,#6A3BBE 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
-@media (prefers-reduced-motion:no-preference){.hero h1 .serif{animation:sheen 7s ease-in-out infinite alternate}}
+@media all{.hero h1 .serif{animation:sheen 7s ease-in-out infinite alternate}}
 @keyframes sheen{from{background-position:0% 50%}to{background-position:100% 50%}}
 /* Laufband */
 .ribbon{margin-top:clamp(56px,8vw,104px);overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .ribbon .track{display:flex;align-items:center;gap:clamp(22px,3vw,40px);width:max-content;font-family:S,Georgia,serif;font-style:italic;font-size:clamp(34px,5vw,68px);line-height:1.2;color:var(--ink);white-space:nowrap}
 .ribbon svg{width:12px;height:12px;fill:var(--accent);flex:none}
-@media (prefers-reduced-motion:no-preference){.ribbon .track{animation:marquee 38s linear infinite}}
+@media all{.ribbon .track{animation:marquee 38s linear infinite}}
 @keyframes marquee{to{transform:translateX(-50%)}}
 /* Lichtpunkt auf Karten unter dem Zeiger */
 .spot{background-image:radial-gradient(260px circle at var(--mx,-999px) var(--my,-999px),rgba(122,75,201,.11),transparent 70%)}
@@ -1212,7 +1205,7 @@ main p a:not(.pill):hover{color:var(--accent);background-size:100% 2px}
 .tlw.snap .tl:before{transition:background .3s,border-color .3s,transform .45s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
 .tlw.snap .tl.on:before{transition-delay:.45s}
 .tlw.snap .tl{transition:box-shadow .4s ease .35s,transform .3s ease}
-@media (prefers-reduced-motion:reduce){.tlw.snap .rail .fill,.tlw.snap .rail .head{transition-duration:.01s}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.tlw.snap .rail .fill,.tlw.snap .rail .head{transition-duration:.01s}}
 
 /* ===== Runde 16 ===== */
 /* Ablauf: ruhige Linie, feste Punkte, keine Fortschrittslogik */
@@ -1243,7 +1236,7 @@ main p a:not(.pill):hover{color:var(--accent);background-size:100% 2px}
   .wr .w{animation:litW linear both;animation-timeline:--wr;animation-range:entry calc(10% + var(--w) / var(--n) * 60%) contain calc(2% + var(--w) / var(--n) * 8%)}
   @keyframes litW{from{color:var(--from)}to{color:var(--to)}}
 }
-@media (prefers-reduced-motion:reduce){.wr .w{animation:none;color:var(--to)}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.wr .w{animation:none;color:var(--to)}}
 
 /* ===== Runde 17 ===== */
 /* Ablauf: Nummer vor dem Kasten, ohne Linie und Kreise */
@@ -1264,7 +1257,7 @@ main p a:not(.pill):hover{color:var(--accent);background-size:100% 2px}
   html.js .fio{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
   html.js .fio.in{opacity:1;transform:none}
 }
-@media (prefers-reduced-motion:reduce){
+@media (prefers-reduced-motion:reduce) and (max-width:0px){
   @supports (animation-timeline: view()){.rv,.rv-group > *,.fio,.stats li,h2.rv,.timeline.status .tl.fio{animation-name:fadeIn2}}
   html.js .fio{transform:none}
 }
@@ -1321,7 +1314,7 @@ summary:active{transform:scale(.99)}
   @keyframes ornDot{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
   .orn circle{transform-box:fill-box;transform-origin:center}
 }
-@media (prefers-reduced-motion:reduce){.orn path,.orn circle{animation:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.orn path,.orn circle{animation:none}}
 /* Zitat baut sich auf wie die große Aussage */
 .quote.wr .acc .w{--to:var(--accent)}
 /* Angebot: Liste und Bild, darunter die Buchungsbox */
@@ -1364,7 +1357,7 @@ main.wrap{position:relative}
   .pxi.clipr img{animation:par linear both,imgIn linear both;animation-timeline:view(),view();animation-range:cover 0% cover 100%,cover 0% cover 50%}
   @keyframes imgIn{from{scale:1.18}to{scale:1}}
 }
-@media (prefers-reduced-motion:reduce){.clipr,.clipr img{animation:none;clip-path:none;scale:1}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.clipr,.clipr img{animation:none;clip-path:none;scale:1}}
 /* Ablauf: Karten stapeln sich beim Scrollen */
 .tlw .timeline.status{--np:0px;padding-left:0;display:block}
 .timeline.status .tl{position:sticky;top:calc(96px + var(--k) * 16px);min-height:clamp(200px,24vw,260px);margin-bottom:clamp(90px,16vh,160px);padding:clamp(26px,3vw,40px) clamp(26px,3vw,44px) clamp(26px,3vw,40px) clamp(110px,13vw,190px);border-radius:28px;border:1px solid rgba(11,11,15,.07);box-shadow:0 -12px 34px rgba(11,11,15,.06);transform-origin:50% 0;animation:none}
@@ -1390,7 +1383,7 @@ main.wrap{position:relative}
   .timeline.status .tl:nth-child(4){animation-timeline:--s4}.timeline.status .tl:nth-child(5){animation-timeline:--s5}.timeline.status .tl:nth-child(6){animation-timeline:--s6}
   @keyframes cardBack{from{transform:none}to{transform:scale(.93)}}
 }
-@media (prefers-reduced-motion:reduce){.timeline.status .tl{animation:none!important}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.timeline.status .tl{animation:none!important}}
 /* Schalter Anspannung / Balance */
 .switch{display:flex;align-items:center;justify-content:center;gap:16px;margin:clamp(36px,5vw,64px) auto 0;font-size:clamp(18px,1.8vw,22px);font-weight:500;letter-spacing:-.02em}
 .sw-t{position:relative;width:88px;height:48px;border-radius:999px;background:#E4E0EC;box-shadow:inset 0 2px 6px rgba(11,11,15,.08);flex:none}
@@ -1452,7 +1445,7 @@ main.wrap{position:relative}
 }
 html:not(.js) .bgline path{stroke-dashoffset:0}
 @supports (animation-timeline: view()){html:not(.js) .bgline path{stroke-dashoffset:1}}
-@media (prefers-reduced-motion:reduce){.bgline path{animation:none;stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline path{animation:none;stroke-dashoffset:0}}
 .foryou .quote{margin-top:clamp(36px,5vw,60px)}
 
 /* ===== Runde 21 ===== */
@@ -1464,7 +1457,7 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
   .bgline{animation:bgMask linear both;animation-timeline:--bgl;animation-range:cover 40vh cover calc(100% - 60vh)}
   @keyframes bgMask{from{-webkit-mask-size:100% 0%;mask-size:100% 0%}to{-webkit-mask-size:100% 100%;mask-size:100% 100%}}
 }
-@media (prefers-reduced-motion:reduce){.bgline{animation:none;-webkit-mask-size:100% 100%!important;mask-size:100% 100%!important}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline{animation:none;-webkit-mask-size:100% 100%!important;mask-size:100% 100%!important}}
 /* Vorher / Nachher mit Schalter */
 .flip{margin-top:clamp(32px,4vw,56px);border-radius:32px;background:rgba(255,255,255,.86);border:1px solid rgba(11,11,15,.08);padding:clamp(26px,4vw,56px);transition:background .6s ease,box-shadow .6s ease}
 .flip:has(.flip-in:checked){background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(238,247,242,.95) 55%,rgba(243,236,252,.95));box-shadow:0 30px 70px rgba(122,75,201,.12)}
@@ -1494,7 +1487,7 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
 .flip:has(.flip-in:checked) .fn{opacity:1;transform:none}
 .flip-rows .ic.ok path{stroke-dashoffset:0}
 @media (max-width:640px){.flip-rows li{grid-template-columns:1fr;gap:10px}.flip-rows .fn{transform:translateY(-8px)}.fl-l.b{max-width:7.5em;line-height:1.15}}
-@media (prefers-reduced-motion:reduce){.flip-rows .fn,.flip-rows .fv .tx,.fl-k{transition-duration:.01s}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.flip-rows .fn,.flip-rows .fv .tx,.fl-k{transition-duration:.01s}}
 /* Bild über volle Breite: öffnet sich aus einer Karte heraus */
 .band{position:relative;margin:clamp(72px,10vw,136px) 0 0;width:100vw;margin-left:calc(50% - 50vw);height:clamp(420px,82vh,820px);overflow:clip}
 .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
@@ -1508,7 +1501,7 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
   .band figcaption{animation:capIn linear both;animation-timeline:view();animation-range:cover 8% cover 28%}
   @keyframes capIn{from{opacity:0;translate:0 40px}to{opacity:1;translate:none}}
 }
-@media (prefers-reduced-motion:reduce){.band,.band img,.band figcaption{animation:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.band,.band img,.band figcaption{animation:none}}
 /* Stärkerer Bild-Reveal */
 @supports (animation-timeline: view()){
   @keyframes clipIn{from{clip-path:inset(14% 12% round 64px)}to{clip-path:inset(0 0 round 24px)}}
@@ -1521,7 +1514,7 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
 .roll > span{display:block;position:relative;white-space:nowrap;transition:transform .5s cubic-bezier(.65,0,.25,1)}
 .roll > span::after{content:attr(data-t);position:absolute;left:0;top:100%;white-space:nowrap}
 @media (hover:hover){a:hover .roll > span{transform:translateY(-100%)}}
-@media (prefers-reduced-motion:reduce){.roll > span{transition:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.roll > span{transition:none}}
 .offer a:hover .roll > span{transform:none}
 
 .flip-rows .fv .tx{-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -1599,9 +1592,9 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
 .vrun{margin-top:clamp(28px,4vw,48px);overflow:hidden;margin-left:calc(var(--side) * -1);margin-right:calc(var(--side) * -1);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .vtrack{display:flex;gap:var(--gut);width:max-content;padding:4px 0}
 .vtrack .vcard{flex:0 0 clamp(290px,30vw,400px);background:rgba(255,255,255,.85);border:1px solid var(--line)}
-@media (prefers-reduced-motion:no-preference){.vtrack{animation:vmarquee 48s linear infinite}.vrun:hover .vtrack{animation-play-state:paused}}
+@media all{.vtrack{animation:vmarquee 48s linear infinite}.vrun:hover .vtrack{animation-play-state:paused}}
 @keyframes vmarquee{to{transform:translateX(calc(-100% / 3))}}
-@media (prefers-reduced-motion:reduce){.vrun{overflow-x:auto}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.vrun{overflow-x:auto}}
 
 /* ===== Runde 23 ===== */
 /* Positionierung: Inhalt mittig, oben und unten gleich viel Luft */
@@ -1620,7 +1613,7 @@ html.js .bgline{-webkit-mask-size:100% 0%;mask-size:100% 0%}
 .cc-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .cc-pic img:first-child{position:relative}
 .cc-pic .xf{opacity:0}
-@media (prefers-reduced-motion:no-preference){.cc-pic .xf{animation:xfade 24s ease-in-out infinite;animation-delay:calc(var(--d) + 4s)}}
+@media all{.cc-pic .xf{animation:xfade 24s ease-in-out infinite;animation-delay:calc(var(--d) + 4s)}}
 @keyframes xfade{0%{opacity:0}6%,25%{opacity:1}31%,100%{opacity:0}}
 
 /* ===== Runde 24: Abschnittsmarken deutlicher, zur Orientierung ===== */
@@ -1692,7 +1685,7 @@ main .eyebrow:not(.hero *){font-weight:700;font-size:clamp(16px,1.3vw,18px)}
 .br-t{grid-area:1/1;position:relative;z-index:1;text-align:center;font-size:clamp(30px,4.6vw,60px);line-height:1.15;color:var(--ink);opacity:0;max-width:16ch;padding:0 20px}
 .br-t span{display:block;margin-top:14px;font-size:clamp(16px,1.4vw,19px);line-height:1.5;color:var(--text);max-width:34ch;margin-left:auto;margin-right:auto}
 .br-t.t1{opacity:1}
-@media (prefers-reduced-motion:no-preference){.br-orb .o2{animation:orbSpin 18s linear infinite}}
+@media all{.br-orb .o2{animation:orbSpin 18s linear infinite}}
 @keyframes orbSpin{to{transform:rotate(360deg)}}
 @supports (animation-timeline: view()){
   .breathe{view-timeline-name:--br}
@@ -1706,7 +1699,7 @@ main .eyebrow:not(.hero *){font-weight:700;font-size:clamp(16px,1.3vw,18px)}
   @keyframes brT4{0%,53%{opacity:0}58%,78%{opacity:1}83%,100%{opacity:0}}
   @keyframes brT5{0%,81%{opacity:0}87%,100%{opacity:1}}
 }
-@media (prefers-reduced-motion:reduce){.breathe{height:auto}.br-stick{position:relative;height:auto;padding:80px 0;display:grid;gap:12px}.br-t{opacity:1!important;animation:none!important;grid-area:auto}.br-t.t2,.br-t.t3,.br-t.t4{font-size:clamp(22px,3vw,34px)}.br-orb{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.breathe{height:auto}.br-stick{position:relative;height:auto;padding:80px 0;display:grid;gap:12px}.br-t{opacity:1!important;animation:none!important;grid-area:auto}.br-t.t2,.br-t.t3,.br-t.t4{font-size:clamp(22px,3vw,34px)}.br-orb{display:none}}
 .hero h1 .h1p{letter-spacing:-.015em}
 h2,.words,.br-t{letter-spacing:-.015em}
 
@@ -1764,7 +1757,7 @@ h1 .serif,h2 .serif,.hero h1 .serif,.insight .strong .serif,.band.pos h2,.quote 
 @keyframes say1{0%,30%{opacity:1}34%,100%{opacity:0}}
 @keyframes say2{0%,32%{opacity:0}35%,48%{opacity:1}52%,100%{opacity:0}}
 @keyframes say3{0%,49%{opacity:0}53%,96%{opacity:1}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.atem-orb span{animation:none!important}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.atem-orb span{animation:none!important}}
 .stars a.n.g,.vrating a{text-decoration:none;background-image:none}
 .stars a.n.g:hover,.vrating a:hover{color:var(--accent)}
 
@@ -1802,7 +1795,7 @@ h1 .serif,h2 .serif,.hero h1 .serif,.insight .strong .serif,.band.pos h2,.quote 
 /* ===== Runde 29 ===== */
 /* Ruhigerer Hintergrund */
 .lava{opacity:.5!important}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .lava .l1{animation-duration:34s}.lava .l2{animation-duration:40s}.lava .l3{animation-duration:30s}.lava .l4{animation-duration:38s}.lava .l5{animation-duration:28s}
 }
 .bgline .core{opacity:.26}.bgline .glow{opacity:.07}
@@ -1916,7 +1909,7 @@ main p{max-width:72ch}
 /* Ende nach einer Minute */
 .atem-done{margin:18px auto 0;font-family:MW,Georgia,serif;font-weight:300;font-size:clamp(19px,1.6vw,24px);color:var(--ink);opacity:0;transform:translateY(8px);transition:opacity .8s ease,transform .8s ease;max-width:30ch}
 .atem.done .atem-done{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.atem-say .air b{animation:none!important}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.atem-say .air b{animation:none!important}}
 .atem-stage{margin-bottom:72px}
 .atem-in:checked ~ .atem-btn{top:calc(100% + 16px);bottom:auto;transform:translateX(-50%)}
 .atem-done{margin-top:0}
@@ -1943,7 +1936,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .atem-say .airflow path:nth-child(2){animation-delay:-.4s!important}.atem-say .airflow path:nth-child(3){animation-delay:-.75s!important}
 @keyframes flowLine{from{stroke-dashoffset:28}to{stroke-dashoffset:0}}
 .atem-say .ico-w{margin-bottom:34px}
-@media (prefers-reduced-motion:reduce){.atem-say .airflow path{animation:none!important}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.atem-say .airflow path{animation:none!important}}
 /* Aussage zum Atem: Position wie "Dein Körper weiß längst", etwas näher am Kreis */
 .blk.stmt-atem{margin-top:clamp(28px,5vw,72px)}
 /* Was dahinter steckt: nur die Punkte, rechts */
@@ -2090,7 +2083,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
   33.33%{transform:scale(1);animation-timing-function:ease-in-out}
   50%{transform:scale(1);animation-timing-function:cubic-bezier(.45,0,.4,1)}
   100%{transform:scale(.6)}}
-@media (prefers-reduced-motion:reduce){.atem-in:checked ~ .atem-say{animation:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.atem-in:checked ~ .atem-say{animation:none}}
 /* FAQ: offen ohne Einrücken, klar markiert */
 .faq details[open]{background:none!important;padding-left:0!important;padding-right:0!important;border-radius:0!important;border-top-color:var(--accent)!important}
 /* Sticky-Leiste unten: folgt der echten Unterkante */
@@ -2164,7 +2157,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .g2-orbs i:nth-child(2){right:-6%;top:-8%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(247,197,226,.4) 55%,rgba(247,197,226,0) 72%)}
 .g2-orbs i:nth-child(3){left:6%;bottom:-18%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.9),rgba(203,235,221,.45) 55%,rgba(203,235,221,0) 72%)}
 .g2-orbs i:nth-child(4){right:4%;bottom:-16%}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .g2-orbs i{animation:grBreath 12s ease-in-out infinite}
   .g2-orbs i:nth-child(2){animation-delay:-3s}.g2-orbs i:nth-child(3){animation-delay:-6s}.g2-orbs i:nth-child(4){animation-delay:-9s}
 }
@@ -2174,7 +2167,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .cc .gift2{position:relative;overflow:hidden;margin-top:clamp(22px,2.6vw,32px);padding:clamp(22px,2.6vw,30px);padding-right:clamp(110px,14vw,170px);border:0;border-radius:22px;background:linear-gradient(135deg,#F6F0FF,#FCEFF5)}
 .gift2 .gift-ico{position:absolute;right:clamp(10px,2vw,24px);top:50%;width:clamp(96px,11vw,140px);height:auto;transform:translateY(-50%) rotate(-8deg);fill:none;stroke:var(--accent);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.28}
 .gift2 .gift-ico rect{fill:rgba(255,255,255,.55)}
-@media (prefers-reduced-motion:no-preference){.gift2 .gift-ico{animation:giftFloat 6s ease-in-out infinite}.gift2 .gift-ico .bow{transform-origin:60px 36px;animation:bowSway 6s ease-in-out infinite}}
+@media all{.gift2 .gift-ico{animation:giftFloat 6s ease-in-out infinite}.gift2 .gift-ico .bow{transform-origin:60px 36px;animation:bowSway 6s ease-in-out infinite}}
 @keyframes giftFloat{0%,100%{transform:translateY(-50%) rotate(-8deg)}50%{transform:translateY(calc(-50% - 6px)) rotate(-5deg)}}
 @keyframes bowSway{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 .gift2 .gift-k{margin:0!important;font-family:QC,Georgia,serif;font-weight:700;font-size:14px!important;color:var(--accent)!important}
@@ -2199,7 +2192,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .room-glow{position:absolute;left:50%;top:50%;width:70%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%) scale(.9);background:radial-gradient(circle,rgba(255,255,255,.95),rgba(255,255,255,0) 65%);z-index:-1;pointer-events:none}
 .room-card > p{position:relative}
 @property --ra{syntax:"<angle>";inherits:false;initial-value:0deg}
-@media (prefers-reduced-motion:no-preference){
+@media all{
   .room-card:before{animation:roomRing 14s linear infinite}
   .room-glow{animation:roomBreath 12s ease-in-out infinite}
 }
@@ -2216,7 +2209,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .bgline .core{stroke-width:2.4!important;opacity:.7!important;filter:drop-shadow(0 0 4px rgba(240,168,210,.75)) drop-shadow(0 0 12px rgba(155,111,224,.5))}
 .bgline .shine{fill:none;stroke-width:3.2;stroke-linecap:round;vector-effect:non-scaling-stroke;opacity:.95;filter:drop-shadow(0 0 6px rgba(255,255,255,.95)) drop-shadow(0 0 16px rgba(240,168,210,.9))}
 @media (max-width:760px){.bgline .glow{display:block!important;stroke-width:12!important;opacity:.2!important;filter:none}.bgline .core{opacity:.55!important;filter:drop-shadow(0 0 4px rgba(240,168,210,.7))}.bgline .shine{filter:drop-shadow(0 0 5px rgba(255,255,255,.9))}}
-@media (prefers-reduced-motion:reduce){.bgline .shine{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline .shine{display:none}}
 
 /* ===== Runde 48: Leuchten der Linie über SVG-Filter (auch Safari/iPhone), deutlich sichtbarer ===== */
 .bgline .glow,.bgline .shine-glow{filter:url(#bglBlur)!important}.bgline .core,.bgline .shine{filter:none!important}
@@ -2232,7 +2225,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .bgline .shine{stroke-width:2.6!important;opacity:1!important}
 .bgline .shine-glow{fill:none;stroke-width:22;vector-effect:non-scaling-stroke;stroke-linecap:round;opacity:.7}
 @media (max-width:760px){.bgline .shine-glow{stroke-width:14}}
-@media (prefers-reduced-motion:reduce){.bgline .shine-glow{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline .shine-glow{display:none}}
 
 /* Runde 49: warmes, leichtes Gold-Schimmern statt Lila */
 .bgline .glow{stroke-width:12!important;opacity:.55!important}
@@ -2255,7 +2248,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .bgline .core{stroke-width:2.4!important;opacity:.95!important}
 .bgline .shine{stroke-width:3!important;opacity:1!important}
 @media (max-width:760px){.bgline .halo{transform-origin:center}}
-@media (prefers-reduced-motion:reduce){.bgline .trail,.bgline .shine{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline .trail,.bgline .shine{display:none}}
 
 /* ===== Runde 52: feiner, ohne Pfirsich, Linie sofort ganz da (kein Nachziehen beim Scrollen) ===== */
 .bgline{animation:none!important;-webkit-mask-size:100% 100%!important;mask-size:100% 100%!important}
@@ -2285,7 +2278,7 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 .bgglow .g4{stroke:#8A62DE;stroke-width:1.6px;opacity:.8}
 .bgline.bgglow{-webkit-mask-image:linear-gradient(180deg,transparent calc(var(--p) - 190px),#000 calc(var(--p) - 22px),transparent var(--p))!important;mask-image:linear-gradient(180deg,transparent calc(var(--p) - 190px),#000 calc(var(--p) - 22px),transparent var(--p))!important;-webkit-mask-size:100% 100%!important;mask-size:100% 100%!important;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 @media (max-width:760px){.bgline .ln{stroke-width:1.1px}.bgglow .g1{stroke-width:10px}.bgglow .g2{stroke-width:6px}}
-@media (prefers-reduced-motion:reduce){.bgline:not(.bgglow){-webkit-mask-image:none!important;mask-image:none!important;opacity:.5!important}.bgline.bgglow{display:none}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.bgline:not(.bgglow){-webkit-mask-image:none!important;mask-image:none!important;opacity:.5!important}.bgline.bgglow{display:none}}
 
 .g2-orbs{display:none}
 
@@ -2300,6 +2293,507 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
 
 /* ===== Runde 58: Lichtfunken in der Gruppen-Karte ===== */
 .g2-card > canvas.g2-spark{position:absolute!important;inset:0;width:100%;height:100%;pointer-events:none;z-index:0!important}
+
+/* ===== Neuaufbau Runden 59–68 (aus dem Verlauf rekonstruiert) ===== */
+:root{--sec:clamp(128px,14vw,240px);--sec-s:clamp(80px,8vw,136px)}
+/* Bühne: Häkchen-Zeile statt Vertrauenszeile */
+.hchecks{list-style:none;display:flex;flex-wrap:wrap;gap:8px 20px;margin:20px 0 0;padding:0}
+.hchecks li{display:inline-flex;align-items:center;gap:8px;font-size:15px;line-height:1.4;color:var(--ink)}
+.hchecks li:before{content:"";flex:none;width:18px;height:18px;border-radius:5px;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4L18 8' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+.hero .decide{margin-top:24px}
+/* Vielleicht kennst du das: dritte Zeile als Wendepunkt */
+.kn-need .kn-still{margin-top:14px;color:var(--accent)}
+/* Ablauf: Kopf über den Karten nicht doppelt als Raster */
+.flow > .top{display:block!important}
+.flow .top .lead{margin-top:16px;max-width:52ch}
+/* Termine: Zahlarten */
+.offer .paynote{margin-top:18px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.offer .paynote p{display:flex;align-items:flex-start;gap:10px;margin:0;font-size:15px;line-height:1.5;color:#D6D6E0}
+.offer .paynote svg{flex:none;width:18px;height:18px;margin-top:2px;fill:none;stroke:#D9C8FA;stroke-width:1.6}
+.offer .pay{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0 28px;padding:0}
+.offer .pay li{padding:5px 11px;border-radius:999px;background:#fff;color:var(--ink);font-size:13px;font-weight:500}
+/* Gruppen-Karte: Bild und Text nebeneinander */
+.g2-card{display:grid!important;gap:0!important;padding:0!important;text-align:left!important;max-width:1080px;margin-left:auto;margin-right:auto;overflow:hidden}
+.g2-card > .g2-pic{margin:0;grid-column:1/-1}
+.g2-card > .g2-pic img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:16/10}
+.g2-card > :not(.g2-pic):not(canvas){padding-left:clamp(24px,4vw,56px);padding-right:clamp(24px,4vw,56px)}
+.g2-card > .eyebrow{padding-top:clamp(24px,3vw,40px)}
+.g2-card h2{margin-top:10px}
+.g2-card .g2-text{margin-top:14px}
+.g2-card .g2-cta{margin-top:22px;padding-bottom:clamp(28px,3vw,44px)}
+@media (min-width:1024px){
+  .g2-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:1fr auto auto auto 1fr}
+  .g2-card > .g2-pic{grid-column:1;grid-row:1/-1}
+  .g2-card > .g2-pic img{aspect-ratio:auto;min-height:100%}
+  .g2-card > :not(.g2-pic):not(canvas){grid-column:2}
+  .g2-card > .eyebrow{grid-row:2}
+  .g2-card > h2{grid-row:3}
+  .g2-card > .g2-text{grid-row:4}
+  .g2-card > .g2-cta{grid-row:5;align-self:start}
+}
+
+/* ===== Runde 65 (Auszug): Brücke und Relevanz-Punkte ===== */
+.bridge h2{margin-top:10px}
+.br-stmt{margin-top:clamp(28px,4vw,48px);padding:0}
+.br-stmt .words{max-width:26ch!important}
+.lp-head h2{margin-top:10px}
+.loop .lsteps{margin-top:clamp(24px,3vw,36px)}
+@media (min-width:1100px){
+  .loop{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)!important;align-items:start}
+  .lp-head{grid-column:1;grid-row:1;position:sticky;top:120px}
+  .loop .lsteps{grid-column:2!important;grid-row:1;margin-top:0}
+}
+
+/* ===== Runde 69: Frage und Antwort als Scroll-Moment ===== */
+.qa{position:relative;height:230vh;margin-top:clamp(40px,6vw,96px)!important}
+.qa-pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,3vw,40px);text-align:center;overflow:hidden}
+.qa-q{margin:0;font-family:MW,Georgia,serif!important;font-weight:300!important;font-size:clamp(44px,7vw,116px)!important;line-height:1.02!important;letter-spacing:-.03em;color:var(--ink);max-width:14ch;will-change:transform;transform-origin:50% 50%}
+.qa-a{margin:0;font-family:MW,Georgia,serif;font-weight:300;font-size:var(--stmt);line-height:1.2;letter-spacing:-.015em;max-width:26ch;will-change:opacity}
+#h-bridge ~ .qa-a{font-size:clamp(52px,8vw,132px);line-height:1;letter-spacing:-.03em;max-width:none}
+.bridge{margin-top:0!important}
+.bridge .br-stmt{margin-top:0}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.qa{height:auto}.qa-pin{position:static;height:auto;padding:var(--sec-s) 0}}
+/* Atemkreis: klarer Kreis, warme Mitte, leuchtender violetter Rand */
+.atem-orb span{border-radius:50%!important;animation:none!important}
+.atem-orb .a1{background:radial-gradient(circle at 50% 50%,#FBD3E3 0%,#F6AFCF 38%,#EC8CBF 60%,#B97BEC 82%,#8A5AE8 100%)!important;box-shadow:0 0 0 2px rgba(138,90,232,.35),0 0 60px 8px rgba(138,90,232,.5),0 0 140px 20px rgba(236,140,191,.35)!important}
+.atem-orb .a2{display:none}
+.atem-orb .a3{inset:-14%!important;z-index:-1;background:radial-gradient(circle,rgba(150,95,240,0) 44%,rgba(150,95,240,.6) 56%,rgba(214,120,200,.25) 64%,rgba(150,95,240,0) 74%)!important;filter:blur(14px)}
+.atem-orb .a1{background:radial-gradient(circle at 50% 50%,#FFD9C9 0%,#F8B4C8 35%,#EE8DBE 62%,#B77BEC 84%,#8A5AE8 100%)!important;z-index:1}
+.atem-orb{filter:none!important}
+.atem h2{font-size:var(--h2)!important;max-width:none!important}
+/* Gleiche Breite für die Stimmen */
+.voices .vid-one{max-width:none!important;width:100%}
+
+/* ===== Runde 70: fließend bis 1980 ===== */
+:root{
+  --side:clamp(4px,4.2vw - 12px,124px);
+  --h1:clamp(38px,4.6vw,90px);
+  --stmt:clamp(28px,3.4vw,66px);
+  --h2:clamp(27px,2.7vw,54px);
+  --h3:clamp(18px,1.25vw,24px);
+  --lead:clamp(17px,.55vw + 10.5px,22px);
+}
+.wrap,.site .bar{max-width:1980px!important}
+.hero h1 .h1p{font-size:var(--h1)!important}
+.qa{height:190vh;margin-top:0!important}
+.qa + .atem{margin-top:0!important}
+main .words,.stmt-atem .words{font-size:var(--stmt)!important;line-height:1.2!important;max-width:26ch!important}
+.statement .words,.bridge .words{margin-left:auto!important;margin-right:auto!important}
+.statement,.bridge{text-align:center}
+
+/* ===== Runde 71: edle Headlines mit Marker, ruhiger Atemkreis, Trust-Band ===== */
+:root{--mark:#E9DDFB}
+.hero h1 .h1p .serif{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/100% 100%!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;color:var(--ink)!important;-webkit-text-fill-color:var(--ink);animation:none!important;padding:0 .14em .04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.qa-q{background:none!important;color:var(--ink)!important}
+.qa-q .w,.qa-a .w{color:rgba(11,11,15,.13)!important;opacity:1!important;transition:color .3s ease}
+.qa-q .w.lit,.qa-a .w.lit{color:var(--ink)!important}
+.qa-a .accg{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/0% 100%!important;font-family:MWB,MW,Georgia,serif;font-weight:700;padding:0 .14em .04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .7s cubic-bezier(.2,.7,.2,1)}
+.qa-a .accg.on{background-size:100% 100%!important}
+.qa-a .accg .w{color:rgba(11,11,15,.13)!important}
+.qa-a .accg .w.lit{color:var(--ink)!important}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.qa-q .w,.qa-a .w{color:var(--ink)!important}.qa-a .accg{background-size:100% 100%!important}}
+.atem-in:checked ~ .atem-orb{animation:none!important}
+.atem-orb{transform:scale(.86)!important}
+.atem-in:checked ~ .atem-say{animation:none!important;transform:none!important}
+.tband{margin:clamp(28px,3vw,48px) var(--side) 0;padding:0 var(--gut)}
+.tband ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1.2fr 1fr 1fr 1.2fr 1.3fr;border:1px solid var(--line);border-radius:28px;background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);overflow:hidden}
+.tband li{display:flex;align-items:center;gap:14px;padding:clamp(16px,1.6vw,26px) clamp(18px,2vw,32px);border-left:1px solid var(--line)}
+.tband li:first-child{border-left:0}
+.tband b{display:flex;align-items:center;gap:8px;font-family:G,system-ui,sans-serif;font-weight:600;font-size:clamp(20px,1.7vw,30px);line-height:1.1;color:var(--ink)}
+.tband b.tb-t{font-size:clamp(15px,1vw,18px);font-weight:600;line-height:1.3}
+.tband small{display:block;margin-top:2px;font-size:clamp(13px,.85vw,15px);color:var(--muted)}
+.tband small a{color:inherit;text-decoration:none}
+.tb-logo{flex:none;width:44px;height:44px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 1px 3px rgba(11,11,15,.08)}
+.tb-logo svg{width:22px;height:22px}
+.tb-stars{display:inline-flex;gap:2px}
+.tb-stars svg{width:14px;height:14px;fill:#F5B400}
+.tb-ic{flex:none;width:26px;height:26px;fill:none;stroke:var(--ink);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:1023px){.tband ul{grid-template-columns:1fr 1fr}.tband li{border-left:0;border-top:1px solid var(--line)}.tband li:nth-child(even){border-left:1px solid var(--line)}.tband li.tb-g{grid-column:1/-1;border-top:0}.tband li:nth-child(n+2):nth-child(-n+3){border-top:1px solid var(--line)}.tband li:nth-child(4),.tband li:last-child{grid-column:1/-1;border-left:0}}
+
+/* ===== Runde 72: Magie-Moment, Atem-Rand, Termine als Preisliste ===== */
+.blk.bridge + .blk{margin-top:calc(var(--sec) + clamp(24px,4vw,80px))!important}
+.magic{position:relative;height:170vh;margin-top:var(--sec-s)!important}
+.mg-pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden;text-align:center}
+.mg-aura{position:absolute;left:50%;top:50%;width:min(110vw,1100px);aspect-ratio:1;border-radius:50%;translate:-50% -50%;background:radial-gradient(circle closest-side,rgba(255,226,214,.95) 0%,rgba(248,180,200,.7) 34%,rgba(238,141,190,.42) 56%,rgba(183,123,236,.22) 76%,rgba(138,90,232,0) 100%);filter:blur(30px);opacity:calc(var(--g,0) * .9);transform:scale(calc(.35 + var(--g,0) * .65));pointer-events:none}
+.magic.done .mg-aura{animation:mgBreath 9s ease-in-out infinite}
+@keyframes mgBreath{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.mg-glints{position:absolute;left:50%;top:50%;width:min(92vw,1000px);aspect-ratio:1.6;translate:-50% -50%;pointer-events:none}
+.mg-glints i{position:absolute;left:var(--x);top:var(--y);width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 12px 4px rgba(255,255,255,.85),0 0 28px 8px rgba(238,141,190,.45);opacity:0;transition:opacity 1.2s ease}
+.magic.done .mg-glints i{animation:mgGlint 4.2s ease-in-out var(--d) infinite}
+@keyframes mgGlint{0%,100%{opacity:0;transform:scale(.4)}45%,55%{opacity:1;transform:scale(1)}}
+.mg-t{position:relative;margin:0;max-width:20ch;font-family:MW,Georgia,serif;font-weight:300;font-size:clamp(34px,4.6vw,92px);line-height:1.1;letter-spacing:-.02em}
+.mg-t .w{color:rgba(11,11,15,.13);transition:color .3s ease}
+.mg-t .w.lit{color:var(--ink)}
+.mg-mark{font-family:MWB,MW,Georgia,serif;font-weight:700;padding:0 .14em .04em;border-radius:.16em;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/0% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-size .9s cubic-bezier(.2,.7,.2,1)}
+.magic.done .mg-mark{background-size:100% 100%}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.magic{height:auto}.mg-pin{position:static;height:auto;padding:var(--sec-s) 0}.mg-t .w{color:var(--ink)}.mg-aura{opacity:.8;transform:none}.mg-mark{background-size:100% 100%}.magic .mg-glints i{animation:none}}
+.atem-orb .a4{inset:13%!important;z-index:3;border:1.5px solid rgba(255,255,255,.6);background:none!important;opacity:.55}
+.atem-in:checked ~ .atem-orb .a4{animation:rimFull 12s infinite}
+.offer .tp-top{display:grid;gap:clamp(24px,3vw,48px);margin-top:clamp(32px,4vw,52px);align-items:center}
+.offer .tp-top .facts2{columns:1!important;margin:0}
+.offer .tp-pic{margin:0;border-radius:24px;overflow:hidden;aspect-ratio:16/10}
+.offer .tp-pic img{width:100%;height:100%;object-fit:cover}
+@media (min-width:1024px){.offer .tp-top{grid-template-columns:1fr 1fr}}
+@media (max-width:1023px){.offer .tp-pic{order:-1}}
+.offer .tp-h{margin:clamp(56px,7vw,112px) 0 0;font-family:G,system-ui,sans-serif;font-weight:600;font-size:var(--h3);color:#fff}
+.offer .tp-list{display:block;margin:clamp(16px,2vw,24px) 0 0;padding:0;list-style:none;border-top:1px solid rgba(255,255,255,.16)}
+.offer .tp-list li{margin:0!important;border-bottom:1px solid rgba(255,255,255,.16)}
+.offer .tp-list .date{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) auto auto;align-items:center;gap:clamp(20px,3vw,56px);padding:clamp(26px,3vw,44px) 0;background:none!important;color:#fff;border-radius:0;outline:0;box-shadow:none}
+.offer .tp-list .date .next{position:static;display:inline-block;margin-bottom:10px;padding:4px 11px;border-radius:999px;background:#D9C8FA;color:var(--ink);font-size:12.5px;font-weight:600}
+.offer .tp-when{display:flex;flex-direction:column;align-items:flex-start}
+.offer .tp-when time{font-family:G,system-ui,sans-serif;font-weight:600;font-size:clamp(28px,2.6vw,50px);line-height:1.05;letter-spacing:-.02em;color:#fff}
+.offer .tp-when .m{margin-top:8px;font-size:clamp(14px,.9vw,16px);color:#B9B9C6}
+.offer .tp-price{display:flex;flex-direction:column;align-items:flex-end;text-align:right}
+.offer .tp-price small{font-size:13px;color:#9C9CAC}
+.offer .tp-price b{font-family:G,system-ui,sans-serif;font-weight:600;font-size:clamp(40px,4vw,76px);line-height:1;letter-spacing:-.03em;color:#fff}
+.offer .tp-list .go{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;background:transparent!important;border:1px solid rgba(255,255,255,.4);color:#fff;font-size:15.5px;white-space:nowrap}
+.offer .tp-list .go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.offer .tp-list .date.first .go{background:#fff!important;border-color:#fff;color:var(--ink)}
+.offer .tp-list .date.full{opacity:.45}
+.offer .paynote{margin-top:clamp(22px,2.6vw,36px)}
+@media (max-width:1023px){
+  .offer .tp-list .date{grid-template-columns:1fr auto;gap:14px 20px}
+  .offer .tp-list .go{grid-column:1/-1;justify-content:center}
+}
+
+/* ===== Runde 73: Verlauf als Akzent ===== */
+.words span.gr{background-image:linear-gradient(100deg,#F08BBE 0%,#C77BE6 50%,#8A5AE8 100%);background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;font-family:MWB,MW,Georgia,serif;font-weight:700;opacity:.2;transition:opacity .3s;animation-name:litG!important}
+.words span.gr.lit{opacity:1}
+@keyframes litG{from{opacity:.2}to{opacity:1}}
+@media (prefers-reduced-motion:reduce) and (max-width:0px){.words span.gr{opacity:1;animation:none!important}}
+.stmt-news .words span:not(.gr):nth-last-child(-n+5){animation-name:lit!important;font-family:MW,Georgia,serif;font-weight:300}
+.stmt-news .words span:not(.gr):nth-last-child(-n+5).lit{color:var(--ink)}
+.stmt-news .words br{display:block}
+.atem-orb .a2{display:block!important;border-radius:50%!important;mix-blend-mode:normal!important;z-index:2}
+.atem-orb .a4{inset:0!important;border:0;opacity:0}
+.atem-in:checked ~ .atem-orb .a2{animation:coreFull 12s infinite!important}
+
+/* ===== Runde 74: Mobil – kürzere Scroll-Momente, stabile Höhe auf iOS ===== */
+@supports (height:100svh){.qa-pin,.mg-pin{height:100svh}}
+@media (max-width:767px){
+  .qa{height:150vh}
+  .magic{height:140vh}
+  @supports (height:100svh){.qa{height:150svh}.magic{height:140svh}}
+}
+.mg-aura{filter:none}
+
+/* ===== Runde 75: Innenabstände mobil ===== */
+.offer{padding-left:max(var(--side),24px)!important;padding-right:max(var(--side),24px)!important}
+footer .row{padding-left:max(var(--side),20px)!important;padding-right:max(var(--side),20px)!important}
+main.wrap{overflow-x:clip}
+
+/* ===== Runde 76: Bewegung reduzieren = sanft statt aus ===== */
+@media (prefers-reduced-motion:reduce){
+  .band img{animation:none!important;scale:1.04!important;translate:none!important}
+  .mg-glints i{animation:none!important}
+}
+
+/* ===== Runde 77: ein Abstands-Rhythmus für alle Blöcke ===== */
+:root{--gap:clamp(104px,11vw,208px);--gap-s:clamp(56px,6vw,112px)}
+main > .chapter > *{margin-top:var(--gap)!important}
+main > .chapter > .blk{padding-top:0!important;padding-bottom:0!important}
+.blk.statement{padding-top:0!important}
+main > .chapter > .atem + .blk.bridge,
+main > .chapter > .blk + .blk.groups2{margin-top:var(--gap-s)!important}
+
+/* ===== Runde 78: Termine & Preis – mehr Luft, violetter CTA ===== */
+.offer{padding:clamp(40px,6vw,96px) clamp(28px,5vw,96px)!important}
+.offer .tp-sub{margin:clamp(14px,1.4vw,20px) 0 0;max-width:46ch;font-size:var(--lead);line-height:1.5;color:#CFCFDA}
+.offer .tp-top{margin-top:clamp(32px,4vw,56px)}
+.offer .tp-h{margin-top:clamp(48px,6vw,96px)}
+.offer .tp-list{margin-top:clamp(18px,2vw,28px)}
+.offer .tp-list .date{grid-template-columns:minmax(0,1fr) auto auto!important;gap:clamp(16px,3vw,56px)!important;padding:clamp(28px,3vw,44px) 0!important}
+.offer .tp-when time{font-size:clamp(30px,2.6vw,50px)}
+.offer .tp-when .m{margin-top:10px;font-size:clamp(15px,.95vw,17px);color:#B9B9C6}
+.offer .tp-price{align-items:flex-end;gap:6px}
+.offer .tp-price b{font-size:clamp(40px,3.6vw,68px)}
+.offer .tp-price small{font-size:13.5px;letter-spacing:.01em;color:#9C9CAC}
+.offer .tp-list .go,.offer .tp-list .date.first .go{background:var(--accent)!important;border:0!important;color:#fff!important;min-height:54px;padding:0 24px;font-weight:600;box-shadow:0 8px 24px rgba(122,75,201,.35)}
+.offer .tp-list .date .next{background:#F6B8D3!important;color:#2A1430!important}
+.offer .paynote{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.12)!important;padding:18px 20px!important}
+.offer .pay li{background:transparent!important;color:#E6E6EE!important;border:1px solid rgba(255,255,255,.28)}
+@media (max-width:1023px){
+  .offer .tp-list .date{grid-template-columns:1fr auto!important;row-gap:20px!important}
+  .offer .tp-list .go{grid-column:1/-1;justify-content:center}
+}
+@media (max-width:440px){
+  .offer{padding:40px 24px 32px!important;border-radius:28px}
+  .offer .tp-when time{font-size:30px}
+  .offer .tp-price b{font-size:40px}
+  .offer .pay{margin-left:0!important}
+}
+/* Handy: Rhythmus, Frage-Antwort gleichmäßig, CTAs über die Leiste */
+html.js:not(.static) main > .chapter > .qa{margin-top:calc(var(--gap) - var(--qt,0px))!important}
+main > .chapter > .qa + .atem{margin-top:var(--gap-s)!important}
+@media (max-width:440px){
+  :root{--gap:80px;--gap-s:48px}
+  .cta{display:none!important}
+  .sticky{display:flex!important}
+}
+/* Blatt mit Terminen */
+.sheet{position:fixed;inset:0;z-index:80}
+.sheet[hidden]{display:none}
+.sheet-bg{position:absolute;inset:0;background:rgba(14,10,24,.42);opacity:0;transition:opacity .3s ease}
+.sheet-card{position:absolute;left:0;right:0;bottom:0;max-height:86vh;overflow:auto;padding:10px 20px calc(22px + env(safe-area-inset-bottom));border-radius:26px 26px 0 0;background:#fff;box-shadow:0 -18px 50px rgba(14,10,24,.22);transform:translateY(100%);transition:transform .34s cubic-bezier(.2,.8,.2,1)}
+.sheet.on .sheet-bg{opacity:1}
+.sheet.on .sheet-card{transform:none}
+html.sheet-open,html.sheet-open body{overflow:hidden}
+.sheet-grab{display:block;width:40px;height:5px;margin:2px auto 12px;border-radius:99px;background:rgba(11,11,15,.16)}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.sheet-head p{margin:0;font-family:MW,Georgia,serif;font-weight:400;font-size:24px;letter-spacing:-.01em;color:var(--ink)}
+.sheet-x{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:#fff;cursor:pointer}
+.sheet-x svg{width:18px;height:18px;fill:none;stroke:var(--ink);stroke-width:1.8;stroke-linecap:round}
+.sheet-list{list-style:none;margin:0;padding:0}
+.sheet-list li{border-bottom:1px solid var(--line)}
+.sheet-date{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 0;color:var(--ink);text-decoration:none;background:none!important;border-radius:0;box-shadow:none!important;outline-offset:4px}
+.sd-when{display:flex;flex-direction:column;align-items:flex-start}
+.sd-when b{font-family:G,system-ui,sans-serif;font-weight:600;font-size:21px;letter-spacing:-.01em}
+.sd-when small{margin-top:3px;font-size:14px;color:var(--muted)}
+.sd-next{margin-bottom:6px;padding:3px 10px;border-radius:99px;background:#F6B8D3;color:#2A1430;font-size:12px;font-weight:600}
+.sd-go{flex:none;display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:999px;background:var(--accent);color:#fff;font-size:15px;font-weight:600}
+.sheet-date.full{opacity:.45;pointer-events:none}
+.sheet-note{margin:16px 0 0;font-size:13.5px;line-height:1.5;color:var(--muted)}
+/* Atemkreis: Licht füllt den ganzen Kreis bis zum Außenrand, Outline nur am Höhepunkt */
+.atem-orb .a1{box-shadow:0 0 60px 8px rgba(138,90,232,.45),0 0 140px 20px rgba(236,140,191,.3)!important}
+.atem-orb .a2{inset:-6%!important;background:radial-gradient(circle closest-side,rgba(255,244,238,.98) 0%,rgba(255,238,240,.96) 84%,rgba(255,228,236,.7) 94%,rgba(255,220,232,0) 100%)!important;transform:scale(.2)}
+.atem-orb .a4{inset:-6%!important;border:0!important;opacity:0}
+@keyframes coreFull{
+  0%{transform:scale(.2);animation-timing-function:cubic-bezier(.45,0,.4,1)}
+  33.33%{transform:scale(1)}
+  50%{transform:scale(1);animation-timing-function:cubic-bezier(.45,0,.4,1)}
+  100%{transform:scale(.2)}}
+@keyframes rimFull{
+  0%,31%{opacity:0;box-shadow:none}
+  34%,49%{opacity:1;box-shadow:inset 0 0 0 2px rgba(255,255,255,.95),0 0 36px 6px rgba(255,255,255,.55)}
+  53%,100%{opacity:0;box-shadow:none}}
+/* kreative Momente */
+.glow-stmt{position:relative;isolation:isolate}
+.glow-stmt:before{content:"";position:absolute;left:50%;top:50%;width:min(130vw,1100px);aspect-ratio:1.4;translate:-50% -50%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(247,180,210,.55),rgba(199,123,230,.25) 55%,rgba(199,123,230,0) 100%);animation:glowBreath 12s ease-in-out infinite}
+@keyframes glowBreath{0%,100%{transform:scale(.9);opacity:.75}50%{transform:scale(1.06);opacity:1}}
+.glow-stmt .words span.mk{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 0/100% 100%;padding:0 .12em;margin:0 -.04em;border-radius:.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.glow-stmt .words span:nth-child(-n+2){font-family:MWB,MW,Georgia,serif;font-weight:700}
+.stmt-news{position:relative;isolation:isolate}
+.stmt-news .words span.gr{font-size:1.18em;line-height:1.05}
+@media (max-width:440px){.stmt-news .words span.gr{font-size:1.32em}.stmt-news .words{font-size:26px!important}}
+.sh-feel{background:linear-gradient(100deg,#F08BBE 0%,#C77BE6 50%,#8A5AE8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.mg-aura{background:radial-gradient(circle closest-side,rgba(255,214,200,1) 0%,rgba(244,150,190,.85) 34%,rgba(226,120,200,.6) 56%,rgba(160,110,236,.4) 76%,rgba(138,90,232,0) 100%)!important;opacity:min(1,calc(var(--g,0) * 1.15))!important}
+@media (max-width:440px){.mg-aura{width:150vw!important}}
+/* Ruhige Atemwellen statt Foto */
+.band.calm{position:relative;display:grid;place-items:center;height:auto!important;min-height:clamp(480px,86vh,820px);background:#FBE9EF}
+.band.calm:after{display:none!important}
+.calm-cv{position:absolute;inset:0;width:100%;height:100%}
+.calm-in{position:relative;z-index:1;padding:clamp(40px,7vw,120px) clamp(24px,7vw,120px);text-align:center}
+.calm-t{margin:0 auto;max-width:18ch;font-family:MW,Georgia,serif;font-weight:300;font-size:clamp(32px,4.4vw,80px);line-height:1.08;letter-spacing:-.02em;color:var(--ink)}
+.calm-s{margin:clamp(16px,2vw,28px) auto 0;max-width:34ch;font-family:G,system-ui,sans-serif;font-size:var(--lead);line-height:1.5;color:#4A3F5C}
+/* Gruppen-Karte: Konfetti und ein wandernder Lichtrand */
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+.g2-card{position:relative;isolation:isolate}
+.g2-card:after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang),#F6B8D3,#C77BE6,#8A5AE8,#F3C98B,#F6B8D3);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:angSpin 8s linear infinite;opacity:.9}
+@keyframes angSpin{to{--ang:360deg}}
+.glow-stmt .words span.mk{background-image:linear-gradient(rgba(199,123,230,.26),rgba(199,123,230,.26))!important}
+.g2-card > *:not(canvas){position:relative;z-index:2}
+.g2-card > canvas.g2-spark{z-index:1!important}
+/* Hintergrund zurücknehmen */
+.lava{opacity:.3!important;filter:saturate(.8)}
+/* Typo-Skala */
+:root{--mega:clamp(44px,6.4vw,92px);--disp:clamp(34px,4.2vw,72px)}
+.qa-q{font-size:var(--mega)!important}
+#h-bridge ~ .qa-a{font-size:var(--mega)!important}
+.mg-t,.calm-t{font-size:var(--disp)!important}
+@media (min-width:1024px){.tband{margin-left:0!important;margin-right:0!important;padding-left:0!important;padding-right:0!important}}
+/* Noch unsicher, Kontakt */
+.contact-card .cc{display:grid!important;grid-template-columns:minmax(0,5fr) minmax(0,7fr)!important;gap:clamp(28px,4vw,72px)!important;align-items:center!important;padding:clamp(24px,3vw,48px)!important}
+.contact-card .cc-pic{margin:0!important;width:100%!important;max-width:none!important;height:auto!important;aspect-ratio:4/5;border-radius:24px;overflow:hidden;align-self:stretch}
+.contact-card .cc-pic img{width:100%!important;height:100%!important;object-fit:cover;object-position:50% 30%}
+.contact-card .cc-copy{padding:0!important;max-width:60ch}
+.contact-card .contact{margin-top:clamp(20px,2.4vw,32px)!important}
+@media (max-width:767px){
+  .contact-card .cc{grid-template-columns:1fr!important;padding:20px 20px 28px!important}
+  .contact-card .cc-pic{aspect-ratio:4/3;align-self:auto}
+}
+
+/* ===== Runde 79 ===== */
+main > .chapter > .qa + .atem{margin-top:var(--gap)!important}
+.atem h2#h-atem{font-family:G,system-ui,sans-serif!important;font-weight:500!important;font-size:clamp(17px,1.25vw,22px)!important;line-height:1.4!important;letter-spacing:0;color:var(--muted)!important}
+.atem-orb .a2{opacity:0;transition:opacity .5s ease}
+.atem-in:checked ~ .atem-orb .a2{opacity:1}
+.calm .confetti-cv{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.calm-in{z-index:3}
+.calm-c{margin:clamp(18px,2vw,28px) auto 0;font-family:MWB,MW,Georgia,serif;font-weight:700;font-size:clamp(22px,2vw,34px);background:linear-gradient(100deg,#F08BBE 0%,#C77BE6 50%,#8A5AE8 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.cc-why{list-style:none;margin:clamp(20px,2.4vw,30px) 0 0;padding:0;display:grid;gap:10px}
+.cc-why li{position:relative;padding-left:30px;font-size:clamp(15.5px,1vw,17px);line-height:1.45;color:var(--ink)}
+.cc-why li:before{content:"";position:absolute;left:0;top:.15em;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#fff 0 2.5px,transparent 3px),linear-gradient(135deg,#B99CF0,var(--accent))}
+.contact-card .contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.vid-mini{display:inline-flex!important;align-items:center;gap:10px;width:auto!important;max-width:100%;height:auto!important;aspect-ratio:auto!important;padding:5px 14px 5px 5px!important;border:1px solid var(--line)!important;border-radius:999px!important;background:#fff!important;cursor:pointer;overflow:visible!important}
+.vid-mini img{position:static!important;width:56px!important;height:36px!important;border-radius:999px;object-fit:cover}
+.vid-mini .vt{position:static!important;display:flex;flex-direction:column;align-items:flex-start;text-align:left;color:var(--ink)!important;text-shadow:none!important;background:none!important;padding:0!important}
+.vid-mini .vt b{font-size:14px;font-weight:600;color:var(--ink)}
+.vid-mini .vt small{font-size:12px;color:var(--muted)}
+.vid-mini .yt-ask{display:none}
+.vid-mini.ask .yt-ask{display:block;position:static!important;font-size:12px;color:var(--muted);background:none!important;padding:0!important}
+.vid-mini.ask .vt{display:none}
+.vid-mini.playing{display:block!important;width:100%!important;aspect-ratio:16/9!important;padding:0!important;border-radius:18px!important;overflow:hidden!important}
+.vid-mini.playing iframe{width:100%;height:100%;border:0}
+.vid-mini:after,.vid-mini:before{display:none!important;content:none!important}
+.vid-mini img{opacity:1!important;inset:auto!important;transform:none!important}
+.vid-mini{min-height:48px;color:var(--ink)!important;text-align:left}
+.vid-mini .play{display:none!important}
+/* Gutschein */
+.gift4{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(28px,5vw,88px);align-items:center;padding:clamp(20px,2.6vw,40px);border-radius:36px;background:linear-gradient(135deg,#FFF1EA 0%,#FBE3EE 50%,#ECE3FB 100%);border:1px solid rgba(122,75,201,.14)}
+.g4-pic{position:relative;margin:0;border-radius:26px;overflow:hidden;aspect-ratio:4/3}
+.g4-pic img{width:100%;height:100%;object-fit:cover}
+.g4-copy .eyebrow{margin:0}
+.g4-copy h2{margin:12px 0 0;font-family:MW,Georgia,serif!important;font-weight:300!important;font-size:var(--disp)!important;line-height:1.06!important;letter-spacing:-.02em;color:var(--ink)}
+.g4-gr{display:inline;font-family:MWB,MW,Georgia,serif;font-weight:700}
+.g4-lead{margin:clamp(18px,2vw,28px) 0 0;max-width:44ch;font-size:var(--lead);line-height:1.55;color:var(--text)}
+.g4-note{margin:12px 0 0;font-size:15px;color:var(--muted)}
+.g4-btn{margin-top:clamp(22px,2.4vw,32px);min-height:54px;padding:0 26px;font-weight:600}
+@media (max-width:767px){.gift4{grid-template-columns:1fr;padding:16px 16px 28px}.g4-copy{padding:0 8px}}
+
+/* ===== Runde 80: Ruhe und Lesbarkeit wie in der Schlusskarte ===== */
+html.js:not(.static) main > .chapter > .qa,
+html.js:not(.static) main > .chapter > .magic{margin-bottom:0!important}
+html.js:not(.static) main > .chapter > .qa + .qa{margin-top:calc(var(--gap-s) - var(--qt,0px))!important}
+main > .chapter > .qa + .atem{margin-top:var(--gap-s)!important}
+html.js:not(.static) main > .chapter > .magic{margin-top:calc(var(--gap) + var(--gap-s) - var(--qo,0px))!important}
+.shift-card{--sp:0}
+.shift-card h2{max-width:18ch!important}
+.sc-line{margin:clamp(22px,2.4vw,34px) auto 0!important;max-width:28ch!important;font-family:MW,Georgia,serif;font-weight:300;font-size:clamp(22px,2.1vw,36px);line-height:1.3;letter-spacing:-.01em;color:var(--ink)}
+.sc-line s{text-decoration:none;color:rgba(11,11,15,calc(1 - var(--sp) * .55));background:linear-gradient(100deg,#EE8DBE,#8A5AE8) no-repeat 0 55%/calc(var(--sp) * 100%) .11em;padding:0 .04em}
+.sc-line .sh-feel{font-family:MWB,MW,Georgia,serif;font-weight:700}
+.shift-card .lead{max-width:52ch!important}
+.possible{display:block!important}
+.possible > .top{display:block!important;text-align:center;max-width:none!important}
+.possible > .top .eyebrow{justify-content:center}
+.possible > .top h2{margin-left:auto!important;margin-right:auto!important;max-width:18ch}
+.possible .flip{max-width:980px;margin:clamp(32px,4vw,56px) auto 0!important}
+.possible .note{text-align:center;margin-left:auto!important;margin-right:auto!important;max-width:60ch}
+.or-split{display:flex;align-items:center;gap:clamp(16px,2vw,28px);max-width:760px;margin-left:auto!important;margin-right:auto!important;font-family:MW,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(26px,2.6vw,44px);color:var(--accent);text-align:center}
+.or-split:before,.or-split:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(122,75,201,.35),transparent)}
+main > .chapter > .or-split,main > .chapter > .or-split + .blk{margin-top:var(--gap-s)!important}
+
+/* ===== Runde 81: überall gleicher, großzügiger Rhythmus; Headlines eine Stufe ruhiger ===== */
+:root{--gap:calc(clamp(104px,11vw,208px) + 100px);--gap-s:calc(clamp(56px,6vw,112px) + 100px)}
+@media (max-width:1023px){:root{--gap:calc(clamp(104px,11vw,208px) + 60px);--gap-s:calc(clamp(56px,6vw,112px) + 60px)}}
+@media (max-width:440px){:root{--gap:120px;--gap-s:72px}}
+main > .chapter > .blk.stmt-news + .blk.shift2,
+main > .chapter > .band,
+main > .chapter > .blk + .blk.groups2{margin-top:var(--gap)!important}
+main > .chapter > .or-split + .blk{margin-top:var(--gap-s)!important}
+@media (min-width:1024px){:root{
+  --h2:max(28px,calc(clamp(27px,2.7vw,54px) - 10px));
+  --stmt:max(30px,calc(clamp(28px,3.4vw,66px) - 10px));
+  --disp:max(36px,calc(clamp(34px,4.2vw,72px) - 10px));
+  --mega:max(48px,calc(clamp(44px,6.4vw,92px) - 10px))}}
+.or-split{--op:0}
+.or-split span{display:inline-block;color:rgb(122 75 201 / calc(.16 + var(--op) * .84));transform:scale(calc(.8 + var(--op) * .2));transition:none}
+.or-split:before{transform:scaleX(var(--op));transform-origin:100% 50%}
+.or-split:after{transform:scaleX(var(--op));transform-origin:0 50%}
+html:not(.js) .or-split,html.static .or-split{--op:1}
+main > .chapter > .blk.bridge + .blk{margin-top:calc(var(--gap) + 100px)!important}
+@media (max-width:440px){main > .chapter > .blk.bridge + .blk{margin-top:calc(var(--gap) + 40px)!important}}
+
+/* ===== Runde 82: ein System für Typo, Flächen, Farben und Buttons ===== */
+:root{
+  --rad:36px;--rad-s:24px;
+  --cta:#7A4BC9;--cta-h:#6B3EBA;
+  --note:16px;--micro:13px;
+}
+@media (max-width:1023px){:root{--rad:32px;--rad-s:22px;--h1:44px;--mega:52px;--disp:36px;--stmt:30px;--h2:28px;--h3:19px;--lead:17px;--note:15px}}
+@media (max-width:440px){:root{--rad:28px;--rad-s:20px;--h1:38px;--mega:44px;--disp:34px;--stmt:28px;--h2:27px;--h3:18px}}
+@media (max-width:374px){:root{--h1:34px;--mega:40px;--disp:31px;--stmt:26px;--h2:25px}}
+.final h2,.shift-card h2{font-size:var(--stmt)!important;line-height:1.14!important}
+.stmt-news .words{font-size:var(--stmt)!important}
+.stmt-news .words span.gr{font-size:calc(var(--disp) / var(--stmt) * 1em)!important;line-height:1.08}
+.g4-copy h2{font-size:var(--disp)!important}
+.or-split{font-size:var(--stmt)!important;line-height:1.2!important}
+.calm-c{line-height:1.3!important}
+main p.fio:not(.eyebrow):not(.note):not(.meta):not(.bring):not(.tp-sub),.flip-rows li,.g2-text,.g4-lead,.calm-s,.tp-sub,.offer .facts2 li,.contact-card .cc-copy > p:not(.eyebrow){font-size:var(--lead)!important;line-height:1.6!important}
+.offer .paynote p{font-size:var(--note)!important;line-height:1.5!important}
+.fio.note,.fio.meta,.fio.bring,.flip-hint,.g4-note,.sheet-note,.cc-why li,.hchecks li,.offer .tp-when .m,.final .meta{font-size:var(--note)!important;line-height:1.5!important}
+main small,.offer .pay li,.vid .vt small,.offer .tp-price small{font-size:var(--micro)!important}
+.atem-say small{font-size:clamp(13px,1vw,15px)!important}
+.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn{background:var(--cta)!important;border:1px solid var(--cta)!important;color:#fff!important;font-family:G,system-ui,sans-serif!important;font-size:16px!important;font-weight:600!important;line-height:1!important;box-shadow:none!important}
+.pill,.offer .tp-list .go,.g4-btn{min-height:54px!important}
+.sd-go{min-height:48px}
+.sticky .pill{min-height:46px!important}
+@media (hover:hover){.pill:not(.ghost-pill):hover,.offer .tp-list .date:hover .go,.g4-btn:hover,.sheet-date:hover .sd-go{background:var(--cta-h)!important;border-color:var(--cta-h)!important}}
+.pill.ghost-pill,.cbtn{font-size:16px!important;font-weight:500!important}
+.contact-card .cbtn{min-height:48px!important;padding:0 18px!important;display:inline-flex!important;align-items:center;gap:8px;border:1px solid rgba(11,11,15,.22)!important;border-radius:999px!important;background:#fff!important;color:var(--ink)!important;text-decoration:none!important;margin-top:0!important}
+.contact-card .cbtn svg{width:18px;height:18px}
+.wa{min-height:44px}
+.burger{width:44px;height:44px}
+.flip-sw{min-height:44px}
+footer a{display:inline-block;padding:11px 0}
+.hero,.final,.flip,.offer,.gift4,.g2-card,.contact-card .cc{border-radius:var(--rad)!important}
+.timeline.status .tl,.vid:not(.vid-mini),.tp-pic,.g4-pic,.contact-card .cc-pic,.hero .pic,.offer .paynote{border-radius:var(--rad-s)!important}
+.blk.shift2{padding-left:0!important;padding-right:0!important}
+@media (max-width:1023px){
+  .tband{margin-left:var(--side)!important;margin-right:var(--side)!important;padding-left:0!important;padding-right:0!important}
+  .tband ul{border-radius:var(--rad)!important}
+}
+@media (max-width:440px){
+  .hero{margin-left:var(--side)!important;margin-right:var(--side)!important;padding-left:20px!important;padding-right:20px!important}
+  .flip{padding:24px 20px!important}
+  .offer{padding:40px 24px 32px!important}
+  .final,.shift-card{padding:56px 24px!important}
+  .gift4{padding:16px 16px 32px!important}
+  .contact-card .cc{padding:16px 16px 32px!important}
+  .contact-card .cc-copy,.g4-copy{padding:0 8px!important}
+}
+.timeline.status .tl:nth-child(n){background:#fff!important;border:1px solid rgba(122,75,201,.14)}
+.sh-feel{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--ink)!important}
+.g4-gr{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--accent)!important}
+.glow-stmt:before{opacity:.6}
+.lava{opacity:.22!important}
+.gift4{background:linear-gradient(135deg,#FBF4F1 0%,#F8ECF2 50%,#F1ECFA 100%)!important}
+.g2-card:after{opacity:.55!important}
+@media (max-width:440px){.bgline:not(.bgglow){opacity:.2!important}}
+.possible > .top .eyebrow{display:block!important;max-width:34ch;margin-left:auto!important;margin-right:auto!important;text-align:center}
+.possible > .top .eyebrow:before{display:none!important}
+@media (max-width:1023px){.sticky{box-shadow:0 -8px 28px rgba(14,10,24,.08)}}
+.contact-card .contact{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center;gap:10px!important}
+@media (max-width:767px){
+  .contact-card .cbtn{flex:1 1 auto;justify-content:center;padding:0 12px!important;font-size:15px!important}
+  .contact-card .contact{gap:8px!important}
+  .contact-card .vid-mini{flex:1 1 100%;justify-content:flex-start}
+}
+.vid-mini .vt b{font-family:G,system-ui,sans-serif!important;font-weight:600!important;font-size:15px!important}
+
+/* Schlusskarte und "Genau deshalb": leuchtende, ruhige Fläche */
+.final{position:relative;overflow:hidden;max-width:none!important;margin-left:var(--side)!important;margin-right:var(--side)!important;padding:clamp(64px,9vw,128px) clamp(24px,6vw,96px)!important;border-radius:var(--rad)!important;text-align:center;background:radial-gradient(60% 70% at 15% 10%,rgba(214,200,250,.85),transparent 70%),radial-gradient(55% 65% at 90% 20%,rgba(247,190,215,.7),transparent 70%),radial-gradient(60% 60% at 50% 105%,rgba(205,236,222,.65),transparent 70%),#fff!important;border:1px solid rgba(122,75,201,.12);box-shadow:0 24px 60px rgba(122,75,201,.08)!important}
+.final h2{margin-left:auto;margin-right:auto;max-width:14ch}
+.final .lead{margin:clamp(18px,2vw,28px) auto 0;max-width:52ch}
+.final .meta{margin-top:clamp(22px,2.4vw,32px)}
+.final .price{display:flex;justify-content:center;align-items:baseline;gap:10px;margin-top:8px}
+.final .price b{font-family:G,system-ui,sans-serif;font-weight:400;font-size:clamp(40px,3.6vw,60px);line-height:1;letter-spacing:-.02em;color:var(--ink)}
+.final .price span{font-size:var(--note);color:var(--muted)}
+.final .cta{margin-top:clamp(22px,2.4vw,32px);justify-content:center}
+@media (max-width:440px){.final,.shift-card{padding:56px 24px!important}}
+
+/* Bühne: Akzent läuft im Satz mit, nicht als eigene Zeile */
+.hero h1 .h1p .serif{display:inline!important}
+
+/* Ohne Skripte (z. B. Datei-Vorschau): fertige Zustände statt grauer Schrift */
+html:not(.js) .qa,html.static .qa{height:auto!important;margin-top:var(--sec-s)!important}
+html:not(.js) .qa-pin,html.static .qa-pin{position:static!important;height:auto!important}
+html:not(.js) .qa-q,html.static .qa-q{transform:none!important}
+html:not(.js) .qa-a,html.static .qa-a{opacity:1!important}
+html:not(.js) .qa-q .w,html:not(.js) .qa-a .w,html:not(.js) .qa-a .accg .w,html.static .qa-q .w,html.static .qa-a .w,html.static .qa-a .accg .w{color:var(--ink)!important}
+html:not(.js) .qa-a .accg,html.static .qa-a .accg{background-size:100% 100%!important}
+html:not(.js) .magic,html.static .magic{height:auto!important}
+html:not(.js) .mg-pin,html.static .mg-pin{position:static!important;height:auto!important;padding:var(--sec-s) 0}
+html:not(.js) .mg-t .w,html.static .mg-t .w{color:var(--ink)!important}
+html:not(.js) .mg-mark,html.static .mg-mark{background-size:100% 100%!important}
+html:not(.js) .mg-aura,html.static .mg-aura{opacity:.85!important;transform:none!important}
+html:not(.js) .words span,html.static .words span{animation:none!important;color:var(--ink)!important;opacity:1!important}
+html:not(.js) .words span:nth-last-child(-n+5),html.static .words span:nth-last-child(-n+5){color:var(--accent)!important}
+html:not(.js) .words span.gr,html.static .words span.gr{color:transparent!important;opacity:1!important}
+html:not(.js) .stmt-news .words span:not(.gr):nth-last-child(-n+5),html.static .stmt-news .words span:not(.gr):nth-last-child(-n+5){color:var(--ink)!important}
+html:not(.js) .wr .w,html.static .wr .w{color:var(--to)!important}
+html:not(.js) .fio,html.static .fio{opacity:1!important;transform:none!important}
+html:not(.js) .bgline,html:not(.js) .bgglow,html.static .bgline,html.static .bgglow{display:none!important}
+html:not(.js) .shift-card,html.static .shift-card{--sp:1}
 </style>
 </head>
 <body>
@@ -2310,11 +2804,11 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     <ul class="menu" id="menu">
       <li><a href="#workshop"><span class="roll"><span data-t="Der Workshop">Der Workshop</span></span></a></li>
       <li><a href="#ablauf"><span class="roll"><span data-t="Ablauf">Ablauf</span></span></a></li>
-      <li><a href="#marc"><span class="roll"><span data-t="Über Marc">Über Marc</span></span></a></li>
       <li><a href="#termine"><span class="roll"><span data-t="Termine &amp; Preis">Termine &amp; Preis</span></span></a></li>
+      <li><a href="#marc"><span class="roll"><span data-t="Über Marc">Über Marc</span></span></a></li>
       <li><a href="#fragen"><span class="roll"><span data-t="Fragen">Fragen</span></span></a></li>
       <li class="m-foot">
-        <p class="m-next">Nächster Termin <b>Sa, 24. Oktober, 15 Uhr</b></p>
+        <p class="m-next">Nächster Termin <b>Sa, 5. Dezember, 15 Uhr</b></p>
         <a class="pill" href="#termine">Platz sichern</a>
         <a class="pill ghost-pill" href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">Frage per WhatsApp</a>
       </li>
@@ -2337,31 +2831,35 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
   <header class="hero">
     <div class="grid">
       <div class="h-top">
-        <h1 data-in="1"><span class="brand">Taste of <span class="serif">Breathwork</span></span><span class="h1p">Raus aus dem Kopf. <span class="serif">Rein in den Körper.</span></span></h1>
+        <h1 data-in="1"><span class="brand">Taste of <span class="serif">Breathwork</span></span><span class="h1p">Deine Einsteiger-Session für Breathwork <span class="serif">mit Selbsterfahrung.</span></span></h1>
       </div>
       <figure data-in="2" class="pic">
         <img src="bilder/breathwork-studio-hamburg-ottensen.webp" alt="Breathwork Studio Hamburg in Ottensen: heller Raum mit Holzdielen, großen Sprossenfenstern im Sonnenlicht und vorbereiteten Matten mit Kissen und Decke" width="1600" height="900" fetchpriority="high">
         <figcaption>Der Raum in Ottensen. Matte, Kissen und Decke liegen für dich bereit.</figcaption>
       </figure>
       <div class="h-body">
-        <p data-in="2" class="sub">Erlebe in einer geführten Breathwork-Session, offline in Hamburg-Ottensen, was verbundener Atem mit dir machen kann. Für Einsteiger. Ohne Vorerfahrung.</p>
+        <p data-in="2" class="sub">In 90 Minuten zu Ruhe im Kopf und Verbindung mit dir. Für Menschen, die einen Einstieg in Breathwork suchen und es ausprobieren wollen.</p>
+        <ul data-in="3" class="hchecks"><li>Ohne Vorerfahrung</li><li>Offline in Präsenz</li><li>Theorie und Praxis</li></ul>
         <div data-in="4" class="decide">
           <div class="row">
             <a class="pill" href="#termine"><span class="roll"><span data-t="Platz sichern">Platz sichern</span></span> <span class="arr" aria-hidden="true">→</span></a>
             <a class="pill ghost-pill" href="#workshop"><span class="roll"><span data-t="Mehr erfahren">Mehr erfahren</span></span></a>
           </div>
-          <!-- TRUST: Initialen sind Beispiele. Bewertung und Link zum Google-Profil mit echten Werten pflegen. -->
-          <div class="trust">
-            
-            <div class="tt">
-              <p><b>Über 380</b> haben bereits bei uns geatmet</p>
-              <p class="stars"><span class="s" role="img" aria-label="5,0 von 5 Sternen bei 13 Google-Bewertungen"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg></span><a class="n g" href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">5,0 (13) bei Google</a></p>
-            </div>
-          </div>
         </div>
       </div>
     </div>
   </header>
+
+  <!-- TRUST-BAND -->
+  <section class="tband" aria-label="Vertrauen in Zahlen">
+    <ul>
+      <li class="tb-g"><span class="tb-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.2-2.1 3.5-5.1 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 7.9-2.9l-3.9-3c-1.1.7-2.4 1.1-4 1.1-3.1 0-5.7-2.1-6.6-4.9H1.4v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.4 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.4a12 12 0 0 0 0 10.8l4-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.4 6.6l4 3.1C6.3 6.9 8.9 4.8 12 4.8z"/></svg></span><span><b>5,0 <span class="tb-stars" role="img" aria-label="5 von 5 Sternen"><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg></span></b><small><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></small></span></li>
+      <li><span><b>380+</b><small>Menschen begleitet</small></span></li>
+      <li><span><b>7.600+</b><small>Minuten Offline-Session-Begleitung</small></span></li>
+      <li><svg class="tb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b class="tb-t">Offline in Hamburg-Ottensen</b></span></li>
+      <li><svg class="tb-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 2.1 3.3-.2.8 3.2 2.8 1.8-1.3 3.1 1.3 3.1-2.8 1.8-.8 3.2-3.3-.2L12 21l-2.6-2.1-3.3.2-.8-3.2-2.8-1.8 1.3-3.1-1.3-3.1 2.8-1.8.8-3.2 3.3.2z"/><path d="M8.5 12.2l2.3 2.3 4.7-4.7"/></svg><span><b class="tb-t">200 h Ausbildung, traumasensibel</b></span></li>
+    </ul>
+  </section>
 
   <div class="ribbon"><p class="sr">Was viele nach ihrer ersten Session beschreiben: Weniger Stress, Ruhe im Kopf, Verbindung, Klarheit, Zurück im Körper, Abschalten können, Leichtigkeit.</p><div class="track" aria-hidden="true"><span>Weniger Stress</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Ruhe im Kopf</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Verbindung</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Klarheit</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Zurück im Körper</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Abschalten können</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Leichtigkeit</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Weniger Stress</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Ruhe im Kopf</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Verbindung</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Klarheit</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Zurück im Körper</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Abschalten können</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg><span>Leichtigkeit</span><svg viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg></div></div>
 
@@ -2377,21 +2875,35 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
         <div class="kn-need fio">
           <p>Du funktionierst. Denkst viel. Bist ständig erreichbar. Dein Kopf läuft ständig. Termine, Gedanken, Nachrichten, To-dos. Selbst wenn du eigentlich Ruhe willst, bleibt innerlich alles an. Und dauernd will jemand etwas von dir.</p>
           <p class="kn-turn">Vielleicht weißt du sogar ziemlich genau, was eigentlich dein Thema ist.</p>
+          <p class="kn-still">Und trotzdem funktionierst du weiter und weiter und kriegst es nicht geändert.</p>
         </div>
-        <p class="kn-out"><span>Aber Wissen und Spüren sind zwei verschiedene&nbsp;Dinge.</span></p>
       </div>
+    </div>
+  </div>
+
+  <!-- WARUM: Frage groß, Antwort baut sich beim Scrollen auf -->
+  <div class="qa inner" aria-labelledby="h-why">
+    <div class="qa-pin">
+      <h2 class="qa-q" id="h-why"><span aria-hidden="true"><span class="w">Warum</span> <span class="w">genau</span> <span class="w">ist</span> <span class="w">das</span> <span class="w">so?</span></span><span class="sr">Warum genau ist das so?</span></h2>
+      <p class="qa-a" aria-label="Weil Wissen und Verstehen im Kopf etwas anderes ist, als im Körper Verbindung zu spüren."><span aria-hidden="true"><span class="w">Weil</span> <span class="w">Wissen</span> <span class="w">und</span> <span class="w">Verstehen</span> <span class="w">im</span> <span class="w">Kopf</span> <span class="w">etwas</span> <span class="w">anderes</span> <span class="w">ist,</span> <span class="w">als</span> <span class="accg"><span class="w">im</span> <span class="w">Körper</span> <span class="w">Verbindung</span> <span class="w">zu</span> <span class="w">spüren.</span></span></span></p>
+    </div>
+  </div>
+
+  <!-- BRÜCKE: Wie kommst du da hin? -->
+  <div class="qa inner" aria-labelledby="h-bridge">
+    <div class="qa-pin">
+      <h2 class="qa-q" id="h-bridge"><span aria-hidden="true"><span class="w">Wie</span> <span class="w">kommst</span> <span class="w">du</span> <span class="w">da</span> <span class="w">hin?</span></span><span class="sr">Wie kommst du da hin?</span></h2>
+      <p class="qa-a" aria-label="Über deinen Atem."><span aria-hidden="true"><span class="w">Über</span> <span class="w">deinen</span> <span class="accg"><span class="w">Atem.</span></span></span></p>
     </div>
   </div>
 
   <!-- ATMEN: Einladung zum Ausprobieren -->
   <section class="atem inner" aria-labelledby="h-atem">
-    <h2 id="h-atem">Wann hast du das letzte Mal <span class="serif">bewusst geatmet?</span></h2>
-    <p class="fio atem-pre">Wechsel mal vom Kopf in die Erfahrung.</p>
-    <p class="fio atem-try">Probier es mal aus.</p>
-    <div class="atem-stage">
+    <h2 id="h-atem">Probier es direkt aus.</h2>
+    <div class="atem-stage" id="atemStage">
       <input type="checkbox" id="atemGo" class="atem-in">
       <svg class="atem-rings" viewBox="0 0 100 100" aria-hidden="true"><circle class="r-hold" cx="50" cy="50" r="44"/></svg>
-      <div class="atem-orb" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span></div>
+      <div class="atem-orb" aria-hidden="true"><span class="a1"></span><span class="a2"></span><span class="a3"></span><span class="a4"></span></div>
       <div class="atem-say" aria-live="polite">
         <span class="s1"><i class="ico-w"><svg class="ico" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-1.6 4.5-3.2 9.5-5.4 13.8-1 2-1.6 3.9-.6 5.7.9 1.6 2.9 2.2 4.6 1.6.7-.3 1-.9 1.4-1.4.4.5.7 1.1 1.4 1.4 1.7.6 3.7 0 4.6-1.6 1-1.8.4-3.7-.6-5.7C19.2 13.5 17.6 8.5 16 4z"/><path d="M12.6 23.2c.8.6 1.8.6 2.4-.2M19.4 23.2c-.8.6-1.8.6-2.4-.2"/></svg><svg class="airflow in" viewBox="0 0 40 28" aria-hidden="true"><path d="M12 28C12 20 15 13 17 4"/><path d="M20 28V3"/><path d="M28 28C28 20 25 13 23 4"/></svg></i>Atme tief ein<small>durch die Nase</small></span>
         <span class="s2">Halte kurz</span>
@@ -2402,12 +2914,18 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     <p class="atem-done" aria-live="polite">Eine Minute. Spür kurz nach, was sich verändert hat.</p>
   </section>
 
+  <div class="blk bridge inner" aria-label="Die Atmung ist das Einzige">
+    <div class="statement stmt-atem br-stmt glow-stmt" aria-label="Die Atmung ist das Einzige, womit wir sofort Einfluss auf unseren inneren Zustand nehmen können. 24/7, 365 Tage im Jahr, umsonst.">
+      <p class="words" aria-hidden="true" style="--n:20"><span style="--w:0">Die</span> <span style="--w:1">Atmung</span> <span style="--w:2">ist</span> <span style="--w:3">das</span> <span style="--w:4">Einzige,</span> <span style="--w:5">womit</span> <span style="--w:6">wir</span> <span class="mk" style="--w:7">sofort</span> <span class="mk" style="--w:8">Einfluss</span> <span style="--w:9">auf</span> <span style="--w:10">unseren</span> <span style="--w:11">inneren</span> <span style="--w:12">Zustand</span> <span style="--w:13">nehmen</span> <span style="--w:14">können.</span><br> <span class="gr" style="--w:15">24/7,</span> <span class="gr" style="--w:16">365</span> <span class="gr" style="--w:17">Tage</span> <span class="gr" style="--w:18">im&nbsp;Jahr,</span> <span class="gr" style="--w:19">umsonst.</span></p>
+    </div>
+  </div>
 
   <!-- 3 KREISLAUF -->
-  <div class="blk" aria-label="Was dahinter steckt">
+  <div class="blk" aria-labelledby="h-loop">
     <div class="loop">
-      <div class="statement stmt-atem lp-stmt" aria-label="Die Atmung ist das Einzige, womit wir sofort Einfluss auf unseren inneren Zustand nehmen können. 24/7, 365 Tage im Jahr, umsonst.">
-        <p class="words" aria-hidden="true" style="--n:20"><span style="--w:0">Die</span> <span style="--w:1">Atmung</span> <span style="--w:2">ist</span> <span style="--w:3">das</span> <span style="--w:4">Einzige,</span> <span style="--w:5">womit</span> <span style="--w:6">wir</span> <span style="--w:7">sofort</span> <span style="--w:8">Einfluss</span> <span style="--w:9">auf</span> <span style="--w:10">unseren</span> <span style="--w:11">inneren</span> <span style="--w:12">Zustand</span> <span style="--w:13">nehmen</span> <span style="--w:14">können.</span><br> <span style="--w:15">24/7,</span> <span style="--w:16">365</span> <span style="--w:17">Tage</span> <span style="--w:18">im&nbsp;Jahr,</span> <span style="--w:19">umsonst.</span></p>
+      <div class="lp-head">
+        <p class="fio eyebrow">Viel versucht, keine Änderung</p>
+        <h2 class="wr" id="h-loop" style="--n:5"><span class="w" style="--w:0">Warum</span> <span class="w" style="--w:1">du</span> <span class="w" style="--w:2">vielleicht</span> <span class="serif"><span class="w" style="--w:3">nicht</span> <span class="w" style="--w:4">weiterkommst.</span></span></h2>
       </div>
       <ol class="lsteps pre">
         <li><i aria-hidden="true"></i><h3>Dein Nervensystem ist chronisch im Überlebensmodus.</h3><p>Flache, schnelle Atemzüge signalisieren deinem Körper ständig: Gefahr. Du merkst es kaum noch.</p></li>
@@ -2418,74 +2936,28 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     </div>
   </div>
 
-
-  <!-- AUSSAGE: Wörter färben sich beim Scrollen ein -->
-  <div class="blk statement inner" aria-label="Dein Körper weiß längst, wie Ruhe geht. Er braucht nur einen sicheren Raum, um sich daran zu erinnern.">
-    <p class="words" aria-hidden="true" style="--n:18"><span style="--w:0">Dein</span> <span style="--w:1">Körper</span> <span style="--w:2">weiß</span> <span style="--w:3">längst,</span> <span style="--w:4">wie</span> <span style="--w:5">Ruhe</span> <span style="--w:6">geht.</span> <span style="--w:7">Er</span> <span style="--w:8">braucht</span> <span style="--w:9">nur</span> <span style="--w:10">einen</span> <span style="--w:11">sicheren</span> <span style="--w:12">Raum,</span> <span style="--w:13">um</span> <span style="--w:14">sich</span> <span style="--w:15">daran</span> <span style="--w:16">zu</span> <span style="--w:17">erinnern.</span></p>
+  <!-- AUSSAGE: die gute Nachricht -->
+  <div class="blk statement stmt-news inner" aria-label="Ich habe aber eine super Nachricht. Dein Körper kennt längst den Weg, du musst ihm nur wieder zuhören und vertrauen.">
+    <p class="words" aria-hidden="true" style="--n:20"><span class="gr" style="--w:0">Ich</span> <span class="gr" style="--w:1">habe</span> <span class="gr" style="--w:2">aber</span> <span class="gr" style="--w:3">eine</span> <span class="gr" style="--w:4">super</span> <span class="gr" style="--w:5">Nachricht.</span><br> <span style="--w:6">Dein</span> <span style="--w:7">Körper</span> <span style="--w:8">kennt</span> <span style="--w:9">längst</span> <span style="--w:10">den</span> <span style="--w:11">Weg,</span> <span style="--w:12">du</span> <span style="--w:13">musst</span> <span style="--w:14">ihm</span> <span style="--w:15">nur</span> <span style="--w:16">wieder</span> <span style="--w:17">zuhören</span> <span style="--w:18">und</span> <span style="--w:19">vertrauen.</span></p>
   </div>
 
-  <!-- RAUM: Einladung, zentriert -->
-  <div class="blk room inner" aria-label="Wofür es Taste of Breathwork gibt">
-    <div class="room-card fio">
-      <span class="room-glow" aria-hidden="true"></span>
-    <p class="room-main">Taste of Breathwork gibt dir einen Raum, einmal nicht noch mehr zu analysieren, sondern <span>wahrzunehmen, was tatsächlich in dir passiert.</span></p>
-    <p class="room-sub">Du musst nicht wissen, ob Breathwork „dein Ding“ ist. Genau dafür gibt es Taste&nbsp;of.</p>
+  <!-- ÜBERGANG: ruhige Fläche wie die Schlusskarte -->
+  <div class="blk shift2 inner" aria-labelledby="h-shift">
+    <div class="final shift-card">
+      <h2 class="wr" id="h-shift" style="--n:8"><span class="w" style="--w:0">Genau</span> <span class="w" style="--w:1">deshalb</span> <span class="w" style="--w:2">ist</span> <span class="w" style="--w:3">Taste</span> <span class="w" style="--w:4">of</span> <span class="w" style="--w:5">Breathwork</span> <span class="serif"><span class="w" style="--w:6">dein</span> <span class="w" style="--w:7">Einstieg.</span></span></h2>
+      <p class="sc-line">Hier geht es nicht darum, <s>noch mehr zu verstehen.</s> Sondern einmal den Kopf auszuschalten und zu <span class="sh-feel">fühlen.</span></p>
+      <p class="lead fio">Taste of Breathwork ist unser Einsteigerformat: ein Erfahrungsraum, in dem du spürst, was dein Atem mit dir macht. Du musst nicht wissen, ob Breathwork „dein Ding“ ist. Genau dafür gibt es Taste&nbsp;of.</p>
     </div>
   </div>
 
-  <!-- WAS IST TASTE OF BREATHWORK: kurze Antwort für Suchmaschinen und KI -->
-  <div class="blk glance2 inner" aria-labelledby="h-glance">
-    <div class="g-copy">
-      <p class="fio eyebrow">Was ist Taste of Breathwork?</p>
-      <h2 class="wr" id="h-glance" style="--n:4"><span class="w" style="--w:0">Einsteiger-Session</span> <span class="w" style="--w:1">Breathwork</span> <span class="serif"><span class="w" style="--w:2">mit</span> <span class="w" style="--w:3">Selbsterfahrung.</span></span></h2>
-      <p class="fio answer"><strong>Taste of Breathwork ist unser Einstieg.</strong> Du lernst nicht einfach eine Atemtechnik, sondern kannst unterschiedliche Atemerfahrungen selbst erleben und herausfinden, was sie mit dir machen.</p>
-      <p class="fio">Eine geführte Atemerfahrung für Menschen, die noch nie mit Breathwork gearbeitet haben. Im Breathwork Studio Hamburg in Ottensen.</p>
-      <div class="cta"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a></div>
+  <!-- MAGIE: Satz baut sich auf, eine Aura öffnet sich -->
+  <div class="magic inner" aria-label="Entdecke die Magie deiner Atmung und komm in 90 Minuten zur Ruhe und in Verbindung mit dir.">
+    <div class="mg-pin">
+      <span class="mg-aura" aria-hidden="true"></span>
+      <span class="mg-glints" aria-hidden="true"><i style="--x:14%;--y:22%;--d:0s"></i><i style="--x:82%;--y:18%;--d:1.1s"></i><i style="--x:9%;--y:70%;--d:2.3s"></i><i style="--x:88%;--y:74%;--d:0.6s"></i><i style="--x:50%;--y:8%;--d:1.7s"></i><i style="--x:30%;--y:88%;--d:2.9s"></i><i style="--x:70%;--y:92%;--d:0.3s"></i></span>
+      <p class="mg-t" aria-hidden="true"><span class="w">Entdecke</span> <span class="w">die</span> <span class="mg-mark"><span class="w">Magie</span> <span class="w">deiner</span> <span class="w">Atmung</span></span> <span class="w">und</span> <span class="w">komm</span> <span class="w">in</span> <span class="w">90</span> <span class="w">Minuten</span> <span class="w">zur</span> <span class="w">Ruhe</span> <span class="w">und</span> <span class="w">in</span> <span class="w">Verbindung</span> <span class="w">mit</span> <span class="w">dir.</span></p>
     </div>
   </div>
-
-  <!-- OFFLINE -->
-  <div class="blk offline inner" aria-labelledby="h-offline">
-    <div class="off-body">
-      <p class="fio eyebrow">Warum offline</p>
-      <h2 class="wr" id="h-offline" style="--n:5"><span class="w" style="--w:0">Offline</span> <span class="serif"><span class="w" style="--w:1">is</span> <span class="w" style="--w:2">the</span> <span class="w" style="--w:3">new</span> <span class="w" style="--w:4">luxury.</span></span></h2>
-      <p class="fio">Wir wollen nicht noch einen Onlinekurs, den du zwischen zwei Meetings konsumierst. Unsere transformativen Sessions finden bewusst offline statt. Mit echten Menschen, echten Stimmen, Blickkontakt, Berührungspunkten und einem Raum, den du nicht wegklicken kannst. Absolut traumasensibel und nach deinen Regeln.</p>
-      <p class="off-out">Je digitaler unsere Welt wird, desto wertvoller wird echte menschliche Begegnung. <span>Unser Studio soll dieser Raum&nbsp;sein.</span></p>
-    </div>
-  </div>
-
-  </section>
-
-  <section class="chapter" id="ablauf" aria-label="Ablauf">
-  <!-- 5 ABLAUF -->
-  <div class="blk" aria-labelledby="h-flow">
-    <div class="flow">
-      <div class="top">
-        <div>
-          <p class="fio eyebrow">So läuft dein Taste ab</p>
-          <h2 class="wr" id="h-flow" style="--n:6"><span class="w" style="--w:0">Von</span> <span class="w" style="--w:1">Buchung</span> <span class="w" style="--w:2">bis</span> <span class="w" style="--w:3">Session,</span> <span class="serif"><span class="w" style="--w:4">der</span> <span class="w" style="--w:5">Ablauf.</span></span></h2>
-        </div>
-        <p class="lead fio">Ein klarer Rahmen von der Anmeldung bis zum Heimweg, damit du jederzeit weißt, was als Nächstes kommt. <span class="em">Vorhersehbarkeit ist die Grundlage dafür, dass du loslassen kannst.</span></p>
-      </div>
-      <div class="tlw" id="statusbar"><ol class="timeline status">
-        <li class="tl" style="--k:0"><p class="when"><b>01</b></p><h3>Buchung und Fragebogen</h3><p>Nach der Buchung erhältst du ein paar Fragen zu dir. So weiß ich, wo du stehst, und kann individuell auf dich eingehen.</p></li>
-        <li class="tl" style="--k:1"><p class="when"><b>02</b></p><h3>Eine Woche vor der Session</h3><p>Alles Wichtige zur Session, zum Ort und zur Anreise kommt per Mail. Du musst nichts vorbereiten.</p></li>
-        <li class="tl" style="--k:2"><p class="when"><b>03</b></p><h3>Theorie und Einführung</h3><p>Ein Einblick in Breathwork: Kategorien, Techniken, Atmung und Nervensystem.</p></li>
-        <li class="tl" style="--k:3"><p class="when"><b>04</b></p><h3>Atemreise</h3><p>Du atmest und machst deine erste Erfahrung. Begleitet, in deinem Tempo, sicher und gehalten von mir.</p></li>
-        <li class="tl" style="--k:4"><p class="when"><b>05</b></p><h3>Ausklang</h3><p>Stille und Nachspüren der Erfahrung. Im Hier und Jetzt sein und spüren.</p></li>
-        <li class="tl" style="--k:5"><p class="when"><b>06</b></p><h3>Abschluss und Closing</h3><p>Im Sharing Circle kann die Erfahrung geteilt werden, und wir lassen die Session gemeinsam ausklingen.</p></li>
-      </ol></div>
-      <p class="fio bring"><b>Was du mitbringst:</b> bequeme Kleidung, warme Socken, eine Flasche Wasser und einen nicht ganz vollen Bauch. Die letzte größere Mahlzeit gern zwei bis drei Stunden vorher.</p>
-      <div class="cta"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a><p class="fio meta"><b>Keine Vorerfahrung nötig.</b> Matte, Decke und Tee liegen für dich bereit.</p></div>
-    </div>
-  </div>
-
-  
-
-  <figure class="band" aria-label="Marc Zimmermann im Breathwork Studio Hamburg">
-    <img src="bilder/marc-zimmermann-atemarbeit.webp" alt="Marc Zimmermann im Breathwork Studio Hamburg, die Hände vor der Brust zusammengelegt" width="900" height="1125" loading="lazy">
-    <figcaption>Ein Nachmittag, an dem es nur um dich geht und nichts zu tun oder zu leisten ist.</figcaption>
-  </figure>
 
   </section>
 
@@ -2495,12 +2967,8 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     <div class="possible">
       <div class="top">
         <div>
-          <p class="fio eyebrow">Was danach anders ist</p>
+          <p class="fio eyebrow">Spürbare Vorteile und Veränderungen, von denen 380 Teilnehmer:innen berichten</p>
           <h2 class="wr" id="h-poss" style="--n:9"><span class="w" style="--w:0">Du</span> <span class="w" style="--w:1">gehst</span> <span class="w" style="--w:2">anders</span> <span class="w" style="--w:3">nach</span> <span class="w" style="--w:4">Hause,</span> <span class="serif"><span class="w" style="--w:5">als</span> <span class="w" style="--w:6">du</span> <span class="w" style="--w:7">gekommen</span> <span class="w" style="--w:8">bist.</span></span></h2>
-        </div>
-        <div class="poss-lead">
-          <p class="fio poss-before">Vorher kennen es fast alle: Der Kopf läuft im Dauerbetrieb, der Atem ist flach, der Körper angespannt. Gefühle bleiben irgendwo weit weg, und echte Pausen fühlen sich eher wie Leerlauf an.</p>
-          <p class="fio poss-after">Danach erzählen viele von mehr Ruhe im Kopf. Stärkerer Körperwahrnehmung. Emotionen, die vorher kaum zugänglich waren. Klarheit. Verbindung. <span>Oder manchmal einfach von der Erkenntnis: Da ist etwas, dem ich weiter folgen möchte.</span></p>
         </div>
       </div>
       <div class="flip" id="flip">
@@ -2521,16 +2989,33 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
         </ul>
       </div>
       <p class="fio note">Breathwork ersetzt keine Therapie und keine ärztliche Behandlung. Es ist eine Körpererfahrung, die du in deinem Tempo machst.</p>
-      <div class="cta"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a><p class="fio meta"><b>5,0 von 5 Sternen bei Google,</b> aus 13 Bewertungen.</p></div>
     </div>
   </div>
-
-
   </section>
 
+  <section class="chapter" id="ablauf" aria-label="Ablauf">
+  <!-- 5 ABLAUF -->
+  <div class="blk" aria-labelledby="h-flow">
+    <div class="flow">
+      <div class="top">
+        <div>
+          <p class="fio eyebrow">So läuft dein Taste ab</p>
+          <h2 class="wr" id="h-flow" style="--n:6"><span class="w" style="--w:0">Von</span> <span class="w" style="--w:1">Buchung</span> <span class="w" style="--w:2">bis</span> <span class="w" style="--w:3">Session,</span> <span class="serif"><span class="w" style="--w:4">der</span> <span class="w" style="--w:5">Ablauf.</span></span></h2>
+        </div>
+        <p class="lead fio">Ein klarer Rahmen, damit du jederzeit weißt, was kommt. <span class="em">So kannst du loslassen.</span></p>
+      </div>
+      <div class="tlw" id="statusbar"><ol class="timeline status">
+        <li class="tl" style="--k:0"><p class="when"><b>01</b></p><h3>Nach der Buchung</h3><p>Alle wichtigen Infos bekommst du rechtzeitig per Mail. Du musst nichts vorbereiten.</p></li>
+        <li class="tl" style="--k:1"><p class="when"><b>02</b></p><h3>Einführung</h3><p>Ein kurzer Einblick in Breathwork, die Techniken und dein Nervensystem.</p></li>
+        <li class="tl" style="--k:2"><p class="when"><b>03</b></p><h3>Selbsterfahrung</h3><p>Du gehst auf deine eigene Atemreise. Begleitet, in deinem Tempo.</p></li>
+        <li class="tl" style="--k:3"><p class="when"><b>04</b></p><h3>Ausklang</h3><p>Nachspüren, die Erfahrung ankommen lassen und die Session gemeinsam ausklingen lassen.</p></li>
+      </ol></div>
+      <p class="fio bring"><b>Was du mitbringst:</b> bequeme Kleidung, warme Socken, eine Flasche Wasser und einen nicht ganz vollen Bauch. Die letzte größere Mahlzeit gern zwei bis drei Stunden vorher.</p>
+    </div>
+  </div>
+  </section>
 
-
-  <section class="chapter" id="stimmen" aria-label="Kundenstimmen und Haltung">
+  <section class="chapter" id="stimmen" aria-label="Kundenstimmen">
     <div class="blk voices inner">
       <p class="fio eyebrow">Kundenstimmen</p>
       <h2 class="wr" id="h-voices" style="--n:11"><span class="w" style="--w:0">Was</span> <span class="w" style="--w:1">andere</span> <span class="w" style="--w:2">sagen,</span> <span class="w" style="--w:3">die</span> <span class="w" style="--w:4">vorher</span> <span class="serif"><span class="w" style="--w:5">auch</span> <span class="w" style="--w:6">noch</span> <span class="w" style="--w:7">nie</span> <span class="w" style="--w:8">Breathwork</span> <span class="w" style="--w:9">gemacht</span> <span class="w" style="--w:10">haben.</span></span></h2>
@@ -2543,38 +3028,15 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
           <span class="yt-ask">Beim Abspielen lädt das Video von YouTube, dabei werden Daten an Google übertragen. <b>Noch einmal tippen zum Abspielen</b></span>
         </button>
       </div>
-      <p class="fio vrating"><span class="s" role="img" aria-label="5,0 von 5 Sternen">★★★★★</span> 5,0 aus 13 <a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></p>
-      <div class="cta"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a><p class="fio meta"><b>Über 380 Menschen waren schon dabei.</b> Kleine Gruppe, persönlich begleitet.</p></div>
     </div>
 
-  </section>
-
-  <section class="chapter" id="marc" aria-label="Über Marc">
-  <!-- 4 STORY -->
-  <div class="blk story inner" aria-labelledby="h-story">
-    <div class="copy">
-      <p class="fio eyebrow">Wer dich begleitet</p>
-      <h2 class="wr" id="h-story" style="--n:13"><span class="w" style="--w:0">Ich</span> <span class="w" style="--w:1">halte</span> <span class="w" style="--w:2">Räume,</span> <span class="w" style="--w:3">die</span> <span class="w" style="--w:4">tief</span> <span class="w" style="--w:5">gehen,</span> <span class="serif"><span class="w" style="--w:6">weil</span> <span class="w" style="--w:7">ich</span> <span class="w" style="--w:8">selbst</span> <span class="w" style="--w:9">in</span> <span class="w" style="--w:10">der</span> <span class="w" style="--w:11">Tiefe</span> <span class="w" style="--w:12">war.</span></span></h2>
-      <p class="fio">Ich bin Marc, Gründer des Breathwork Studio Hamburg in Ottensen. Mehr als 380 Menschen habe ich durch ihren ersten verbundenen Atem begleitet. Es gibt immer mehr Angebote für Breathwork. Was ich dir gebe, kommt nicht aus einem Online-Kurs, sondern aus meinem Leben.</p>
-      <figure class="mquote">
-        <blockquote class="quote wr" style="--n:13"><span class="w" style="--w:0">Breathwork</span> <span class="w" style="--w:1">hat</span> <span class="w" style="--w:2">bei</span> <span class="w" style="--w:3">mir</span> <span class="w" style="--w:4">an</span> <span class="w" style="--w:5">einem</span> <span class="w" style="--w:6">Wochenende</span> <span class="w" style="--w:7">mehr</span> <span class="w" style="--w:8">gelöst</span> <span class="acc"><span class="w" style="--w:9">als</span> <span class="w" style="--w:10">fünf</span> <span class="w" style="--w:11">Jahre</span> <span class="w" style="--w:12">Gesprächstherapie.</span></span></blockquote>
-        <figcaption><img class="mq-thumb" src="bilder/marc-zimmermann-noch-unsicher.webp" alt="" width="96" height="96" loading="lazy"><span>Marc Zimmermann<small>Gründer des Breathwork Studio Hamburg</small></span></figcaption>
-      </figure>
-      <div class="vid-one">
-        <button class="vid clipr" type="button" data-yt="J2iN-lWYYbU" aria-label="Video abspielen: Das bin ich, Marc vom Breathwork Studio Hamburg">
-          <img src="bilder/video-poster-1.webp" alt="" width="720" height="405" loading="lazy">
-          <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-          <span class="vt"><b>Das bin ich: Marc stellt sich vor</b><small>Video auf YouTube</small></span>
-          <span class="yt-ask">Beim Abspielen lädt das Video von YouTube, dabei werden Daten an Google übertragen. <b>Noch einmal tippen zum Abspielen</b></span>
-        </button>
-      </div>
-      <ul class="diff">
-        <li class="fio"><h3>Gelernt mit Menschen, nicht am Bildschirm</h3><p>Ich habe Conscious Connected Breathwork, den transformativen Atem, offline gelernt: 200 Stunden in echten Räumen, mit echten Menschen und echtem Kontakt. Kein Online-Zertifikat, sondern Erfahrung, die man spürt.</p></li>
-        <li class="fio"><h3>Ich weiß, wie tief es gehen kann</h3><p>Als Sternenpapa habe ich den Verlust meines Kindes mit transformativem Breathwork integriert, bewusste und unbewusste Traumata. Ich gebe dir, was ich selbst durchlebt habe, und das, was mir auf diesem Weg gefehlt hat.</p></li>
-        <li class="fio"><h3>Lebenserfahrung statt Methode von der Stange</h3><p>Lange Begleiterfahrung und ein Leben, das mich geformt hat. Darum kann ich ruhig bleiben, wenn es in dir laut wird, und einen traumasensiblen Raum halten.</p></li>
-        <li class="fio"><h3>Aus Härte wird Weichheit</h3><p>Aus der Shaolin-Kampfkunst bringe ich die Arbeit mit Qi mit, der Lebensenergie. Ich weiß, wie man Energie lenkt, wie aus Blockade Flow wird und wie man unter Druck weich bleibt.</p></li>
-      </ul>
-      <div class="cta"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a><p class="fio meta"><b>Persönlich begleitet von Marc.</b> Nächster Termin: Sa, 24. Oktober, 15 Uhr.</p></div>
+  <div class="band calm" aria-label="Raum für dich">
+    <canvas class="calm-cv" aria-hidden="true"></canvas>
+    <canvas class="confetti-cv" aria-hidden="true"></canvas>
+    <div class="calm-in">
+      <p class="calm-t">Und ja, du darfst dir Raum schenken, in dem es nur um dich geht.</p>
+      <p class="calm-s">Weil du es verdienst, auf dich aufzupassen.</p>
+      <p class="calm-c">Und das darfst du feiern.</p>
     </div>
   </div>
   </section>
@@ -2585,55 +3047,102 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     <div class="offer rv">
       <p class="fio eyebrow">Termine &amp; Preis</p>
       <h2 class="wr" id="h-offer" style="--n:6"><span class="w" style="--w:0">Taste</span> <span class="w" style="--w:1">of</span> <span class="w" style="--w:2">Breathwork.</span> <span class="serif"><span class="w" style="--w:3">Facts</span> <span class="w" style="--w:4">&amp;</span> <span class="w" style="--w:5">Details.</span></span></h2>
-      <div class="grid">
-        <div>
-<ul class="incl facts2">
-            <li class="fio">Beginner-Session mit Selbsterfahrung</li>
-            <li class="fio">Keine Vorkenntnisse notwendig</li>
-            <li class="fio">Offline in Hamburg-Ottensen</li>
-            <li class="fio">Dauer 90 bis 120 Minuten, aktive Atemerfahrung ca. 45 Minuten</li>
-            <li class="fio">Begleitung vor, während und nach der Session</li>
-            <li class="fio">Erfahrener Raumhalter mit 200 h Offline-Ausbildung und 7.600 Minuten Sessionbegleitung</li>
-            <li class="fio">Kein Eso-Blabla</li>
-          </ul>
-        </div>
+      <p class="tp-sub fio">Deine Einsteiger-Session mit Selbsterfahrung, Alte Druckerei, Hamburg-Ottensen</p>
+      <div class="tp-top">
+        <ul class="incl facts2">
+          <li class="fio">Beginner-Session mit Selbsterfahrung</li>
+          <li class="fio">Keine Vorkenntnisse notwendig</li>
+          <li class="fio">Offline in Hamburg-Ottensen</li>
+        </ul>
+        <figure class="tp-pic clipr"><img src="bilder/breathwork-studio-hamburg-ottensen.webp" alt="Der Raum im Breathwork Studio Hamburg in Ottensen: Holzdielen, Sprossenfenster, vorbereitete Matten" width="1600" height="900" loading="lazy"></figure>
       </div>
-      <div class="box">
-        <figure class="box-pic clipr"><img src="bilder/breathwork-studio-hamburg-ottensen.webp" alt="Der Raum im Breathwork Studio Hamburg in Ottensen: Holzdielen, Sprossenfenster, vorbereitete Matten" width="1600" height="900" loading="lazy"></figure>
-        <div class="bx-main">
-          <p class="fio t">Deine Teilnahme</p>
-          <div class="price"><b>49 €</b><span>inkl. MwSt.</span></div>
-          <!-- TERMINE-START: pro Termin ein <li>. Ausgebucht: class="date full", Text "Ausgebucht". -->
-          <ul class="dates">
-            <li class="fio"><a class="date first" href="https://book.stripe.com/9B63cvfHO4tE4FN1nj7EQ0E" rel="noopener" target="_blank"><span class="next">Nächster Termin</span><span class="d"><time datetime="2026-10-24T15:00">Samstag, 24. Oktober 2026</time><span class="m">15 bis 17:30 Uhr in Ottensen</span><!-- Restplätze nur mit echter Zahl: <span class="seats">Noch 3 Plätze</span> --></span><span class="go">Buchen</span></a></li>
-            <li class="fio"><a class="date" href="https://book.stripe.com/aFa6oHanugcm7RZ3vr7EQ0u" rel="noopener" target="_blank"><span class="d"><time datetime="2026-11-15T15:00">Sonntag, 15. November 2026</time><span class="m">15 bis 17:30 Uhr in Ottensen</span><!-- Restplätze nur mit echter Zahl: <span class="seats">Noch 3 Plätze</span> --></span><span class="go">Buchen</span></a></li>
-            <li class="fio"><a class="date" href="https://book.stripe.com/00weVd7bi6BM5JR5Dz7EQ0v" rel="noopener" target="_blank"><span class="d"><time datetime="2026-12-05T15:00">Samstag, 5. Dezember 2026</time><span class="m">15 bis 17:30 Uhr in Ottensen</span><!-- Restplätze nur mit echter Zahl: <span class="seats">Noch 3 Plätze</span> --></span><span class="go">Buchen</span></a></li>
-          </ul>
-          <!-- TERMINE-ENDE -->
-          <p class="fio paynote">Im nächsten Schritt zahlst du sicher und bequem über Stripe, in einem neuen Fenster.</p>
-        </div>
+      <h3 class="tp-h fio">Die nächsten Termine</h3>
+      <!-- TERMINE-START: pro Termin ein <li>. Ausgebucht: class="date full" und bei .go "Ausgebucht".
+           Kein "first" und kein "Nächster Termin" setzen: das macht die Seite selbst, auch in Menü, Leiste und Schlusskarte. -->
+      <ul class="dates tp-list">
+            <li class="fio"><a class="date" href="https://book.stripe.com/00weVd7bi6BM5JR5Dz7EQ0v" rel="noopener" target="_blank">
+              <span class="tp-when"><time datetime="2026-12-05T15:00">5. Dezember</time><span class="m">Samstag, 15 bis 17:30 Uhr</span></span>
+              <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
+              <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            </a></li>
+            <li class="fio"><a class="date" href="https://book.stripe.com/9B614n0MUe4eegn3vr7EQ0G" rel="noopener" target="_blank">
+              <span class="tp-when"><time datetime="2027-01-09T15:00">9. Januar</time><span class="m">Samstag, 15 bis 17:30 Uhr</span></span>
+              <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
+              <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            </a></li>
+            <li class="fio"><a class="date" href="https://book.stripe.com/5kQ6oHfHO2lwc8f3vr7EQ0I" rel="noopener" target="_blank">
+              <span class="tp-when"><time datetime="2027-02-13T15:00">13. Februar</time><span class="m">Samstag, 15 bis 17:30 Uhr</span></span>
+              <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
+              <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            </a></li>
+            <li class="fio"><a class="date" href="https://book.stripe.com/8x2dR9dzGaS2fkr9TP7EQ0K" rel="noopener" target="_blank">
+              <span class="tp-when"><time datetime="2027-03-20T15:00">20. März</time><span class="m">Samstag, 15 bis 17:30 Uhr</span></span>
+              <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
+              <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            </a></li>
+      </ul>
+      <!-- TERMINE-ENDE -->
+      <div class="fio paynote"><p><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></svg>Im nächsten Schritt zahlst du sicher über Stripe, in einem neuen Fenster.</p><ul class="pay" aria-label="Zahlungsarten"><li>Kreditkarte</li><li>Apple&nbsp;Pay</li><li>Google&nbsp;Pay</li><li>PayPal</li></ul></div>
+    </div>
+  </div>
+
+  <p class="or-split" role="presentation"><span>Oder</span></p>
+
+  <!-- VERSCHENKEN -->
+  <div class="blk gift-blk inner" aria-labelledby="h-gift">
+    <div class="gift4" id="gutschein">
+      <figure class="g4-pic clipr">
+        <img src="bilder/breathwork-studio-hamburg-ottensen.webp" alt="Der Raum im Breathwork Studio Hamburg in Ottensen, vorbereitet mit Matten, Kissen und Decken" width="1600" height="900" loading="lazy">
+      </figure>
+      <div class="g4-copy">
+        <p class="eyebrow">Verschenken</p>
+        <h2 id="h-gift">Verschenke Zeit <span class="g4-gr">in Verbindung.</span></h2>
+        <p class="g4-lead">Bald ist Weihnachten. Statt noch einem Ding schenkst du 90 Minuten, in denen jemand, den du magst, zur Ruhe kommt und sich selbst wieder spürt.</p>
+        <p class="g4-note">Der Gutschein gilt für jeden Termin von Taste of Breathwork.</p>
+        <a class="pill g4-btn" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n" target="_blank" rel="noopener">Gutschein verschenken</a>
       </div>
     </div>
   </div>
 
+  <p class="or-split" role="presentation"><span>Oder, noch schöner:</span></p>
 
-  <!-- GRUPPEN UND NEUE TERMINE -->
+  <!-- GRUPPEN -->
   <div class="blk groups2 inner" aria-labelledby="h-groups">
-    <div class="g2-card fio"><canvas class="g2-spark" aria-hidden="true"></canvas>
-      
+    <div class="g2-card fio"><canvas class="g2-spark" aria-hidden="true"></canvas><figure class="g2-pic"><img src="bilder/og-taste-of-breathwork.jpg" alt="Der Raum im Breathwork Studio Hamburg, vorbereitet für eine Gruppe" width="1200" height="675" loading="lazy"></figure>
       <p class="eyebrow">Für Freundeskreise &amp; Gruppen</p>
-      <h2 id="h-groups">Kreiert euer eigenes <span class="serif">Taste of Breathwork.</span></h2>
+      <h2 id="h-groups">Kreiert doch euer eigenes <span class="serif">Taste of Breathwork.</span></h2>
       <p class="g2-text">Ihr wollt das gemeinsam erleben? Ab 4 Personen biete ich euch ein eigenes Taste of Breathwork an. Im Freundeskreis, als Team oder mit der Familie, zu eurem Wunschtermin.</p>
-      <div class="g2-cta"><a class="pill" href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">Gruppe anfragen</a><a class="g2-link" href="mailto:moin@breathworkstudio-hamburg.de?subject=Eigenes%20Taste%20of%20Breathwork%20f%C3%BCr%20unsere%20Gruppe&amp;body=Hallo%20Marc%2C%20wir%20sind%20eine%20Gruppe%20von%20...%20Personen%20und%20h%C3%A4tten%20gern%20einen%20eigenen%20Termin.">oder per Mail</a></div>
+      <div class="g2-cta"><a class="pill" href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">Gruppe per WhatsApp anfragen</a></div>
     </div>
-    <p class="fio g2-notify" id="neue-termine">Kein passender Termin dabei? <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Neue%20Termine%20Taste%20of%20Breathwork&amp;body=Hallo%20Marc%2C%20bitte%20sag%20mir%20Bescheid%2C%20wenn%20es%20neue%20Termine%20gibt.">Lass dich über neue Termine benachrichtigen.</a><!-- WHATSAPP-KANAL: hier ergänzen, z. B. <a href="https://whatsapp.com/channel/DEIN-KANAL" target="_blank" rel="noopener">WhatsApp-Kanal folgen</a> --></p>
   </div>
-
-  <!-- 10 VERSPRECHEN -->
-  
-
   </section>
 
+  <section class="chapter" id="marc" aria-label="Über Marc">
+  <!-- NOCH UNSICHER: Marc stellt sich kurz vor -->
+  <div class="blk contact-card inner" aria-labelledby="h-contact">
+    <div class="cc">
+      <figure class="cc-pic clipr">
+        <img src="bilder/marc-zimmermann-atemarbeit.webp" alt="Marc Zimmermann im Breathwork Studio Hamburg, die Hände vor der Brust zusammengelegt" width="900" height="1125" loading="lazy">
+      </figure>
+      <div class="cc-copy">
+        <p class="fio eyebrow">Noch unsicher?</p>
+        <h2 class="wr" id="h-contact" style="--n:4"><span class="w" style="--w:0">Schreib</span> <span class="w" style="--w:1">mir</span> <span class="serif"><span class="w" style="--w:2">einfach</span> <span class="w" style="--w:3">vorher.</span></span></h2>
+        <p class="fio">Ich bin Marc, Gründer des Breathwork Studio Hamburg in Ottensen. Ich halte Räume, die tief gehen, weil ich selbst in der Tiefe war. Wenn du nicht sicher bist, ob Taste of Breathwork zu dir passt, frag mich direkt. Ich antworte dir persönlich.<span class="sig">Marc</span></p>
+        <ul class="cc-why">
+          <li>200 Stunden Ausbildung, offline mit echten Menschen</li>
+          <li>Traumasensibel: Du bestimmst, wie weit du gehst</li>
+          <li>Als Sternenpapa weiß ich, wie tief es gehen kann</li>
+          <li>Aus der Shaolin-Kampfkunst: die Arbeit mit Qi</li>
+        </ul>
+        <div class="contact fio">
+          <a class="cbtn mailbtn" href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zu%20Taste%20of%20Breathwork" data-mail="moin@breathworkstudio-hamburg.de"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v11H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 7l8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Mail schreiben</a>
+          <a class="cbtn" href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
+          <button class="vid vid-mini" type="button" data-yt="J2iN-lWYYbU" aria-label="Video abspielen: Das bin ich, Marc vom Breathwork Studio Hamburg"><img src="bilder/video-poster-1.webp" alt="" width="720" height="405" loading="lazy"><span class="vt"><b>Marc stellt sich vor</b><small>Video auf YouTube</small></span><span class="yt-ask">Lädt von YouTube. <b>Noch einmal tippen</b></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  </section>
 
   <section class="chapter" id="fragen" aria-label="Fragen">
   <!-- 11 FAQ -->
@@ -2643,16 +3152,10 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
       <h2 class="wr" id="h-faq" style="--n:6"><span class="w" style="--w:0">Noch</span> <span class="w" style="--w:1">Fragen</span> <span class="serif"><span class="w" style="--w:2">zu</span> <span class="w" style="--w:3">Breathwork</span> <span class="w" style="--w:4">in</span> <span class="w" style="--w:5">Hamburg?</span></span></h2>
     </div>
     <div>
-      <details class="fio"><summary>Was ist Breathwork?</summary><p>Breathwork ist bewusste Atemarbeit: Du atmest angeleitet und gezielt, um deinen Körper, dein Nervensystem und deine Gefühle direkt zu erfahren. Statt über Entspannung nachzudenken, erlebst du sie über den Atem.</p></details>
-      <details class="fio"><summary>Ist Breathwork für Anfänger geeignet?</summary><p>Ja. Taste of Breathwork ist genau dafür gemacht: Breathwork für Einsteiger und Anfänger, die es noch nie ausprobiert haben. Du brauchst keine Vorerfahrung, keine Technik und kein Wissen. Alles, was du brauchst, erkläre ich dir vor Ort, und du bestimmst jederzeit selbst dein Tempo.</p></details>
+      <details class="fio"><summary>Brauche ich Vorerfahrung? Ist das für Anfänger geeignet?</summary><p>Ja. Taste of Breathwork ist genau dafür gemacht: Breathwork für Einsteiger und Anfänger, die es noch nie ausprobiert haben. Du brauchst keine Vorerfahrung, keine Technik und kein Wissen. Alles, was du brauchst, erkläre ich dir vor Ort, und du bestimmst jederzeit selbst dein Tempo.</p></details>
       <details class="fio"><summary>Was ist verbundenes Atmen (der verbundene Atem)?</summary><p>Beim verbundenen Atmen, auch Conscious Connected Breathwork genannt, atmest du ohne Pause zwischen Ein- und Ausatmung, etwas tiefer als gewohnt. Nach einigen Minuten verändert sich die Wahrnehmung im Körper. Viele erleben dabei tiefe Ruhe, Wärme oder Emotionen, die sich lösen.</p></details>
-      <details class="fio"><summary>Wo kann ich in Hamburg Breathwork machen?</summary><p>Im Breathwork Studio Hamburg in der Alten Druckerei in Hamburg-Ottensen, gut erreichbar ab Bahnhof Altona. Für den Einstieg gibt es Taste of Breathwork: eine Breathwork-Session für Einsteiger und Anfänger: 90 bis 120 Minuten, davon etwa 45 Minuten aktive Atemerfahrung, offline in kleiner Gruppe, 49 Euro.</p></details>
-      <details class="fio"><summary>Wie lange dauert die Session?</summary><p>Die Session dauert 90 bis 120 Minuten, die aktive Atemerfahrung davon etwa 45 Minuten. Plane insgesamt 15 bis 17:30 Uhr ein: mit Einführung, Ausklang, Sharing und Puffer, damit niemand in Zeitnot kommt.</p></details>
-      <details class="fio"><summary>Was, wenn ich es falsch mache?</summary><p>Kannst du nicht. Ich leite dich Schritt für Schritt an und bin während der ganzen Atemreise im Raum. Wenn dein Atem einen Impuls braucht, bekommst du ihn, leise und nur für dich.</p></details>
-      <details class="fio"><summary>Was, wenn bei mir nichts passiert?</summary><p>Dann passiert eben das. Es gibt kein Ergebnis, das du erreichen musst. Manche erleben große Wellen, andere eine tiefe Ruhe. Beides ist richtig.</p></details>
       <details class="fio"><summary>Muss ich in der Gruppe etwas Persönliches erzählen?</summary><p>Nein. Teilen ist ein Angebot, keine Pflicht. Du liegst auf deiner eigenen Matte, niemand schaut dir zu. Fast alle kommen übrigens allein.</p></details>
       <details class="fio" id="gesundheit"><summary>Gibt es gesundheitliche Gründe, vorher mit dir zu sprechen?</summary><p>Ja. Bitte sprich mich vorher an, wenn du schwanger bist, Epilepsie, Herz-Kreislauf-Erkrankungen, Bluthochdruck, ein Glaukom oder eine Netzhautablösung hast, schon einmal eine Psychose oder bipolare Störung hattest, eine diagnostizierte Traumafolgestörung hast oder Psychopharmaka nimmst. Das heißt nicht automatisch Nein. Es heißt, dass wir kurz sprechen, damit es für dich sicher ist: <a href="mailto:moin@breathworkstudio-hamburg.de">moin@breathworkstudio-hamburg.de</a>.</p></details>
-      <details class="fio"><summary>Gibt es Taste of Breathwork auch online?</summary><p>Unsere transformativen Atemsessions finden bewusst offline statt, mit echten Menschen in einem echten Raum. Einsteigerformate wie Taste of Breathwork kann es künftig zusätzlich online geben. Wer beim Termin vor Ort dabei war, erfährt als Erstes davon.</p></details>
     </div>
   </div>
 
@@ -2661,66 +3164,33 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     <div class="final">
       <h2 class="wr" id="h-final" style="--n:7"><span class="w" style="--w:0">Wie</span> <span class="w" style="--w:1">lange</span> <span class="w" style="--w:2">willst</span> <span class="w" style="--w:3">du</span> <span class="serif"><span class="w" style="--w:4">noch</span> <span class="w" style="--w:5">nur</span> <span class="w" style="--w:6">funktionieren?</span></span></h2>
       <p class="lead fio">Du kannst dir noch einen Podcast anhören, noch eine App laden und dir vornehmen, bald mal runterzukommen. Oder du legst dich einmal hin und erlebst, was dein Atem kann.</p>
-      <p class="fio meta"><b>Taste of Breathwork</b>, nächster Termin: Samstag, 24. Oktober, 15 Uhr</p>
+      <p class="fio meta"><b>Taste of Breathwork</b>, nächster Termin: Samstag, 5. Dezember, 15 Uhr</p>
       <div class="price"><b>49 €</b><span>einmalig, alles inklusive</span></div>
-      <div class="cta"><div class="row" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a></div>
-        <p class="fio small">Fragen vorab? <a href="mailto:moin@breathworkstudio-hamburg.de">moin@breathworkstudio-hamburg.de</a></p></div>
+      <div class="cta"><div class="row" style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center"><a class="pill" href="#termine"><span class="roll"><span data-t="Termin wählen">Termin wählen</span></span> <span class="arr" aria-hidden="true">→</span></a></div></div>
     </div>
   </div>
-
-  <!-- KONTAKT -->
-  <div class="blk contact-card inner" aria-labelledby="h-contact">
-    <div class="cc">
-      <figure class="cc-pic clipr">
-        <img src="bilder/marc-zimmermann-atemarbeit.webp" alt="Marc Zimmermann im Breathwork Studio Hamburg, die Hände vor der Brust zusammengelegt" width="900" height="1125" loading="lazy">
-      </figure>
-      <div class="cc-copy">
-        <p class="fio eyebrow">Noch unsicher?</p>
-        <h2 class="wr" id="h-contact" style="--n:4"><span class="w" style="--w:0">Schreib</span> <span class="w" style="--w:1">mir</span> <span class="serif"><span class="w" style="--w:2">einfach</span> <span class="w" style="--w:3">vorher.</span></span></h2>
-        <p class="fio">Ich freue mich auf dich. Wenn du nicht sicher bist, ob Taste of Breathwork zu dir passt, frag mich direkt. Ich antworte dir persönlich.<span class="sig">Marc</span></p>
-        <div class="contact fio">
-          <a class="cbtn mailbtn" href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zu%20Taste%20of%20Breathwork" data-mail="moin@breathworkstudio-hamburg.de"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5h18v11H3z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3.5 7l8.5 6.5L20.5 7" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Mail schreiben</a>
-          <a class="cbtn" href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>WhatsApp</a>
-        </div>
-        <p class="fio mailaddr">Oder direkt an <a href="mailto:moin@breathworkstudio-hamburg.de">moin@breathworkstudio-hamburg.de</a> <span class="copied" role="status" aria-live="polite"></span></p>
-        <div class="cc-gift gift2 fio" id="gutschein">
-          <svg class="gift-ico" viewBox="0 0 120 120" aria-hidden="true"><rect x="22" y="50" width="76" height="52" rx="6"/><rect x="16" y="36" width="88" height="16" rx="5"/><path d="M60 36v66"/><path class="bow" d="M60 36c-6-14-26-18-28-6-1.6 9.6 16 8 28 6zM60 36c6-14 26-18 28-6 1.6 9.6-16 8-28 6z"/></svg>
-          <p class="gift-k">Verschenken</p>
-          <b>Schenk jemandem einen Moment für sich.</b>
-          <p>Ein Gutschein für Taste of Breathwork, einlösbar für jeden Termin.</p>
-          <a class="pill gift-btn" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n" target="_blank" rel="noopener">Gutschein kaufen</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <figure class="band pos" aria-labelledby="h-pos">
-    <img src="bilder/og-taste-of-breathwork.jpg" alt="Der Raum im Breathwork Studio Hamburg in Ottensen mit Matten im Sonnenlicht" width="1200" height="675" loading="lazy">
-    <figcaption>
-      <span class="pos-k">Breathwork Studio Hamburg</span>
-      <h2 id="h-pos">Kein Wochenendkurs.<br> Ein Raum, der dich hält.</h2>
-      <p class="pos-lead">Viele Breathwork-Angebote enden, wenn die Musik ausgeht. Bei mir beginnt die Begleitung nicht erst auf der Matte und hört dort auch nicht auf.</p>
-      <ul>
-        <li><h3>Heranführen statt überfordern</h3>Ich führe dich Schritt für Schritt an die Erfahrung heran. Kein Durchziehen um jeden Preis, kein Gruppendruck.</li>
-        <li><h3>Traumasensibel halten</h3>In der Session halte ich einen traumasensiblen Raum. Du bestimmst, wie weit du gehst. Und ich weiß, was zu tun ist, wenn es tief wird.</li>
-        <li><h3>Danach nicht allein</h3>Ich begleite dich in der Integration, damit das Erlebte in deinem Alltag ankommt und nicht nach einem Wochenende verpufft.</li>
-      </ul>
-    </figcaption>
-  </figure>
-
   </section>
 
 </main>
 
 <footer>
   <div class="row">
-    <span>© <span id="y">2026</span> Breathwork Studio Hamburg, Marc Zimmermann. Zuletzt aktualisiert: <time datetime="2026-10-19">19. Oktober 2026</time></span>
+    <span>© <span id="y">2026</span> Breathwork Studio Hamburg, Marc Zimmermann. Zuletzt aktualisiert: <time datetime="2026-12-01">1. Dezember 2026</time></span>
     <span class="legal"><a href="https://breathworkstudio-hamburg.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="https://breathworkstudio-hamburg.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></span>
   </div>
 </footer>
 
+<div class="sheet" id="dateSheet" role="dialog" aria-modal="true" aria-labelledby="sheetT" hidden>
+  <div class="sheet-bg" data-close></div>
+  <div class="sheet-card">
+    <span class="sheet-grab" aria-hidden="true"></span>
+    <div class="sheet-head"><p id="sheetT">Wähle deinen Termin</p><button class="sheet-x" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <ul class="sheet-list"></ul>
+    <p class="sheet-note">Taste of Breathwork, 49 € inkl. MwSt. Du zahlst im nächsten Schritt sicher über Stripe.</p>
+  </div>
+</div>
 <div class="sticky" id="sticky" aria-hidden="true">
-  <div class="info"><b>Sa, 24. Okt., 15 Uhr</b>Taste of Breathwork, 49 €</div>
+  <div class="info"><b>Sa, 5. Dez., 15 Uhr</b>Taste of Breathwork, 49 €</div>
   <a class="pill" href="#termine" tabindex="-1"><span class="roll lg-only"><span data-t="Termine und buchen">Termine und buchen</span></span><span class="roll sm-only"><span data-t="Termin wählen">Termin wählen</span></span></a>
 </div>
 
@@ -2747,12 +3217,13 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
     window.scrollTo({top:0, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
     if (history.replaceState) history.replaceState(null, "", location.pathname);
   });
+  var mob = matchMedia("(max-width:440px)");
   var links = [].slice.call(menu.querySelectorAll('li:not(.m-foot) > a[href^="#"]'));
   var targets = links.map(function(a){ return document.querySelector(a.getAttribute("href")); });
   function onScroll(){
     nav.classList.toggle("scrolled", scrollY > 10);
     var r = offer.getBoundingClientRect();
-    var show = hero.getBoundingClientRect().bottom < 0 && !(r.top < innerHeight && r.bottom > 0) && foot.getBoundingClientRect().top > innerHeight - 40;
+    var show = mob.matches || (hero.getBoundingClientRect().bottom < 0 && !(r.top < innerHeight && r.bottom > 0) && foot.getBoundingClientRect().top > innerHeight - 40);
     sticky.classList.toggle("show", show);
     sticky.setAttribute("aria-hidden", show ? "false" : "true");
     sticky.querySelector("a").tabIndex = show ? 0 : -1;
@@ -2766,22 +3237,27 @@ main .eyebrow.fio,.atem .atem-pre,.atem .atem-try{translate:none!important;trans
   document.querySelectorAll(".dates time").forEach(function(t){
     if (new Date(t.getAttribute("datetime")) < now) t.closest("li").remove();
   });
-  /* Nächsten Termin hervorheben, auch wenn ein früherer schon vorbei ist */
+  /* Nächster Termin: immer der früheste noch kommende, überall auf der Seite */
   var firstDate = document.querySelector(".dates .date");
-  if (firstDate && !firstDate.classList.contains("first")){
+  if (firstDate){
     document.querySelectorAll(".dates .next").forEach(function(n){ n.remove(); });
+    document.querySelectorAll(".dates .date.first").forEach(function(n){ n.classList.remove("first"); });
     firstDate.classList.add("first");
-    var nb = document.createElement("span"); nb.className = "next"; nb.textContent = "Nächster Termin"; firstDate.insertBefore(nb, firstDate.firstChild);
-    var tt = firstDate.querySelector("time"), sb = document.querySelector("#sticky .info b");
-    if (tt && sb){ var d = new Date(tt.getAttribute("datetime")); sb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"short"}) + ", 15 Uhr"; }
+    var nb = document.createElement("span"); nb.className = "next"; nb.textContent = "Nächster Termin";
+    var nw = firstDate.querySelector(".tp-when") || firstDate; nw.insertBefore(nb, nw.firstChild);
+    var tt = firstDate.querySelector("time"), d = tt ? new Date(tt.getAttribute("datetime")) : null;
+    var sb = document.querySelector("#sticky .info b");
+    if (d && sb) sb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"short"}) + ", 15 Uhr";
     var mb = document.querySelector(".m-next b");
-    if (tt && mb){ var d2 = new Date(tt.getAttribute("datetime")); mb.textContent = d2.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"long"}) + ", 15 Uhr"; }
+    if (d && mb) mb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"long"}) + ", 15 Uhr";
+    var fm = document.querySelector(".final .meta");
+    if (d && fm) fm.innerHTML = "<b>Taste of Breathwork</b>, nächster Termin: " + d.toLocaleDateString("de-DE", {weekday:"long", day:"numeric", month:"long"}) + ", 15 Uhr";
   }
 })();
 
 /* Microinteractions: Fortschritt, Atem-Hinweis, Zähler, Lichtschein */
 (function(){
-  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce = false;
   var bar = document.getElementById("progress");
   function prog(){ if (!bar) return; var h = document.documentElement; var max = h.scrollHeight - innerHeight; bar.style.transform = "scaleX(" + (max > 0 ? Math.min(1, scrollY / max) : 0) + ")"; }
   addEventListener("scroll", prog, {passive:true}); prog();
@@ -3057,37 +3533,196 @@ document.addEventListener("click", function(e){
   build(); addEventListener("load", build); addEventListener("resize", build);
 })();
 
-/* Gruppen-Karte: einmal ein zartes Lichtfeuerwerk, wenn sie in die Mitte scrollt */
+
+/* Frage-Antwort-Momente: Frage baut sich beim Hereinscrollen auf, dann die Antwort */
 (function(){
-  var card = document.querySelector(".g2-card"), cv = card && card.querySelector(".g2-spark");
-  if (!cv || !("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var ctx = cv.getContext("2d"), ps = [], run = false, dpr = Math.min(2, devicePixelRatio || 1), W = 0, H = 0;
-  var cols = ["255,255,255","214,196,250","185,156,240","247,197,226","243,222,190"];
-  function size(){ var r = card.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
-  function burst(x, y, n, sp){
-    for (var i = 0; i < n; i++){ var a = Math.random() * Math.PI * 2, v = sp * (.35 + Math.random() * .65);
-      ps.push({x:x, y:y, vx:Math.cos(a) * v, vy:Math.sin(a) * v - .5, r:.8 + Math.random() * 1.8, c:cols[i % cols.length], life:0, max:130 + Math.random() * 90, tw:Math.random() * 6, star:Math.random() < .28}); }
-    if (!run){ run = true; requestAnimationFrame(tick); }
+  var qs = [].slice.call(document.querySelectorAll(".qa")); if (!qs.length) return;
+  var t = false;
+  function ease(x){ return x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x); }
+  function upd(){ t = false;
+    qs.forEach(function(box){
+      var r = box.getBoundingClientRect(), span = r.height - innerHeight; if (span <= 0 || r.bottom < -innerHeight || r.top > innerHeight * 2) return;
+      var p = Math.max(0, Math.min(1, -r.top / span));
+      var q = box.querySelector(".qa-q"), a = box.querySelector(".qa-a"), ws = a.querySelectorAll(".w"), qw = q.querySelectorAll(".w"), ag = a.querySelector(".accg");
+      var k = ease((p - .18) / .3), off = (a.offsetHeight + 30) / 2;
+      q.style.transform = "translateY(" + ((1 - k) * off).toFixed(1) + "px) scale(" + (1 - .38 * k).toFixed(3) + ")";
+      a.style.opacity = ease((k - .55) / .45).toFixed(3);
+      var n = Math.round(ease((p - .38) / .42) * ws.length);
+      [].forEach.call(ws, function(w, i){ w.classList.toggle("lit", i < n); });
+      var qr = q.getBoundingClientRect(), yq = qr.top + qr.height / 2;
+      var nq = Math.round(Math.max(ease((innerHeight * .95 - yq) / (innerHeight * .25)), p > .02 ? 1 : 0) * qw.length);
+      [].forEach.call(qw, function(w, i){ w.classList.toggle("lit", i < nq); });
+      if (ag) ag.classList.toggle("on", n >= ws.length);
+    });
   }
+  addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true});
+  addEventListener("resize", upd); upd();
+})();
+
+/* Magie-Moment: Wörter färben sich beim Hereinscrollen ein, danach öffnet sich die Aura */
+(function(){
+  var box = document.querySelector(".magic"); if (!box) return;
+  var ws = box.querySelectorAll(".mg-t .w"), t = box.querySelector(".mg-t");
+  var busy = false;
+  function ease(x){ return x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x); }
+  function upd(){ busy = false;
+    var r = box.getBoundingClientRect(), tr = t.getBoundingClientRect(), yt = tr.top + tr.height / 2;
+    var n = Math.round(ease((innerHeight * .95 - yt) / (innerHeight * .4)) * ws.length);
+    [].forEach.call(ws, function(w, i){ w.classList.toggle("lit", i < n); });
+    var span = r.height - innerHeight, p = span > 0 ? Math.max(0, Math.min(1, -r.top / span)) : 1;
+    box.style.setProperty("--g", ease((innerHeight - r.top) / (innerHeight * 1.2)).toFixed(3));
+    box.classList.toggle("done", n >= ws.length && p > .05);
+  }
+  addEventListener("scroll", function(){ if (!busy){ busy = true; requestAnimationFrame(upd); } }, {passive:true});
+  addEventListener("resize", upd); upd();
+})();
+
+/* Farbverlauf über zusammenhängende Wörter legen, nicht je Wort neu */
+(function(){
+  var ps = document.querySelectorAll(".words"); if (!ps.length) return;
+  function lay(){
+    [].forEach.call(ps, function(p){
+      var g = p.querySelectorAll(".gr"); if (!g.length) return;
+      var L = Infinity, Rr = -Infinity;
+      [].forEach.call(g, function(e){ var r = e.getBoundingClientRect(); L = Math.min(L, r.left); Rr = Math.max(Rr, r.right); });
+      var W = Math.max(1, Rr - L);
+      [].forEach.call(g, function(e){ var r = e.getBoundingClientRect(); e.style.backgroundSize = W + "px 100%"; e.style.backgroundPosition = (L - r.left) + "px 0"; });
+    });
+  }
+  addEventListener("resize", lay); addEventListener("load", lay); if (document.fonts) document.fonts.ready.then(lay); lay();
+})();
+
+/* Genau deshalb: "noch mehr zu verstehen" wird beim Scrollen durchgestrichen */
+(function(){
+  var st = document.querySelector(".shift-card"); if (!st) return;
+  var t = false;
+  function ease(x){ return x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x); }
+  function upd(){ t = false; var r = st.getBoundingClientRect(), H = innerHeight;
+    st.style.setProperty("--sp", ease((H * .7 - r.top) / (r.height * .6)).toFixed(3)); }
+  addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true});
+  addEventListener("resize", upd); upd();
+})();
+
+/* "Und ja, du darfst ...": ruhige Atemwellen in den Farben des Atemkreises */
+(function(){
+  var cv = document.querySelector(".calm-cv"); if (!cv || !cv.getContext) return;
+  var host = cv.parentNode, ctx = cv.getContext("2d"), dpr = Math.min(2, devicePixelRatio || 1), W = 0, H = 0, vis = false, raf = 0, t0 = performance.now(), last = 0;
+  var blobs = [
+    {x:.22, y:.32, r:.55, c:[255,206,186], sp:.00011, ph:0},
+    {x:.78, y:.28, r:.6,  c:[246,168,206], sp:.00009, ph:2},
+    {x:.62, y:.78, r:.62, c:[205,180,246], sp:.00008, ph:4},
+    {x:.3,  y:.8,  r:.5,  c:[255,226,214], sp:.0001,  ph:1}];
+  var dots = []; for (var i = 0; i < 46; i++) dots.push({x:Math.random(), y:Math.random(), r:.6 + Math.random() * 1.6, v:.00002 + Math.random() * .00004, ph:Math.random() * 6.3});
+  function size(){ var r = host.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  function frame(now){
+    raf = vis ? requestAnimationFrame(frame) : 0;
+    if (now - last < 33) return; last = now;
+    var t = now - t0, m = Math.max(W, H);
+    var g = ctx.createLinearGradient(0, 0, W, H); g.addColorStop(0, "#FFF1EA"); g.addColorStop(.5, "#FBE3EE"); g.addColorStop(1, "#ECE3FB");
+    ctx.globalCompositeOperation = "source-over"; ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    blobs.forEach(function(b){ var x = (b.x + Math.sin(t * b.sp + b.ph) * .08) * W, y = (b.y + Math.cos(t * b.sp * 1.3 + b.ph) * .07) * H, r = b.r * m * (.92 + .08 * Math.sin(t * .0004 + b.ph));
+      var rg = ctx.createRadialGradient(x, y, 0, x, y, r); rg.addColorStop(0, "rgba(" + b.c + ",.85)"); rg.addColorStop(1, "rgba(" + b.c + ",0)");
+      ctx.fillStyle = rg; ctx.fillRect(0, 0, W, H); });
+    var cx = W * .5, cy = H * .5, br = .5 - .5 * Math.cos(t / 12000 * Math.PI * 2);
+    var core = ctx.createRadialGradient(cx, cy, 0, cx, cy, m * (.16 + .14 * br)); core.addColorStop(0, "rgba(255,255,255," + (.55 + .3 * br).toFixed(3) + ")"); core.addColorStop(1, "rgba(255,255,255,0)");
+    ctx.fillStyle = core; ctx.fillRect(0, 0, W, H);
+    ctx.lineWidth = 1.4;
+    for (var k = 0; k < 5; k++){ var q = ((t / 7000) + k / 5) % 1, rr = m * (.08 + q * .62);
+      ctx.strokeStyle = "rgba(255,255,255," + (.55 * (1 - q) * Math.min(1, q * 6)).toFixed(3) + ")"; ctx.beginPath(); ctx.arc(cx, cy, rr, 0, 6.2832); ctx.stroke(); }
+    dots.forEach(function(d){ var y = ((d.y - t * d.v) % 1 + 1) % 1, x = d.x + Math.sin(t * .0003 + d.ph) * .01, a = .35 + .35 * Math.sin(t * .002 + d.ph);
+      ctx.fillStyle = "rgba(255,255,255," + a.toFixed(3) + ")"; ctx.beginPath(); ctx.arc(x * W, y * H, d.r, 0, 6.2832); ctx.fill(); });
+  }
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){ es.forEach(function(e){ vis = e.isIntersecting; if (vis){ size(); if (!raf) raf = requestAnimationFrame(frame); } }); }, {rootMargin:"100px 0px"}).observe(host);
+  } else { vis = true; size(); raf = requestAnimationFrame(frame); }
+  addEventListener("resize", function(){ size(); });
+})();
+
+/* Konfetti: Kanonen, wenn der Block gut im Bild ist, danach rieselt es kurz nach */
+function confettiOn(host, cv, opt){
+  if (!host || !cv || !cv.getContext || !("IntersectionObserver" in window)) return;
+  opt = opt || {};
+  var ctx = cv.getContext("2d"), ps = [], run = false, vis = false, dpr = Math.min(2, devicePixelRatio || 1), W = 0, H = 0, drip = 0;
+  var cols = ["#7A4BC9","#B99CF0","#EE8DBE","#F6B8D3","#F3C98B","#FFFFFF","#C77BE6"], every = opt.every || 16, n = (opt.n || 70) * (innerWidth < 441 ? .55 : 1), until = 0;
+  function size(){ var r = host.getBoundingClientRect(); W = r.width; H = r.height; cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); }
+  function piece(x, y, vx, vy){ return {x:x, y:y, vx:vx, vy:vy, w:5 + Math.random() * 5, h:8 + Math.random() * 7, rot:Math.random() * 6.3, vr:(Math.random() - .5) * .3, fl:Math.random() * 6.3, c:cols[(Math.random() * cols.length) | 0], round:Math.random() < .25, life:0, max:260 + Math.random() * 160}; }
+  function cannon(x, y, ang, k){ for (var i = 0; i < k; i++){ var a = ang + (Math.random() - .5) * .9, v = 7 + Math.random() * 7; ps.push(piece(x, y, Math.cos(a) * v, Math.sin(a) * v)); } start(); }
+  function start(){ if (!run){ run = true; requestAnimationFrame(tick); } }
   function tick(){
     ctx.clearRect(0, 0, W, H);
+    if (vis && performance.now() < until && ++drip % every === 0 && ps.length < 120) ps.push(piece(Math.random() * W, -12, (Math.random() - .5) * .6, 1 + Math.random()));
     for (var i = ps.length - 1; i >= 0; i--){ var p = ps[i]; p.life++;
-      p.vx *= .965; p.vy = p.vy * .965 - .012; p.x += p.vx; p.y += p.vy;
-      var t = p.life / p.max, al = (t < .15 ? t / .15 : 1 - (t - .15) / .85) * (.75 + .25 * Math.sin(p.life * .3 + p.tw));
-      if (p.life >= p.max){ ps.splice(i, 1); continue; }
-      var g = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.6);
-      g.addColorStop(0, "rgba(" + p.c + "," + (al * .9).toFixed(3) + ")"); g.addColorStop(1, "rgba(" + p.c + ",0)");
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * 3.6, 0, Math.PI * 2); ctx.fill();
-      if (p.star){ var L = p.r * 4.5; ctx.strokeStyle = "rgba(255,255,255," + (al * .95).toFixed(3) + ")"; ctx.lineWidth = .8; ctx.beginPath(); ctx.moveTo(p.x - L, p.y); ctx.lineTo(p.x + L, p.y); ctx.moveTo(p.x, p.y - L); ctx.lineTo(p.x, p.y + L); ctx.stroke(); }
-      ctx.fillStyle = "rgba(255,255,255," + al.toFixed(3) + ")"; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * .6, 0, Math.PI * 2); ctx.fill(); }
-    if (ps.length) requestAnimationFrame(tick); else { run = false; ctx.clearRect(0, 0, W, H); }
+      p.vx *= .985; p.vy = Math.min(p.vy * .985 + .12, 2.6); p.fl += .08; p.x += p.vx + Math.sin(p.fl) * .6; p.y += p.vy; p.rot += p.vr;
+      if (p.life > p.max || p.y > H + 20){ ps.splice(i, 1); continue; }
+      ctx.save(); ctx.globalAlpha = Math.min(1, (p.max - p.life) / 40); ctx.translate(p.x, p.y); ctx.rotate(p.rot); ctx.scale(1, Math.abs(Math.cos(p.fl)) * .8 + .2);
+      ctx.fillStyle = p.c; if (p.c === "#FFFFFF"){ ctx.shadowColor = "rgba(122,75,201,.35)"; ctx.shadowBlur = 4; }
+      if (p.round){ ctx.beginPath(); ctx.arc(0, 0, p.w * .5, 0, 6.3); ctx.fill(); } else ctx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h);
+      ctx.restore(); }
+    if (ps.length || (vis && performance.now() < until)) requestAnimationFrame(tick); else { run = false; ctx.clearRect(0, 0, W, H); }
   }
-  var done = false;
-  new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && !done){ done = true; size();
-    burst(W * .5, H * .36, 80, 7.5);
-    setTimeout(function(){ burst(W * .2, H * .3, 45, 5.5); }, 420);
-    setTimeout(function(){ burst(W * .8, H * .34, 45, 5.5); }, 780); } }); }, {rootMargin:"-40% 0px -40% 0px"}).observe(card);
+  /* erst auslösen, wenn der Block oben in der Bildschirmhälfte angekommen ist */
+  new IntersectionObserver(function(es){ es.forEach(function(e){
+    if (e.isIntersecting && !vis){ vis = true; size(); until = performance.now() + 5000;
+      cannon(0, H * .7, -Math.PI / 3, n); cannon(W, H * .7, -Math.PI * 2 / 3, n);
+      setTimeout(function(){ cannon(W * .5, H, -Math.PI / 2, n * .85); }, 380); }
+    else if (!e.isIntersecting) vis = false; }); }, {rootMargin:"0px 0px -55% 0px"}).observe(host);
+  addEventListener("resize", function(){ if (vis) size(); });
+}
+(function(){
+  var card = document.querySelector(".g2-card"); confettiOn(card, card && card.querySelector(".g2-spark"), {});
+  var calm = document.querySelector(".band.calm"); confettiOn(calm, calm && calm.querySelector(".confetti-cv"), {every:22, n:60});
 })();
+
+/* Handy: "Termin wählen" öffnet ein Blatt von unten mit allen Terminen */
+(function(){
+  var sh = document.getElementById("dateSheet"), st = document.getElementById("sticky"); if (!sh || !st) return;
+  var btn = st.querySelector("a"), list = sh.querySelector(".sheet-list"), mob = matchMedia("(max-width:440px)"), last = null;
+  function fill(){
+    list.innerHTML = "";
+    document.querySelectorAll(".tp-list .date").forEach(function(d, i){
+      var t = d.querySelector("time"), m = d.querySelector(".m"), li = document.createElement("li"), a = document.createElement("a");
+      a.href = d.href; a.target = "_blank"; a.rel = "noopener"; a.className = "date sheet-date" + (d.classList.contains("full") ? " full" : "");
+      a.innerHTML = '<span class="sd-when">' + (i === 0 ? '<span class="sd-next">Nächster Termin</span>' : '') + '<b>' + (t ? t.textContent : "") + '</b><small>' + (m ? m.textContent : "") + '</small></span><span class="sd-go">Platz sichern</span>';
+      li.appendChild(a); list.appendChild(li);
+    });
+  }
+  function open(){ fill(); last = document.activeElement; sh.hidden = false; document.documentElement.classList.add("sheet-open");
+    requestAnimationFrame(function(){ sh.classList.add("on"); var f = sh.querySelector(".sheet-date"); if (f) f.focus(); }); }
+  function close(){ sh.classList.remove("on"); document.documentElement.classList.remove("sheet-open");
+    setTimeout(function(){ sh.hidden = true; }, 320); if (last && last.focus) last.focus(); }
+  btn.addEventListener("click", function(e){ if (!mob.matches) return; e.preventDefault(); open(); });
+  sh.addEventListener("click", function(e){ if (e.target.closest("[data-close]")) close(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !sh.hidden) close(); });
+})();
+
+/* Abstände: leere Fläche über und unter dem zentrierten Inhalt der Scroll-Momente herausrechnen */
+(function(){
+  var bs = document.querySelectorAll(".qa,.magic"); if (!bs.length) return;
+  function fit(){
+    [].forEach.call(bs, function(box){
+      var pin = box.firstElementChild; if (!pin) return;
+      var kids = [].filter.call(pin.children, function(c){ return !c.matches(".mg-aura,.mg-glints"); });
+      var h = 0; kids.forEach(function(c){ h += c.offsetHeight; });
+      h += Math.max(0, kids.length - 1) * (parseFloat(getComputedStyle(pin).rowGap) || 0);
+      var qo = Math.max(0, (pin.offsetHeight - h) / 2), an = pin.querySelector(".qa-a"), off = an ? (an.offsetHeight + 30) / 2 : 0;
+      box.style.setProperty("--qo", qo.toFixed(0) + "px"); box.style.setProperty("--qt", (qo + off).toFixed(0) + "px");
+    });
+  }
+  addEventListener("resize", fit); addEventListener("load", fit); if (document.fonts) document.fonts.ready.then(fit); fit();
+})();
+
+/* "Oder": baut sich beim Hereinscrollen auf, die Linien wachsen nach außen */
+(function(){
+  var os = document.querySelectorAll(".or-split"); if (!os.length) return;
+  var t = false;
+  function ease(x){ return x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x); }
+  function upd(){ t = false; var H = innerHeight;
+    [].forEach.call(os, function(o){ var r = o.getBoundingClientRect(); o.style.setProperty("--op", ease((H * .92 - r.top) / (H * .4)).toFixed(3)); }); }
+  addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true});
+  addEventListener("resize", upd); upd();
+})();
+
+window.__tob = 1;
 </script>
 </body>
 </html>
