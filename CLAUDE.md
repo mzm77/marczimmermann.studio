@@ -8,3 +8,4 @@
 ## Feste Fakten zu Marc / Breathwork Studio Hamburg
 - Marc ist **kein Kleinunternehmer**, sondern regelbesteuert mit 19 % USt. Nicht mehr nachfragen und keine Kleinunternehmer-Variante mehr durchrechnen.
 - Umsätze laufen über PayPal und Stripe. PayPal-Zahlungen über Stripe landen auf dem PayPal-Konto, also nicht doppelt zählen: PayPal-Konto komplett + Stripe ohne Zahlungsart „paypal“.
+- Zuerst nachsehen, ob es schon einen fertigen Bericht gibt (z. B. den Stripe-Steuerbericht). Ihn als schnelle erste Zahl nennen und sofort sagen, was darin fehlt. Erst danach selbst nachrechnen. Achtung: Der Stripe-Steuerbericht deckt keine direkten PayPal-Zahlungen ab.
