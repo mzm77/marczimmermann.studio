@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gutschein Deep Dive Atem Journey zu zweit | Breathwork Studio Hamburg</title>
-<meta name="description" content="Verschenkt eine private Breathwork-Session zu zweit: 90 bis 120 Minuten Deep Dive mit Klangwelten, 60 Minuten Floating und Nachbegleitung. 400 € für zwei, per Mail innerhalb von 24 Stunden.">
+<meta name="description" content="Verschenkt eine private Breathwork-Session zu zweit: 90 Minuten Atemsession mit Klangwelten und 90 Minuten Integrations-Mentoring per Zoom. 400 € für zwei, per Mail innerhalb von 24 Stunden.">
 <meta name="theme-color" content="#1A110C">
 <meta property="og:type" content="product">
 <meta property="og:title" content="Gutschein: Deep Dive Atem Journey zu zweit">
-<meta property="og:description" content="Eine private Breathwork-Session nur für euch zwei. Mit Klangwelten, Floating und Nachbegleitung.">
+<meta property="og:description" content="Eine private Breathwork-Session nur für euch zwei. Mit Klangwelten und Integrations-Mentoring.">
 <meta property="og:image" content="bilder/og-gutschein.jpg">
 <meta property="og:locale" content="de_DE">
 <link rel="preload" href="fonts/merriweather-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -168,6 +168,34 @@ p{margin:0}
 .trust small{display:block;margin-top:6px;font-size:var(--small);line-height:1.4;color:var(--mute)}
 .trust a{color:var(--mute);text-underline-offset:3px}
 
+/* Integration */
+.integ-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start;margin-top:clamp(44px,5vw,68px)}
+.integ-copy h3{font-size:clamp(24px,2vw,30px);line-height:1.25}
+.integ-copy p{margin-top:16px;font-size:var(--lead);line-height:1.7;color:var(--mute)}
+.tl{padding:clamp(26px,3vw,40px);border-radius:var(--rad);border:1px solid rgba(240,180,90,.32);background:linear-gradient(180deg,rgba(255,236,205,.05),rgba(255,236,205,.015))}
+.tl-cap{font:500 clamp(12px,.85vw,13.5px)/1.4 G,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.tl-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:20px}
+.tl-bar span{height:10px;border-radius:999px;background:rgba(217,149,47,.35)}
+.tl-bar .both{background:linear-gradient(90deg,#D9952F,#F2BC66)}
+.tl-seg{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
+.tl-seg b{display:block;font:300 clamp(22px,1.8vw,26px)/1.2 MW,serif}
+.tl-seg span{display:block;margin-top:4px;font-size:var(--small);line-height:1.35;color:var(--mute)}
+.tl-pts{list-style:none;margin:clamp(24px,2.6vw,32px) 0 0;padding:0;border-top:1px solid var(--faint)}
+.tl-pts li{padding:14px 0;border-bottom:1px solid var(--faint);color:var(--mute)}
+.tl-pts li:last-child{border-bottom:0;padding-bottom:0}
+.tl-pts b{color:var(--cream);font-weight:500}
+
+/* Mirja und Marc */
+.duo-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.duo-imgs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,18px)}
+.duo-imgs figure{margin:0}
+.duo-imgs figure:nth-child(2){margin-top:clamp(36px,5vw,72px)}
+.duo-imgs img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--rad);filter:sepia(.14) saturate(.92) brightness(.94)}
+.duo-imgs figcaption{margin-top:12px;font:300 italic clamp(18px,1.4vw,21px)/1.3 MW,serif;color:var(--cream)}
+.duo-copy>p{font-size:var(--lead);line-height:1.7;color:var(--mute);margin-top:clamp(18px,2vw,24px)}
+.duo-copy>p.more{font-size:var(--small);margin-top:22px}
+.duo-copy .more a{color:var(--flame);text-underline-offset:3px}
+
 /* Weihnachten */
 .xmas{text-align:center;padding:clamp(64px,8vw,110px) 0;background:radial-gradient(55% 80% at 50% 50%,rgba(217,120,40,.2),transparent 72%);border-block:1px solid var(--faint)}
 .xmas h2{font-size:var(--h2);line-height:1.15;margin-top:clamp(18px,2vw,24px)}
@@ -213,7 +241,8 @@ footer a{text-underline-offset:3px}
 
 /* Tablet */
 @media (max-width:980px){
-  .hero-grid,.story-grid,.incl-grid,.marc-grid{grid-template-columns:1fr}
+  .hero-grid,.story-grid,.incl-grid,.marc-grid,.integ-grid,.duo-grid{grid-template-columns:1fr}
+  .duo-imgs{max-width:560px;width:100%;margin-inline:auto}
   .hero-copy{text-align:center}
   .hero-copy .caps{justify-content:center}
   .hero-copy .rule.l:before{display:block}
@@ -254,7 +283,7 @@ footer a{text-underline-offset:3px}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"Gutschein: Deep Dive Atem Journey zu zweit","description":"Wertgutschein für eine gemeinsame 1:1-Breathwork-Session als Paar, 90 bis 120 Minuten, mit 60 Minuten Floating, 15 Minuten After-Session-Call je Person und After-Session-Guide.","image":"bilder/gutschein-deep-dive-atem-journey.webp","brand":{"@type":"Brand","name":"Breathwork Studio Hamburg"},"offers":{"@type":"Offer","price":"400.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T"}}
+{"@context":"https://schema.org","@type":"Product","name":"Gutschein: Deep Dive Atem Journey zu zweit","description":"Wertgutschein für eine gemeinsame Breathwork-Session als Paar: 90 Minuten Atemsession im geschützten Raum, 90 Minuten Integrations-Mentoring per Zoom (je 30 Minuten einzeln, 30 Minuten zusammen), Vor- und Nachbereitung.","image":"bilder/gutschein-deep-dive-atem-journey.webp","brand":{"@type":"Brand","name":"Breathwork Studio Hamburg"},"offers":{"@type":"Offer","price":"400.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T"}}
 </script>
 </head>
 <body>
@@ -273,7 +302,7 @@ footer a{text-underline-offset:3px}
       <p class="caps rule l">Gutschein für zwei</p>
       <h1 id="h1">Deep Dive Atem Journey</h1>
       <hr class="bar">
-      <p class="lead">Eine private Breathwork-Session nur für euch zwei. Tiefer atmen, loslassen, eintauchen, begleitet von Klangwelten. Mit Floating und Nachbegleitung.</p>
+      <p class="lead">Eine private Breathwork-Session nur für euch zwei. Tiefer atmen, loslassen, eintauchen, begleitet von Klangwelten. Danach Integrations-Mentoring, damit das Erlebte in eurem Alltag ankommt.</p>
       <div class="price"><strong>400 €</strong><span>für zwei Personen,<br>alles inklusive</span></div>
       <div class="ctas" id="hero-cta">
         <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
@@ -286,7 +315,7 @@ footer a{text-underline-offset:3px}
       </ul>
     </div>
     <figure class="ticket">
-      <img src="bilder/gutschein-deep-dive-atem-journey.webp" width="920" height="1780" alt="Der Gutschein: Deep Dive Atem Journey, unsere gemeinsame Breathwork Experience. Zu zweit gemeinsam, 90 bis 120 Minuten Deep Dive.">
+      <img src="bilder/gutschein-deep-dive-atem-journey.webp" width="920" height="1780" alt="Der Gutschein: Deep Dive Atem Journey, unsere gemeinsame Breathwork Experience. Zu zweit gemeinsam.">
       <figcaption>So sieht euer Gutschein aus</figcaption>
     </figure>
   </div>
@@ -295,9 +324,9 @@ footer a{text-underline-offset:3px}
 <section class="facts" aria-label="Eckdaten">
   <ul class="wrap">
     <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg><b>Zu zweit<br>gemeinsam</b></li>
-    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><b>90 – 120 Min<br>Deep Dive</b></li>
-    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 20c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 6-3M5 29c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 6-3M5 38c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 6-3"/></svg><b>60 Min<br>Floating</b></li>
-    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11h32v20H22l-9 7v-7H8z"/><path d="M16 19h16M16 24h10"/></svg><b>Begleitung<br>danach</b></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><b>90 Min<br>Atemsession</b></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="26" height="22" rx="3"/><path d="M32 20l10-6v20l-10-6"/></svg><b>90 Min Integration<br>via Zoom</b></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11h32v20H22l-9 7v-7H8z"/><path d="M16 19h16M16 24h10"/></svg><b>Vor- und<br>Nachbereitung</b></li>
   </ul>
 </section>
 
@@ -310,7 +339,7 @@ footer a{text-underline-offset:3px}
       </div>
       <p style="margin-top:clamp(22px,2.4vw,30px)">Kein weiteres Ding im Regal, sondern ein Erlebnis, an das ihr euch lange erinnert. <b>Ein geschützter Raum nur für euch.</b> Ihr atmet tiefer, lasst los und taucht ein.</p>
       <p>Klangwelten begleiten euch auf der Reise in tiefere Bewusstseinsebenen. Für mehr Ruhe, Klarheit und neue Energie. Und für eine Nähe, die ohne viele Worte auskommt.</p>
-      <p>Vorerfahrung braucht ihr keine. Ich führe euch Schritt für Schritt hinein und sicher wieder heraus.</p>
+      <p>Vorerfahrung braucht ihr keine. Wir führen euch Schritt für Schritt hinein und sicher wieder heraus.</p>
     </div>
     <div class="story-img">
       <img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt="Sitzkissen, Handtuch und ein kleines Geschenk im Kerzenlicht">
@@ -326,11 +355,9 @@ footer a{text-underline-offset:3px}
     </div>
     <div class="incl-grid">
       <ul class="list">
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="11" r="4"/><circle cx="21" cy="11" r="4"/><path d="M3 26c0-4.6 3.6-8 8-8s8 3.4 8 8M16 20.5c1.3-1.6 3.1-2.5 5-2.5 4.4 0 8 3.4 8 8"/></svg><div><h3>1:1-Session zu zweit, 90 bis 120 Minuten</h3><p>Eine geführte Atemreise mit Klangwelten. Nur ihr beide und ich, in eurem Tempo.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 12c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2M4 18c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2M4 24c3 0 3-2 6-2s3 2 6 2 3-2 6-2 3 2 6 2"/></svg><div><h3>60 Minuten Floating als Paar</h3><p>Ideal 2 bis 3 Tage nach der Session, damit das Erlebte in Ruhe nachklingen kann.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="17" height="14" rx="2"/><path d="M21 13l7-4v14l-7-4"/></svg><div><h3>After-Session-Call, 15 Minuten je Person</h3><p>Online per Zoom. Für Fragen und alles, was nach der Session noch auftaucht.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 4h11l6 6v18H8z"/><path d="M19 4v6h6M12 16h9M12 20h9M12 24h6"/></svg><div><h3>After-Session-Guide als PDF</h3><p>Für die Tage danach, damit ihr das Erlebte gut einordnen könnt.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v14H15l-6 5v-5H6z"/></svg><div><h3>Vor- und Nachbereitung</h3><p>Vorab stimmen wir Termin und Wünsche ab und klären eure Fragen.</p></div></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="11" r="4"/><circle cx="21" cy="11" r="4"/><path d="M3 26c0-4.6 3.6-8 8-8s8 3.4 8 8M16 20.5c1.3-1.6 3.1-2.5 5-2.5 4.4 0 8 3.4 8 8"/></svg><div><h3>90 Minuten Atemsession zusammen</h3><p>Im geschützten Raum, nur ihr beide. Eine geführte Atemreise mit Klangwelten, in eurem Tempo.</p></div></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="17" height="14" rx="2"/><path d="M21 13l7-4v14l-7-4"/></svg><div><h3>90 Minuten Integrations-Mentoring via Zoom</h3><p>Jede:r von euch 30 Minuten einzeln, danach 30 Minuten zusammen. Damit aus dem Erlebten etwas wird, das bleibt.</p></div></li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v14H15l-6 5v-5H6z"/></svg><div><h3>Vor- und Nachbereitung</h3><p>Vorab stimmen wir Termin und Wünsche ab und klären eure Fragen. Danach seid ihr nicht allein mit dem, was auftaucht.</p></div></li>
       </ul>
       <aside class="card" aria-label="Preis und Kauf">
         <p class="caps rule">Gutschein</p>
@@ -348,6 +375,37 @@ footer a{text-underline-offset:3px}
   </div>
 </section>
 
+<section class="sec integ" aria-labelledby="h-integ">
+  <div class="wrap">
+    <div class="head center">
+      <p class="caps rule">Integration</p>
+      <h2 id="h-integ">Die eigentliche Veränderung beginnt, wenn die Musik aufhört.</h2>
+      <p>Eine tiefe Atemsession öffnet Türen. Ihr spürt Weite, Nähe, vielleicht etwas ganz Neues. Doch danach geht es zurück in den Alltag, und genau dort entscheidet sich, ob das Erlebte bleibt.</p>
+    </div>
+    <div class="integ-grid">
+      <div class="integ-copy">
+        <h3>Warum Integration so wichtig ist</h3>
+        <p>Die Landung in der Realität kann sich hart anfühlen. Jede:r von euch hat etwas anderes erlebt. Der Job ruft, das Umfeld reagiert mit Unverständnis, und manchmal entstehen gerade in der Partnerschaft neue Spannungen. Ohne Begleitung verpufft vieles, oder es überfordert.</p>
+        <p>Im Integrations-Mentoring ordnet ihr das Erlebte ein, kommt im Nervensystem sicher an und findet konkrete Schritte, wie ihr eure neue Ausrichtung im Alltag lebt. Als Einzelne und als Paar.</p>
+      </div>
+      <div class="tl" role="img" aria-label="90 Minuten Integrations-Mentoring: 30 Minuten einzeln für dich, 30 Minuten einzeln für deine Partnerin oder deinen Partner, 30 Minuten zusammen">
+        <p class="tl-cap">90 Minuten Integrations-Mentoring via Zoom</p>
+        <div class="tl-bar"><span></span><span></span><span class="both"></span></div>
+        <ol class="tl-seg">
+          <li><b>30 Min</b><span>Du, einzeln</span></li>
+          <li><b>30 Min</b><span>Dein Gegenüber, einzeln</span></li>
+          <li><b>30 Min</b><span>Ihr zusammen</span></li>
+        </ol>
+        <ul class="tl-pts">
+          <li><b>Einordnen.</b> Was genau hat sich verändert, und was bedeutet das für euch?</li>
+          <li><b>Ankommen.</b> Erdung, damit der Prozess euch stärkt statt aus der Bahn wirft.</li>
+          <li><b>Im Alltag leben.</b> Konkrete Anker für euch beide und für eure Beziehung.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="sec" aria-labelledby="h-steps">
   <div class="wrap">
     <div class="head">
@@ -355,30 +413,35 @@ footer a{text-underline-offset:3px}
       <h2 id="h-steps">Vom Gutschein bis zur Atem Journey.</h2>
     </div>
     <ol class="steps">
-      <li><h3>Gutschein kaufen</h3><p>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ trägst du Namen oder eine Widmung ein.</p></li>
-      <li><h3>Per Mail erhalten</h3><p>Innerhalb von 24 Stunden ist der Gutschein bei dir, zum Ausdrucken oder Weiterleiten.</p></li>
-      <li><h3>Termin abstimmen</h3><p>Ihr schreibt mir per Mail oder WhatsApp und wir finden gemeinsam einen Termin.</p></li>
-      <li><h3>Gemeinsam eintauchen</h3><p>Eure Session im Studio in Hamburg-Ottensen, danach Floating und Nachbegleitung.</p></li>
+      <li><h3>Gutschein kaufen</h3><p>Sicher über Stripe. Innerhalb von 24 Stunden kommt er per Mail, zum Ausdrucken oder Weiterleiten.</p></li>
+      <li><h3>Termin abstimmen</h3><p>Ihr schreibt uns per Mail oder WhatsApp und wir finden gemeinsam einen Termin.</p></li>
+      <li><h3>Atemsession zusammen</h3><p>90 Minuten im geschützten Raum im Studio in Hamburg-Ottensen.</p></li>
+      <li><h3>Integration via Zoom</h3><p>30 Minuten für jede:n einzeln, dann 30 Minuten zusammen.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="sec incl" aria-labelledby="h-marc">
-  <div class="wrap marc-grid">
-    <div class="marc-img"><img src="bilder/marc-zimmermann-breathwork-hamburg.webp" width="1000" height="1000" loading="lazy" alt="Marc Zimmermann, Breathwork-Begleiter in Hamburg"></div>
-    <div class="marc-copy">
+<section class="sec incl" aria-labelledby="h-duo">
+  <div class="wrap duo-grid">
+    <div class="duo-imgs">
+      <figure><img src="bilder/mirja-zimmermann.webp" width="1000" height="1000" loading="lazy" alt="Mirja Zimmermann"><figcaption>Mirja</figcaption></figure>
+      <figure><img src="bilder/marc-zimmermann-breathwork-hamburg.webp" width="1000" height="1000" loading="lazy" alt="Marc Zimmermann"><figcaption>Marc</figcaption></figure>
+    </div>
+    <div class="duo-copy">
       <div class="head">
-        <p class="caps rule l">Eure Begleitung</p>
-        <h2 id="h-marc">Ich bin Marc und halte euch den Raum.</h2>
+        <p class="caps rule l">Unsere Geschichte</p>
+        <h2 id="h-duo">Wir haben diese Reise selbst als Paar gemacht.</h2>
       </div>
-      <p>Im Breathwork Studio Hamburg in Ottensen begleite ich Menschen auf ihren Atemreisen. Traumasensibel ausgebildet, mit viel Ruhe und einem klaren Rahmen. Wenn etwas hochkommt, bin ich da. Und ich sorge dafür, dass ihr gut wieder ankommt.</p>
-      <p class="sign">Moin. Atme Perle.</p>
+      <p>Wir sind Mirja und Marc. Wir haben die Atemreise gemeinsam erlebt, und sie hat uns tief berührt. Was uns danach gefehlt hat, war jemand, der uns hilft, das Erlebte einzuordnen. Jede:r für sich und wir beide zusammen.</p>
+      <p>Genau deshalb gibt es diese Journey nur mit Integration. Marc hält euch in der Atemsession den Raum, traumasensibel ausgebildet und mit viel Ruhe. Mirja ist Coachin und Mentorin für Breathwork-Integration und eure Landestation danach.</p>
+      <p class="sign">Mirja und Marc</p>
       <ul class="trust">
         <li><b>5,0</b><small><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></small></li>
         <li><b>380+</b><small>Menschen begleitet</small></li>
         <li><b>7.600+</b><small>Minuten Offline-Session-Begleitung</small></li>
         <li><b>200 h</b><small>Ausbildung, traumasensibel</small></li>
       </ul>
+      <p class="more"><a href="https://www.trulyme.de/breathworkintegration" target="_blank" rel="noopener">Mehr über Mirja und Breathwork-Integration</a></p>
     </div>
   </div>
 </section>
@@ -399,14 +462,15 @@ footer a{text-underline-offset:3px}
       <h2 id="h-faq">Fragen vor dem Kauf.</h2>
     </div>
     <div class="faq-list">
-      <details><summary>Brauchen wir Vorerfahrung?</summary><div class="a"><p>Nein. Ich führe euch Schritt für Schritt durch die Session. Ihr braucht nur Neugier und die Bereitschaft, euch auf euren Atem einzulassen.</p></div></details>
+      <details><summary>Brauchen wir Vorerfahrung?</summary><div class="a"><p>Nein. Wir führen euch Schritt für Schritt durch die Session. Ihr braucht nur Neugier und die Bereitschaft, euch auf euren Atem einzulassen.</p></div></details>
+      <details><summary>Wie läuft das Integrations-Mentoring ab?</summary><div class="a"><p>Online per Zoom, nach eurer Atemsession. Jede:r von euch hat zuerst 30 Minuten für sich allein, danach habt ihr 30 Minuten zusammen. So bekommt jede:r Raum für das eigene Erleben, und ihr bringt es dann gemeinsam in euren Alltag.</p></div></details>
       <details><summary>Wie kommt der Gutschein bei mir an?</summary><div class="a"><p>Per Mail, innerhalb von 24 Stunden nach dem Kauf. Du kannst ihn ausdrucken oder direkt weiterleiten.</p></div></details>
       <details><summary>Kann ich Namen oder eine Widmung eintragen lassen?</summary><div class="a"><p>Ja. Im Checkout gibt es das Feld „Hinweise / Wünsche“. Schreib dort einfach hinein, was auf dem Gutschein stehen soll.</p></div></details>
-      <details><summary>Wie vereinbaren wir den Termin?</summary><div class="a"><p>Wer den Gutschein in der Hand hat, schreibt mir per <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Termin%20f%C3%BCr%20die%20Deep%20Dive%20Atem%20Journey">Mail</a> oder <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a>. Dann finden wir gemeinsam einen Termin, der euch beiden passt.</p></div></details>
-      <details><summary>Gibt es Gründe, nicht teilzunehmen?</summary><div class="a"><p>Breathwork ist intensiv. Bei einigen Vorerkrankungen ist es nicht geeignet. Lies dir bitte vor dem Kauf die <a href="https://www.breathworkstudio-hamburg.de/storno_und_kontraindikationen" target="_blank" rel="noopener">Kontraindikationen</a> durch. Im Checkout bestätigst du, dass du sie gelesen hast. Bei Unsicherheit schreib mir vorher.</p></div></details>
+      <details><summary>Wie vereinbaren wir den Termin?</summary><div class="a"><p>Wer den Gutschein in der Hand hat, schreibt uns per <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Termin%20f%C3%BCr%20die%20Deep%20Dive%20Atem%20Journey">Mail</a> oder <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a>. Dann finden wir gemeinsam einen Termin, der euch beiden passt.</p></div></details>
+      <details><summary>Gibt es Gründe, nicht teilzunehmen?</summary><div class="a"><p>Breathwork ist intensiv. Bei einigen Vorerkrankungen ist es nicht geeignet. Lies dir bitte vor dem Kauf die <a href="https://www.breathworkstudio-hamburg.de/storno_und_kontraindikationen" target="_blank" rel="noopener">Kontraindikationen</a> durch. Im Checkout bestätigst du, dass du sie gelesen hast. Bei Unsicherheit schreib uns vorher.</p></div></details>
       <details><summary>Bekomme ich eine Rechnung?</summary><div class="a"><p>Ja. Die Rechnung kommt automatisch per Mail, direkt nach dem Kauf.</p></div></details>
     </div>
-    <p style="text-align:center;margin-top:34px;color:var(--mute)">Noch eine Frage? Schreib mir per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener" style="color:var(--flame)">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zum%20Gutschein%20Deep%20Dive" style="color:var(--flame)">Mail</a>.</p>
+    <p style="text-align:center;margin-top:34px;color:var(--mute)">Noch eine Frage? Schreib uns per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener" style="color:var(--flame)">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zum%20Gutschein%20Deep%20Dive" style="color:var(--flame)">Mail</a>.</p>
   </div>
 </section>
 
