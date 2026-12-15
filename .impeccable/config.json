@@ -1,0 +1,51 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "gutschein-deep-dive/index.html"
+        ],
+        "createdAt": "2026-12-15T10:48:24.054Z",
+        "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein selbst und sind Teil des Markenbilds"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "gutschein-deep-dive/index.html"
+        ],
+        "createdAt": "2026-12-15T10:48:24.061Z",
+        "reason": "Übernimmt bewusst die Zeile FÜR EINE INDIVIDUELLE vom gedruckten Gutschein"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "gutschein-deep-dive/index.html"
+        ],
+        "createdAt": "2026-12-15T10:48:24.068Z",
+        "reason": "Großes Display-Zitat ab 36px, Zeilenabstand 1.16 ist für Display-Typo gewollt"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "gutschein-deep-dive/index.html"
+        ],
+        "createdAt": "2026-12-15T10:48:24.075Z",
+        "reason": "Sektionen mit Trennlinie oben und padding-block; Text liegt nicht an der Linie an"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+
+# Lokale Einstellungen von Claude Code und Impeccable
+.claude/settings.local.json
+.impeccable/config.local.json
+.impeccable/hook.cache.json
