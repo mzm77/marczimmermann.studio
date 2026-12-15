@@ -45,6 +45,15 @@
         ],
         "createdAt": "2026-12-15T10:48:24.075Z",
         "reason": "Sektionen mit Trennlinie oben und padding-block; Text liegt nicht an der Linie an"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "gutschein-deep-dive/index.html"
+        ],
+        "createdAt": "2026-12-15T20:31:58.202Z",
+        "reason": "zu zweit ist .42em vom H1 (gerendert 23 bis 55px), der Detektor rechnet ohne Elterngröße"
       }
     ]
   }
