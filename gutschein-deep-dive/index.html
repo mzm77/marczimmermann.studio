@@ -4,17 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gutschein Deep Dive Atem Journey zu zweit | Breathwork Studio Hamburg</title>
-<meta name="description" content="Verschenkt eine private Breathwork-Session zu zweit: 90 Minuten Atemsession mit Klangwelten und 90 Minuten Integrations-Mentoring per Zoom. 400 € für zwei, per Mail innerhalb von 24 Stunden.">
+<meta name="description" content="Verschenkt eine Breathwork-Journey zu zweit: 90 Minuten Atemsession im geschützten Raum und 90 Minuten Integrations-Mentoring per Zoom, mit Vor- und Nachbereitung. 400 € für zwei, per Mail innerhalb von 24 Stunden.">
 <meta name="theme-color" content="#1A110C">
 <meta property="og:type" content="product">
 <meta property="og:title" content="Gutschein: Deep Dive Atem Journey zu zweit">
-<meta property="og:description" content="Eine private Breathwork-Session nur für euch zwei. Mit Klangwelten und Integrations-Mentoring.">
+<meta property="og:description" content="Eine Atemsession nur für euch zwei, und danach Begleitung, damit das Erlebte im Alltag ankommt.">
 <meta property="og:image" content="bilder/og-gutschein.jpg">
 <meta property="og:locale" content="de_DE">
 <link rel="preload" href="fonts/merriweather-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/palanquin-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="bilder/gutschein-deep-dive-atem-journey.webp" as="image">
-<script>document.documentElement.classList.add('js')</script>
 <style>
 @font-face{font-family:MW;src:url(fonts/merriweather-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
 @font-face{font-family:MW;src:url(fonts/merriweather-latin-300-italic.woff2) format("woff2");font-weight:300;font-style:italic;font-display:swap}
@@ -22,268 +21,281 @@
 @font-face{font-family:G;src:url(fonts/palanquin-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:G;src:url(fonts/palanquin-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 
+/* ---------- Tokens ---------- */
 :root{
-  --night:#1A110C;      /* Espresso, Grundfläche */
-  --umber:#24170F;      /* etwas heller, für Flächen */
-  --ember:#D9952F;      /* Bernstein, Linien und Icons */
-  --flame:#F0B45A;      /* Kerzenlicht, Hover und Glanz */
-  --cream:#F3E6D3;      /* Text */
-  --mute:rgba(243,230,211,.7);
+  --night:#1A110C;   /* Espresso, Grundfläche */
+  --umber:#22160F;   /* zweite Fläche */
+  --ember:#D9952F;   /* Bernstein: Linien, Icons, Ziffern */
+  --flame:#F0B45A;   /* Kerzenlicht: Links, Hervorhebung */
+  --cream:#F3E6D3;   /* Text */
+  --mute:rgba(243,230,211,.74);
   --faint:rgba(243,230,211,.14);
-  --line:rgba(217,149,47,.55);
+  --line:rgba(217,149,47,.5);
+
+  /* Schriftgrade: eine Skala für die ganze Seite */
+  --t-xs:13px;
+  --t-s:clamp(14.5px,.95vw,15.5px);
+  --t-b:clamp(16.5px,1.1vw,18px);
+  --t-l:clamp(18px,1.35vw,21px);
+  --t-h3:clamp(21px,1.7vw,26px);
+  --t-h2:clamp(32px,3.6vw,54px);
+  --t-h1:clamp(46px,6.3vw,96px);
+  --t-num:clamp(40px,3.6vw,56px);
+
+  /* Abstände */
+  --s1:8px;--s2:16px;--s3:24px;
+  --s4:clamp(32px,3.4vw,48px);
+  --s5:clamp(48px,5.4vw,80px);
+  --sec:clamp(88px,11vw,168px);
   --side:clamp(20px,5vw,72px);
   --max:1180px;
-  --sec:clamp(88px,11vw,168px);
-  --h1:clamp(46px,6.3vw,96px);
-  --h2:clamp(32px,3.6vw,54px);
-  --h3:clamp(20px,1.6vw,24px);
-  --lead:clamp(18px,1.35vw,21px);
-  --body:clamp(16.5px,1.1vw,18px);
-  --small:clamp(14.5px,.95vw,15.5px);
-  --rad:18px;
+  --rad:16px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;background:var(--night)}
-body{margin:0 auto;max-width:1980px;background:var(--night);color:var(--cream);font:400 var(--body)/1.62 G,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0 auto;max-width:1980px;background:var(--night);color:var(--cream);font:400 var(--t-b)/1.62 G,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--flame);outline-offset:3px;border-radius:4px}
 h1,h2,h3{font-family:MW,Georgia,serif;font-weight:300;margin:0;letter-spacing:-.01em;text-wrap:balance}
-p{margin:0}
+p,ol,ul,figure{margin:0}
 .wrap{width:min(100% - var(--side)*2,var(--max));margin-inline:auto}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sec{padding-block:var(--sec)}
+.lead{font-size:var(--t-l);line-height:1.65;color:var(--mute)}
+.lead+.lead{margin-top:1em}
 
-/* Gesperrte Versalien, wie auf dem Gutschein. Sparsam eingesetzt. */
-.caps{font:500 clamp(12px,.85vw,13.5px)/1.4 G,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--cream)}
-.rule{display:flex;align-items:center;gap:clamp(14px,2vw,26px)}
-.rule:before,.rule:after{content:"";height:1px;flex:1;background:var(--line);max-width:120px}
-.rule.l:before{display:none}
+/* Gesperrte Versalien nur dort, wo der Gutschein sie selbst hat: Hero und Schluss */
+.voucher-line{display:flex;align-items:center;gap:clamp(14px,2vw,24px);font:500 var(--t-xs)/1.4 G,sans-serif;letter-spacing:.34em;text-transform:uppercase}
+.voucher-line:before,.voucher-line:after{content:"";height:1px;flex:1;max-width:110px;background:var(--line)}
 .bar{display:block;width:72px;height:2px;background:var(--ember);border:0;margin:0}
 
-/* Buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;font:600 17px/1 G,sans-serif;text-decoration:none;transition:background .25s,box-shadow .25s,transform .25s}
-.btn-gold{background:linear-gradient(180deg,#F2BC66,#D9952F);color:#24150A;box-shadow:0 10px 34px -10px rgba(240,180,90,.75),inset 0 1px 0 rgba(255,255,255,.45)}
-.btn-gold:hover{transform:translateY(-1px);box-shadow:0 16px 44px -10px rgba(240,180,90,.9),inset 0 1px 0 rgba(255,255,255,.45)}
+/* ---------- Buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:999px;font:600 17px/1 G,sans-serif;text-decoration:none;transition:background-color .2s,border-color .2s}
+.btn-gold{background:var(--flame);color:#21140A}
+.btn-gold:hover{background:#F6C77A}
+.btn-gold:active{background:var(--ember)}
 .btn-line{color:var(--cream);border:1px solid var(--line);padding:0 26px}
-.btn-line:hover{border-color:var(--flame);background:rgba(217,149,47,.08)}
-.btn svg{width:18px;height:18px;flex:none}
+.btn-line:hover{border-color:var(--flame)}
 
-/* Kopfzeile */
+/* ---------- Kopf ---------- */
 .top{position:absolute;inset:0 0 auto;z-index:5}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
-.brand{text-decoration:none;font:500 12px/1.3 G,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--s2);padding-block:22px}
+.brand{text-decoration:none;font:500 12px/1.35 G,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--mute)}
 .brand b{display:block;color:var(--cream);font-weight:600}
 .top .btn{min-height:44px;padding:0 20px;font-size:15px}
 
-/* Hero */
-.hero{position:relative;padding:clamp(110px,12vw,150px) 0 clamp(64px,8vw,120px);isolation:isolate;overflow:hidden}
+/* ---------- Hero ---------- */
+.hero{position:relative;padding:clamp(112px,12vw,150px) 0 clamp(64px,8vw,112px);isolation:isolate;overflow:hidden}
 .hero:before{content:"";position:absolute;inset:0;z-index:-2;background:
-  radial-gradient(60% 55% at 74% 58%,rgba(217,120,40,.34),transparent 70%),
-  radial-gradient(40% 40% at 12% 100%,rgba(217,120,40,.16),transparent 70%),
-  linear-gradient(180deg,#140C08,#1A110C 60%)}
+  radial-gradient(55% 55% at 76% 56%,rgba(217,120,40,.32),transparent 70%),
+  linear-gradient(180deg,#140C08,var(--night) 60%)}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(40px,6vw,96px);align-items:center}
-.hero h1{font-size:var(--h1);line-height:1.04;margin:clamp(20px,2.4vw,30px) 0 clamp(22px,2.4vw,30px)}
-.hero h1 em{font-style:italic;color:var(--flame)}
-.hero .lead{font-size:var(--lead);line-height:1.6;color:var(--mute);max-width:34em;margin-top:clamp(22px,2.4vw,30px)}
-.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:clamp(28px,3vw,38px)}
-.price strong{font:300 clamp(40px,3.6vw,54px)/1 MW,serif;color:var(--cream)}
-.price span{color:var(--mute);font-size:var(--small);line-height:1.4}
-.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:clamp(22px,2.4vw,28px)}
-.assure{list-style:none;padding:0;margin:clamp(22px,2.4vw,28px) 0 0;display:flex;flex-wrap:wrap;gap:10px 26px;font-size:var(--small);color:var(--mute)}
+.hero .voucher-line:before{display:none}
+.hero h1{font-size:var(--t-h1);line-height:1.04;margin:var(--s3) 0}
+.hero .lead{max-width:32em;margin-top:var(--s3)}
+.price{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-top:var(--s4)}
+.price strong{font:300 var(--t-num)/1 MW,serif}
+.price span{color:var(--mute);font-size:var(--t-s);line-height:1.4}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:var(--s3)}
+.assure{list-style:none;padding:0;margin-top:var(--s3);display:flex;flex-wrap:wrap;gap:10px 26px;font-size:var(--t-s);color:var(--mute)}
 .assure li{display:flex;align-items:center;gap:9px}
-.assure svg{width:17px;height:17px;flex:none;stroke:var(--ember);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ico{width:18px;height:18px;flex:none;stroke:var(--ember);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
-/* Der Gutschein als Produkt, mit Kerzenschein dahinter */
+/* Der Gutschein selbst, mit Kerzenschein dahinter. Das ist die eine Bewegung der Seite. */
 .ticket{position:relative;justify-self:center;width:min(100%,420px)}
-.ticket:before{content:"";position:absolute;inset:-18% -30%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(240,160,70,.55),rgba(217,120,40,.18) 55%,transparent);filter:blur(10px)}
-.ticket img{width:100%;aspect-ratio:920/1780;object-fit:cover;border-radius:14px;box-shadow:0 40px 90px -30px rgba(0,0,0,.9),0 0 0 1px rgba(240,180,90,.22)}
-.ticket figcaption{margin-top:16px;text-align:center;font-size:var(--small);color:var(--mute)}
+.ticket:before{content:"";position:absolute;inset:-16% -28%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(240,160,70,.5),rgba(217,120,40,.16) 55%,transparent)}
+.ticket img{width:100%;aspect-ratio:920/1780;object-fit:cover;border-radius:12px;box-shadow:0 40px 80px -30px rgba(0,0,0,.85)}
+.ticket figcaption{margin-top:var(--s2);text-align:center;font-size:var(--t-s);color:var(--mute)}
 @media (prefers-reduced-motion:no-preference){
-  .ticket:before{animation:glow 5.5s ease-in-out infinite}
-  @keyframes glow{0%,100%{opacity:.85;transform:scale(1)}38%{opacity:1;transform:scale(1.03)}62%{opacity:.78;transform:scale(.99)}}
+  .ticket:before{animation:candle 5.5s ease-in-out infinite}
+  @keyframes candle{0%,100%{opacity:.85;transform:scale(1)}38%{opacity:1;transform:scale(1.03)}62%{opacity:.78;transform:scale(.99)}}
 }
 
-/* Eckdaten, wie die Icon-Zeile auf dem Gutschein */
-.facts{border-block:1px solid var(--faint);background:linear-gradient(180deg,rgba(36,23,15,.6),rgba(26,17,12,.6))}
-.facts ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
-.facts li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:clamp(28px,3.4vw,42px) 12px}
-.facts li+li{border-left:1px solid var(--line);border-left-color:rgba(217,149,47,.35)}
-.facts svg{width:38px;height:38px;stroke:var(--ember);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.facts b{font:600 clamp(13px,.9vw,14.5px)/1.4 G,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+/* ---------- Eckdaten (wie die Icon-Zeile auf dem Gutschein) ---------- */
+.facts{border-block:1px solid var(--faint)}
+.facts ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:clamp(26px,3.2vw,40px) 10px}
+.facts li+li{border-left:1px solid rgba(217,149,47,.3)}
+.facts svg{width:36px;height:36px;stroke:var(--ember);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.facts b{font:600 var(--t-xs)/1.45 G,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 
-/* Sektionen */
-.sec{padding-block:var(--sec)}
-.head{max-width:740px}
-.head.center{margin-inline:auto;text-align:center}
-.head .caps{margin-bottom:clamp(18px,2vw,24px)}
-.head.center .caps{justify-content:center}
-.head h2{font-size:var(--h2);line-height:1.15}
-.head p{margin-top:clamp(18px,2vw,24px);font-size:var(--lead);color:var(--mute)}
+/* ---------- Geschenk ---------- */
+.gift{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
+.gift h2{font-size:var(--t-h2);line-height:1.14;margin-bottom:var(--s3)}
+.gift img{width:100%;aspect-ratio:5/3;object-fit:cover;border-radius:var(--rad)}
 
-/* Erlebnis */
-.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
-.story-img{position:relative;border-radius:var(--rad);overflow:hidden}
-.story-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.story-img:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(240,180,90,.18);border-radius:inherit;pointer-events:none}
-.story-copy>p{font-size:var(--lead);line-height:1.7;color:var(--mute)}
-.story-copy>p+p{margin-top:1.1em}
-.story-copy p b{color:var(--cream);font-weight:500}
+/* ---------- Warum Integration: das typografische Statement ---------- */
+.why{background:var(--umber);border-block:1px solid var(--faint)}
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,96px);align-items:start}
+.why blockquote{margin:0;font:300 clamp(36px,4.6vw,72px)/1.16 MW,serif;letter-spacing:-.015em;text-wrap:balance}
+.why blockquote em{font-style:italic;color:var(--flame)}
+.why h2{font-size:var(--t-h3);line-height:1.35;margin-bottom:var(--s2)}
+.why .lead:last-child{color:var(--cream)}
 
-/* Inhalt + Preis */
-.incl{background:radial-gradient(70% 60% at 50% 0%,rgba(217,120,40,.14),transparent 70%),var(--umber);border-block:1px solid var(--faint)}
-.incl-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,6vw,96px);align-items:start;margin-top:clamp(44px,5vw,68px)}
-.list{list-style:none;margin:0;padding:0}
-.list li{display:grid;grid-template-columns:44px 1fr;gap:18px;padding:clamp(20px,2.2vw,26px) 0;border-top:1px solid var(--faint)}
-.list li:last-child{border-bottom:1px solid var(--faint)}
-.list svg{width:30px;height:30px;stroke:var(--ember);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
-.list h3{font-size:var(--h3);line-height:1.35}
-.list p{margin-top:6px;color:var(--mute)}
-.card{position:sticky;top:28px;padding:clamp(30px,3.2vw,44px);border-radius:var(--rad);background:linear-gradient(180deg,rgba(255,236,205,.06),rgba(255,236,205,.02));border:1px solid rgba(240,180,90,.32);box-shadow:0 30px 80px -40px rgba(0,0,0,.9),0 0 80px -30px rgba(217,120,40,.35);text-align:center}
-.card .caps{justify-content:center}
-.card h3{font-size:clamp(26px,2.2vw,32px);line-height:1.2;margin-top:18px}
-.card .amount{font:300 clamp(56px,5vw,72px)/1 MW,serif;margin:22px 0 6px}
-.card .per{color:var(--mute);font-size:var(--small)}
-.card .btn{width:100%;margin-top:26px}
-.card ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:9px;text-align:left;font-size:var(--small);color:var(--mute)}
-.card ul li{display:flex;gap:10px;align-items:flex-start}
-.card ul svg{width:17px;height:17px;flex:none;margin-top:3px;stroke:var(--ember);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* ---------- Die Journey: drei Etappen an einer Linie ---------- */
+.journey-head{max-width:760px}
+.journey-head h2{font-size:var(--t-h2);line-height:1.14}
+.journey-head .lead{margin-top:var(--s3)}
+.stages{list-style:none;padding:0;margin-top:var(--s5);position:relative}
+.stage{display:grid;grid-template-columns:minmax(160px,220px) 1fr;gap:0 clamp(32px,5vw,80px);position:relative;padding-bottom:var(--s5)}
+.stage:last-child{padding-bottom:0}
+/* Linie und Punkt */
+.stage:before{content:"";position:absolute;left:calc(clamp(160px,15vw,220px) + clamp(16px,2.5vw,40px));top:14px;bottom:-14px;width:1px;background:var(--line)}
+.stage:last-child:before{display:none}
+.stage .dot{position:absolute;left:calc(clamp(160px,15vw,220px) + clamp(16px,2.5vw,40px) - 6px);top:8px;width:13px;height:13px;border-radius:50%;background:var(--night);border:1px solid var(--ember)}
+.stage.main .dot{background:var(--flame);border-color:var(--flame)}
+.stage-meta{text-align:right}
+.stage-meta b{display:block;font:300 var(--t-num)/1 MW,serif;color:var(--cream)}
+.stage-meta span{display:block;margin-top:10px;font-size:var(--t-s);line-height:1.45;color:var(--mute)}
+.stage-body{max-width:640px}
+.stage-body h3{font-size:var(--t-h3);line-height:1.3}
+.stage-body>p{margin-top:12px;color:var(--mute)}
+/* 3 × 30 Minuten */
+.split{margin-top:var(--s3)}
+.split-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.split-bar span{height:8px;border-radius:999px;background:rgba(217,149,47,.32)}
+.split-bar span:last-child{background:var(--flame)}
+.split-lab{list-style:none;padding:0;margin-top:10px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:var(--t-s);line-height:1.35;color:var(--mute)}
+.split-lab b{display:block;font-weight:500;color:var(--cream)}
+/* Mirjas drei Schritte */
+.steps3{list-style:none;padding:0;margin-top:var(--s4);border-top:1px solid var(--faint)}
+.steps3 li{display:grid;grid-template-columns:44px 1fr;gap:var(--s2);padding:var(--s3) 0;border-bottom:1px solid var(--faint)}
+.steps3 .n{font:300 var(--t-h3)/1.3 MW,serif;color:var(--ember)}
+.steps3 h4{margin:0;font:500 var(--t-b)/1.4 G,sans-serif;color:var(--cream)}
+.steps3 p{margin-top:6px;color:var(--mute)}
 
-/* Ablauf */
-.steps{list-style:none;margin:clamp(44px,5vw,68px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,28px);counter-reset:s}
-.steps li{position:relative;padding-top:clamp(26px,2.6vw,34px);border-top:1px solid var(--line);counter-increment:s}
-.steps li:before{content:counter(s);display:block;font:300 clamp(34px,3vw,44px)/1 MW,serif;color:var(--ember);margin-bottom:16px}
-.steps h3{font-size:var(--h3);line-height:1.35}
-.steps p{margin-top:8px;color:var(--mute)}
-
-/* Marc */
-.marc-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,96px);align-items:center}
-.marc-img{border-radius:var(--rad);overflow:hidden;position:relative}
-.marc-img img{width:100%;aspect-ratio:1;object-fit:cover;filter:sepia(.18) saturate(.92) brightness(.92)}
-.marc-img:after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 50%,rgba(26,17,12,.45));pointer-events:none}
-.marc-copy>p{font-size:var(--lead);line-height:1.7;color:var(--mute);margin-top:clamp(18px,2vw,24px)}
-.sign{font:300 italic clamp(20px,1.6vw,24px)/1.4 MW,serif;color:var(--cream);margin-top:clamp(22px,2.4vw,28px)}
-.trust{list-style:none;margin:clamp(36px,4vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--faint)}
-.trust li{padding:22px 14px 0 0}
-.trust b{display:block;font:300 clamp(26px,2.2vw,34px)/1.1 MW,serif;color:var(--cream)}
-.trust small{display:block;margin-top:6px;font-size:var(--small);line-height:1.4;color:var(--mute)}
+/* ---------- Mirja und Marc ---------- */
+.duo{background:var(--umber);border-block:1px solid var(--faint)}
+.duo-head{max-width:820px}
+.duo-head h2{font-size:var(--t-h2);line-height:1.14}
+.duo-head .lead{margin-top:var(--s3)}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px);margin-top:var(--s5)}
+.person{display:grid;grid-template-columns:minmax(140px,.8fr) 1.2fr;gap:clamp(20px,2.4vw,32px);align-items:start}
+.person img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--rad);filter:sepia(.12) saturate(.9)}
+.person h3{font-size:var(--t-h3);line-height:1.3}
+.person .role{margin-top:4px;font-size:var(--t-s);color:var(--flame)}
+.person p:not(.role){margin-top:12px;color:var(--mute)}
+.person a{color:var(--flame);text-underline-offset:3px}
+.trust{list-style:none;padding:0;margin-top:var(--s5);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--faint)}
+.trust li{padding:var(--s3) var(--s2) 0 0}
+.trust b{display:block;font:300 clamp(26px,2.2vw,34px)/1.1 MW,serif}
+.trust small{display:block;margin-top:6px;font-size:var(--t-s);line-height:1.4;color:var(--mute)}
 .trust a{color:var(--mute);text-underline-offset:3px}
 
-/* Integration */
-.integ-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:start;margin-top:clamp(44px,5vw,68px)}
-.integ-copy h3{font-size:clamp(24px,2vw,30px);line-height:1.25}
-.integ-copy p{margin-top:16px;font-size:var(--lead);line-height:1.7;color:var(--mute)}
-.tl{padding:clamp(26px,3vw,40px);border-radius:var(--rad);border:1px solid rgba(240,180,90,.32);background:linear-gradient(180deg,rgba(255,236,205,.05),rgba(255,236,205,.015))}
-.tl-cap{font:500 clamp(12px,.85vw,13.5px)/1.4 G,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
-.tl-bar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:20px}
-.tl-bar span{height:10px;border-radius:999px;background:rgba(217,149,47,.35)}
-.tl-bar .both{background:linear-gradient(90deg,#D9952F,#F2BC66)}
-.tl-seg{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}
-.tl-seg b{display:block;font:300 clamp(22px,1.8vw,26px)/1.2 MW,serif}
-.tl-seg span{display:block;margin-top:4px;font-size:var(--small);line-height:1.35;color:var(--mute)}
-.tl-pts{list-style:none;margin:clamp(24px,2.6vw,32px) 0 0;padding:0;border-top:1px solid var(--faint)}
-.tl-pts li{padding:14px 0;border-bottom:1px solid var(--faint);color:var(--mute)}
-.tl-pts li:last-child{border-bottom:0;padding-bottom:0}
-.tl-pts b{color:var(--cream);font-weight:500}
+/* ---------- Kaufen ---------- */
+.buy-grid{display:grid;grid-template-columns:1fr minmax(320px,440px);gap:clamp(40px,6vw,96px);align-items:center}
+.buy-grid h2{font-size:var(--t-h2);line-height:1.14}
+.how{list-style:none;padding:0;margin-top:var(--s4);counter-reset:h}
+.how li{counter-increment:h;display:grid;grid-template-columns:44px 1fr;gap:var(--s2);padding:var(--s2) 0;border-top:1px solid var(--faint)}
+.how li:last-child{border-bottom:1px solid var(--faint)}
+.how li:before{content:counter(h);font:300 var(--t-h3)/1.3 MW,serif;color:var(--ember)}
+.how b{display:block;font-weight:500}
+.how span{color:var(--mute)}
+.card{padding:clamp(30px,3.2vw,44px);border-radius:var(--rad);border:1px solid rgba(240,180,90,.38);background:var(--umber);text-align:center}
+.card h3{font-size:clamp(24px,2vw,30px);line-height:1.25}
+.card .amount{font:300 clamp(56px,5vw,72px)/1 MW,serif;margin:var(--s3) 0 6px}
+.card .per{color:var(--mute);font-size:var(--t-s)}
+.card .btn{width:100%;margin-top:var(--s3)}
+.card ul{list-style:none;padding:0;margin-top:var(--s3);display:grid;gap:9px;text-align:left;font-size:var(--t-s);color:var(--mute)}
+.card li{display:flex;gap:10px;align-items:flex-start}
+.card li .ico{margin-top:2px}
 
-/* Mirja und Marc */
-.duo-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center}
-.duo-imgs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,18px)}
-.duo-imgs figure{margin:0}
-.duo-imgs figure:nth-child(2){margin-top:clamp(36px,5vw,72px)}
-.duo-imgs img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--rad);filter:sepia(.14) saturate(.92) brightness(.94)}
-.duo-imgs figcaption{margin-top:12px;font:300 italic clamp(18px,1.4vw,21px)/1.3 MW,serif;color:var(--cream)}
-.duo-copy>p{font-size:var(--lead);line-height:1.7;color:var(--mute);margin-top:clamp(18px,2vw,24px)}
-.duo-copy>p.more{font-size:var(--small);margin-top:22px}
-.duo-copy .more a{color:var(--flame);text-underline-offset:3px}
-
-/* Weihnachten */
-.xmas{text-align:center;padding:clamp(64px,8vw,110px) 0;background:radial-gradient(55% 80% at 50% 50%,rgba(217,120,40,.2),transparent 72%);border-block:1px solid var(--faint)}
-.xmas h2{font-size:var(--h2);line-height:1.15;margin-top:clamp(18px,2vw,24px)}
-.xmas p{max-width:36em;margin:18px auto 0;font-size:var(--lead);color:var(--mute)}
-.xmas .btn{margin-top:clamp(26px,3vw,34px)}
+/* ---------- Weihnachten ---------- */
+.xmas{text-align:center;padding-block:clamp(64px,8vw,112px);border-top:1px solid var(--faint)}
+.xmas h2{font-size:var(--t-h2);line-height:1.14}
+.xmas p{max-width:34em;margin:var(--s2) auto 0;font-size:var(--t-l);color:var(--mute)}
+.xmas .btn{margin-top:var(--s4)}
 html.no-xmas .xmas{display:none}
 
-/* FAQ */
-.faq-list{max-width:820px;margin:clamp(40px,5vw,60px) auto 0}
+/* ---------- FAQ ---------- */
+.faq{border-top:1px solid var(--faint)}
+.faq h2{font-size:var(--t-h2);line-height:1.14;text-align:center}
+.faq-list{max-width:820px;margin:var(--s5) auto 0}
 .faq-list details{border-top:1px solid var(--faint)}
 .faq-list details:last-child{border-bottom:1px solid var(--faint)}
-.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:300 var(--h3)/1.4 MW,serif}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font:300 var(--t-h3)/1.4 MW,serif}
 .faq-list summary::-webkit-details-marker{display:none}
-.faq-list summary:after{content:"";flex:none;width:12px;height:12px;border-right:1.5px solid var(--ember);border-bottom:1.5px solid var(--ember);transform:rotate(45deg) translateY(-4px);transition:transform .3s}
+.faq-list summary:after{content:"";flex:none;width:11px;height:11px;border-right:1.5px solid var(--ember);border-bottom:1.5px solid var(--ember);transform:rotate(45deg) translateY(-4px);transition:transform .25s}
 .faq-list details[open] summary:after{transform:rotate(225deg) translate(-2px,-2px)}
 .faq-list .a{padding:0 0 26px;color:var(--mute);max-width:44em}
-.faq-list .a a{color:var(--flame);text-underline-offset:3px}
+.faq-list a,.ask a{color:var(--flame);text-underline-offset:3px}
+.ask{text-align:center;margin-top:var(--s4);color:var(--mute)}
 
-/* Abschluss, wie das Ende des Gutscheins */
-.final{position:relative;text-align:center;padding:var(--sec) 0 clamp(64px,7vw,96px);isolation:isolate;overflow:hidden}
-.final:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--night) 0%,rgba(26,17,12,.55) 45%,rgba(26,17,12,.9) 100%),url(bilder/kerzenlicht-studio.webp) center 30%/cover no-repeat}
-.final .caps{justify-content:center}
-.final h2{font-size:var(--h1);line-height:1.04;margin:clamp(20px,2.4vw,28px) auto}
+/* ---------- Schluss, wie das Ende des Gutscheins ---------- */
+.final{position:relative;text-align:center;padding:var(--sec) 0 clamp(56px,6vw,88px);isolation:isolate;overflow:hidden}
+.final:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,var(--night),rgba(26,17,12,.55) 45%,rgba(26,17,12,.9)),url(bilder/kerzenlicht-studio.webp) center 30%/cover no-repeat}
+.final .voucher-line{justify-content:center}
+.final h2{font-size:var(--t-h1);line-height:1.04;margin:var(--s3) auto}
 .final .bar{margin:0 auto}
-.final p{max-width:32em;margin:clamp(22px,2.4vw,28px) auto 0;font-size:var(--lead);color:var(--mute)}
-.final .ctas{justify-content:center}
-.final .assure{justify-content:center}
-.lungs{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:clamp(56px,6vw,80px)}
-.lungs:before,.lungs:after{content:"";height:1px;width:min(30vw,300px);background:var(--line)}
-.lungs svg{width:42px;height:42px;stroke:var(--ember);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.final .lead{max-width:30em;margin:var(--s3) auto 0}
+.final .ctas,.final .assure{justify-content:center}
+.lungs{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:var(--s5)}
+.lungs:before,.lungs:after{content:"";height:1px;width:min(28vw,300px);background:var(--line)}
+.lungs svg{width:40px;height:40px;stroke:var(--ember);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 
-footer{padding:34px 0 40px;border-top:1px solid var(--faint);font-size:14px;color:var(--mute)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
-footer nav{display:flex;gap:22px;flex-wrap:wrap}
-footer a{text-underline-offset:3px}
+footer{padding:26px 0 32px;border-top:1px solid var(--faint);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 28px}
+footer nav{display:flex;gap:4px 20px;flex-wrap:wrap}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:3px}
 
-/* Mobile Kaufleiste */
-.buybar{position:fixed;z-index:20;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:14px;background:rgba(26,17,12,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid rgba(240,180,90,.3);transform:translateY(110%);transition:transform .35s ease}
+/* ---------- Mobile Kaufleiste ---------- */
+.buybar{position:fixed;z-index:20;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:14px;background:rgba(26,17,12,.95);border-top:1px solid rgba(240,180,90,.3);transform:translateY(110%);transition:transform .3s ease}
 .buybar.on{transform:none}
 .buybar .bb-t{font-size:14px;line-height:1.3;color:var(--mute)}
 .buybar .bb-t b{display:block;font:300 22px/1.1 MW,serif;color:var(--cream)}
-.buybar .btn{min-height:48px;padding:0 20px;font-size:15.5px;flex:none}
+.buybar .btn{min-height:48px;padding:0 22px;font-size:16px;flex:none}
 
-/* Tablet */
+/* ---------- Tablet ---------- */
 @media (max-width:980px){
-  .hero-grid,.story-grid,.incl-grid,.marc-grid,.integ-grid,.duo-grid{grid-template-columns:1fr}
-  .duo-imgs{max-width:560px;width:100%;margin-inline:auto}
+  .hero-grid,.gift,.why-grid,.buy-grid,.people{grid-template-columns:1fr}
   .hero-copy{text-align:center}
-  .hero-copy .caps{justify-content:center}
-  .hero-copy .rule.l:before{display:block}
-  .hero .bar{margin-inline:auto}
-  .hero .lead{margin-inline:auto}
+  .hero .voucher-line{justify-content:center}
+  .hero .voucher-line:before{display:block}
+  .hero .bar,.hero .lead{margin-inline:auto}
   .price,.ctas,.assure{justify-content:center}
-  .ticket{width:min(100%,380px)}
-  .card{position:static;max-width:520px;margin-inline:auto;width:100%}
-  .steps{grid-template-columns:1fr 1fr;row-gap:40px}
-  .marc-img{max-width:440px;margin-inline:auto;width:100%}
+  .ticket{width:min(100%,360px)}
+  .gift img{order:-1}
+  .card{max-width:520px;width:100%;margin-inline:auto}
   .trust{grid-template-columns:1fr 1fr}
-  .story-img{order:2}
 }
 @media (max-width:760px){
   .facts ul{grid-template-columns:1fr 1fr}
   .facts li:nth-child(3){border-left:0}
-  .facts li:nth-child(n+3){border-top:1px solid rgba(217,149,47,.35)}
+  .facts li:nth-child(n+3){border-top:1px solid rgba(217,149,47,.3)}
+  /* Journey: Linie links, Dauer über dem Text */
+  .stage{grid-template-columns:1fr;padding-left:36px}
+  .stage:before{left:6px;top:14px}
+  .stage .dot{left:0}
+  .stage-meta{text-align:left;margin-bottom:var(--s2)}
+  .stage-meta b{display:inline;font-size:clamp(32px,9vw,40px)}
+  .stage-meta span{display:inline;margin:0 0 0 10px}
+  .person{grid-template-columns:120px 1fr}
   .buybar{display:flex}
   body{padding-bottom:76px}
 }
-/* Mobile */
+/* ---------- Mobile ---------- */
 @media (max-width:440px){
   :root{--side:16px;--sec:80px}
   .top .btn{display:none}
   .hero{padding-top:96px}
-  .ticket{width:min(100%,300px)}
   .ctas .btn{width:100%}
   .assure{flex-direction:column;align-items:center;gap:8px}
-  .steps{grid-template-columns:1fr}
-  .trust li{padding-right:8px}
-  .lungs:before,.lungs:after{width:28vw}
+  .ticket{width:min(100%,290px)}
   .facts li{padding:24px 8px}
   .facts b{letter-spacing:.1em}
+  .stage-meta span{display:block;margin:6px 0 0}
+  .split-lab{font-size:14px}
+  .person{grid-template-columns:1fr}
+  .person img{max-width:260px}
+  .lungs:before,.lungs:after{width:26vw}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .btn,.buybar{transition:none}
+  .btn,.buybar,.faq-list summary:after{transition:none}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Product","name":"Gutschein: Deep Dive Atem Journey zu zweit","description":"Wertgutschein für eine gemeinsame Breathwork-Session als Paar: 90 Minuten Atemsession im geschützten Raum, 90 Minuten Integrations-Mentoring per Zoom (je 30 Minuten einzeln, 30 Minuten zusammen), Vor- und Nachbereitung.","image":"bilder/gutschein-deep-dive-atem-journey.webp","brand":{"@type":"Brand","name":"Breathwork Studio Hamburg"},"offers":{"@type":"Offer","price":"400.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T"}}
+{"@context":"https://schema.org","@type":"Product","name":"Gutschein: Deep Dive Atem Journey zu zweit","description":"Wertgutschein für eine gemeinsame Breathwork-Journey als Paar: 90 Minuten Atemsession im geschützten Raum, 90 Minuten Integrations-Mentoring per Zoom (je 30 Minuten einzeln, 30 Minuten zusammen), Vor- und Nachbereitung.","image":"bilder/gutschein-deep-dive-atem-journey.webp","brand":{"@type":"Brand","name":"Breathwork Studio Hamburg"},"offers":{"@type":"Offer","price":"400.00","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T"}}
 </script>
 </head>
 <body>
@@ -299,23 +311,23 @@ footer a{text-underline-offset:3px}
 <section class="hero" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="caps rule l">Gutschein für zwei</p>
+      <p class="voucher-line">Gutschein für zwei</p>
       <h1 id="h1">Deep Dive Atem Journey</h1>
       <hr class="bar">
-      <p class="lead">Eine private Breathwork-Session nur für euch zwei. Tiefer atmen, loslassen, eintauchen, begleitet von Klangwelten. Danach Integrations-Mentoring, damit das Erlebte in eurem Alltag ankommt.</p>
+      <p class="lead">Eine Atemsession nur für euch zwei, im geschützten Raum und begleitet von Klangwelten. Und danach Begleitung, damit das Erlebte in eurem Alltag ankommt.</p>
       <div class="price"><strong>400 €</strong><span>für zwei Personen,<br>alles inklusive</span></div>
       <div class="ctas" id="hero-cta">
         <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
-        <a class="btn btn-line" href="#inhalt">Was drin steckt</a>
+        <a class="btn btn-line" href="#journey">So läuft die Journey</a>
       </div>
       <ul class="assure">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Per Mail innerhalb von 24 Stunden</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Termin wählt ihr selbst</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Sicher bezahlen über Stripe</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Per Mail innerhalb von 24 Stunden</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Termin wählt ihr selbst</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Sicher bezahlen über Stripe</li>
       </ul>
     </div>
     <figure class="ticket">
-      <img src="bilder/gutschein-deep-dive-atem-journey.webp" width="920" height="1780" alt="Der Gutschein: Deep Dive Atem Journey, unsere gemeinsame Breathwork Experience. Zu zweit gemeinsam.">
+      <img src="bilder/gutschein-deep-dive-atem-journey.webp" width="920" height="1780" alt="Der Gutschein: Deep Dive Atem Journey, unsere gemeinsame Breathwork Experience, zu zweit gemeinsam.">
       <figcaption>So sieht euer Gutschein aus</figcaption>
     </figure>
   </div>
@@ -330,162 +342,179 @@ footer a{text-underline-offset:3px}
   </ul>
 </section>
 
-<section class="sec" aria-labelledby="h-story">
-  <div class="wrap story-grid">
-    <div class="story-copy">
-      <div class="head">
-        <p class="caps rule l">Zu zweit</p>
-        <h2 id="h-story">Ein Geschenk, das ihr zusammen erlebt.</h2>
-      </div>
-      <p style="margin-top:clamp(22px,2.4vw,30px)">Kein weiteres Ding im Regal, sondern ein Erlebnis, an das ihr euch lange erinnert. <b>Ein geschützter Raum nur für euch.</b> Ihr atmet tiefer, lasst los und taucht ein.</p>
-      <p>Klangwelten begleiten euch auf der Reise in tiefere Bewusstseinsebenen. Für mehr Ruhe, Klarheit und neue Energie. Und für eine Nähe, die ohne viele Worte auskommt.</p>
-      <p>Vorerfahrung braucht ihr keine. Wir führen euch Schritt für Schritt hinein und sicher wieder heraus.</p>
+<section class="sec" aria-labelledby="h-gift">
+  <div class="wrap gift">
+    <div>
+      <h2 id="h-gift">Ein Geschenk, das ihr zusammen erlebt.</h2>
+      <p class="lead">Kein weiteres Ding im Regal, sondern ein Erlebnis, an das ihr euch lange erinnert. Ein geschützter Raum nur für euch. Ihr atmet tiefer, lasst los und taucht ein.</p>
+      <p class="lead">Klangwelten begleiten euch auf der Reise in tiefere Bewusstseinsebenen. Für mehr Ruhe, Klarheit und neue Energie. Vorerfahrung braucht ihr keine.</p>
     </div>
-    <div class="story-img">
-      <img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt="Sitzkissen, Handtuch und ein kleines Geschenk im Kerzenlicht">
+    <img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt="Sitzkissen, Handtuch und ein kleines Geschenk im Kerzenlicht">
+  </div>
+</section>
+
+<section class="sec why" aria-labelledby="h-why">
+  <div class="wrap why-grid">
+    <blockquote>Die eigentliche Veränderung beginnt, <em>wenn die Musik aufhört.</em></blockquote>
+    <div>
+      <h2 id="h-why">Warum die Begleitung danach entscheidend ist</h2>
+      <p class="lead">Eine tiefe Atemsession öffnet Türen zu eurem unbewussten Selbst. Ihr spürt Weite und eine neue Frequenz. Doch dann geht es zurück in den Alltag.</p>
+      <p class="lead">Die „harte Landung“ in der Realität kann überfordern. Oft reagiert das gewohnte Umfeld mit Unverständnis, es entstehen Spannungen in der Partnerschaft, oder das Nervensystem ist im Job überlastet. Viele lassen das Atmen dann ganz sein, weil sie den Prozess danach nicht halten können.</p>
+      <p class="lead">Wir lassen euch dort nicht allein.</p>
     </div>
   </div>
 </section>
 
-<section class="sec incl" id="inhalt" aria-labelledby="h-incl">
+<section class="sec" id="journey" aria-labelledby="h-journey">
   <div class="wrap">
-    <div class="head center">
-      <p class="caps rule">Alles inklusive</p>
-      <h2 id="h-incl">Das steckt im Gutschein.</h2>
+    <div class="journey-head">
+      <h2 id="h-journey">So verläuft eure Journey.</h2>
+      <p class="lead">Alles ist im Gutschein enthalten. Ihr müsst nichts dazubuchen.</p>
     </div>
-    <div class="incl-grid">
-      <ul class="list">
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="11" r="4"/><circle cx="21" cy="11" r="4"/><path d="M3 26c0-4.6 3.6-8 8-8s8 3.4 8 8M16 20.5c1.3-1.6 3.1-2.5 5-2.5 4.4 0 8 3.4 8 8"/></svg><div><h3>90 Minuten Atemsession zusammen</h3><p>Im geschützten Raum, nur ihr beide. Eine geführte Atemreise mit Klangwelten, in eurem Tempo.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="8" width="17" height="14" rx="2"/><path d="M21 13l7-4v14l-7-4"/></svg><div><h3>90 Minuten Integrations-Mentoring via Zoom</h3><p>Jede:r von euch 30 Minuten einzeln, danach 30 Minuten zusammen. Damit aus dem Erlebten etwas wird, das bleibt.</p></div></li>
-        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v14H15l-6 5v-5H6z"/></svg><div><h3>Vor- und Nachbereitung</h3><p>Vorab stimmen wir Termin und Wünsche ab und klären eure Fragen. Danach seid ihr nicht allein mit dem, was auftaucht.</p></div></li>
-      </ul>
-      <aside class="card" aria-label="Preis und Kauf">
-        <p class="caps rule">Gutschein</p>
-        <h3>Deep Dive Atem Journey zu zweit</h3>
-        <p class="amount">400 €</p>
-        <p class="per">für zwei Personen, alles inklusive</p>
-        <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Per Mail innerhalb von 24 Stunden</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Namen oder Widmung im Checkout eintragen</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rechnung kommt automatisch per Mail</li>
-        </ul>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section class="sec integ" aria-labelledby="h-integ">
-  <div class="wrap">
-    <div class="head center">
-      <p class="caps rule">Integration</p>
-      <h2 id="h-integ">Die eigentliche Veränderung beginnt, wenn die Musik aufhört.</h2>
-      <p>Eine tiefe Atemsession öffnet Türen. Ihr spürt Weite, Nähe, vielleicht etwas ganz Neues. Doch danach geht es zurück in den Alltag, und genau dort entscheidet sich, ob das Erlebte bleibt.</p>
-    </div>
-    <div class="integ-grid">
-      <div class="integ-copy">
-        <h3>Warum Integration so wichtig ist</h3>
-        <p>Die Landung in der Realität kann sich hart anfühlen. Jede:r von euch hat etwas anderes erlebt. Der Job ruft, das Umfeld reagiert mit Unverständnis, und manchmal entstehen gerade in der Partnerschaft neue Spannungen. Ohne Begleitung verpufft vieles, oder es überfordert.</p>
-        <p>Im Integrations-Mentoring ordnet ihr das Erlebte ein, kommt im Nervensystem sicher an und findet konkrete Schritte, wie ihr eure neue Ausrichtung im Alltag lebt. Als Einzelne und als Paar.</p>
-      </div>
-      <div class="tl" role="img" aria-label="90 Minuten Integrations-Mentoring: 30 Minuten einzeln für dich, 30 Minuten einzeln für deine Partnerin oder deinen Partner, 30 Minuten zusammen">
-        <p class="tl-cap">90 Minuten Integrations-Mentoring via Zoom</p>
-        <div class="tl-bar"><span></span><span></span><span class="both"></span></div>
-        <ol class="tl-seg">
-          <li><b>30 Min</b><span>Du, einzeln</span></li>
-          <li><b>30 Min</b><span>Dein Gegenüber, einzeln</span></li>
-          <li><b>30 Min</b><span>Ihr zusammen</span></li>
-        </ol>
-        <ul class="tl-pts">
-          <li><b>Einordnen.</b> Was genau hat sich verändert, und was bedeutet das für euch?</li>
-          <li><b>Ankommen.</b> Erdung, damit der Prozess euch stärkt statt aus der Bahn wirft.</li>
-          <li><b>Im Alltag leben.</b> Konkrete Anker für euch beide und für eure Beziehung.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" aria-labelledby="h-steps">
-  <div class="wrap">
-    <div class="head">
-      <p class="caps rule l">So einfach geht's</p>
-      <h2 id="h-steps">Vom Gutschein bis zur Atem Journey.</h2>
-    </div>
-    <ol class="steps">
-      <li><h3>Gutschein kaufen</h3><p>Sicher über Stripe. Innerhalb von 24 Stunden kommt er per Mail, zum Ausdrucken oder Weiterleiten.</p></li>
-      <li><h3>Termin abstimmen</h3><p>Ihr schreibt uns per Mail oder WhatsApp und wir finden gemeinsam einen Termin.</p></li>
-      <li><h3>Atemsession zusammen</h3><p>90 Minuten im geschützten Raum im Studio in Hamburg-Ottensen.</p></li>
-      <li><h3>Integration via Zoom</h3><p>30 Minuten für jede:n einzeln, dann 30 Minuten zusammen.</p></li>
+    <ol class="stages">
+      <li class="stage">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="stage-meta"><b>Vorab</b><span>per Mail oder WhatsApp</span></div>
+        <div class="stage-body">
+          <h3>Vorbereitung</h3>
+          <p>Wir stimmen euren Termin ab, klären eure Fragen und Wünsche und bereiten euch auf die Session vor.</p>
+        </div>
+      </li>
+      <li class="stage main">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="stage-meta"><b>90 Min</b><span>zusammen, im Studio in Hamburg-Ottensen</span></div>
+        <div class="stage-body">
+          <h3>Atemsession im geschützten Raum</h3>
+          <p>Nur ihr beide. Eine geführte Atemreise, begleitet von Klangwelten, in eurem Tempo. Tiefer atmen, loslassen, eintauchen.</p>
+        </div>
+      </li>
+      <li class="stage main">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="stage-meta"><b>90 Min</b><span>Integrations-Mentoring via Zoom</span></div>
+        <div class="stage-body">
+          <h3>Integration: das Gold der Session bergen</h3>
+          <p>Jede:r von euch bekommt zuerst eigenen Raum. Danach bringt ihr das Erlebte zusammen.</p>
+          <div class="split" role="img" aria-label="Aufteilung: 30 Minuten einzeln für dich, 30 Minuten einzeln für dein Gegenüber, 30 Minuten zusammen">
+            <div class="split-bar"><span></span><span></span><span></span></div>
+            <ul class="split-lab" aria-hidden="true">
+              <li><b>30 Min</b>du, einzeln</li>
+              <li><b>30 Min</b>dein Gegenüber, einzeln</li>
+              <li><b>30 Min</b>ihr zusammen</li>
+            </ul>
+          </div>
+          <ol class="steps3" aria-label="Ablauf der Integration">
+            <li><span class="n" aria-hidden="true">01</span><div><h4>Einordnung</h4><p>Wir besprechen eure Erfahrung sachlich und machen unbewusste Inhalte greifbar. Was genau hat sich verändert, und was bedeutet das für euer Leben?</p></div></li>
+            <li><span class="n" aria-hidden="true">02</span><div><h4>Nervensystem-Check</h4><p>Wir regulieren euer System so, dass ihr sicher ankommt. Mit der nötigen Erdung, damit euer Prozess euch stärkt, statt euch im Alltag aus der Bahn zu werfen.</p></div></li>
+            <li><span class="n" aria-hidden="true">03</span><div><h4>Alltags-Weben</h4><p>Wahrhaftigkeit zeigt sich in der Umsetzung. Wir erarbeiten konkrete Schritte und Anker, wie ihr eure neue Ausrichtung in eurem Umfeld sicher kommuniziert und lebt.</p></div></li>
+          </ol>
+        </div>
+      </li>
+      <li class="stage">
+        <span class="dot" aria-hidden="true"></span>
+        <div class="stage-meta"><b>Danach</b><span>für die Zeit nach der Journey</span></div>
+        <div class="stage-body">
+          <h3>Nachbereitung</h3>
+          <p>Ihr seid mit dem, was auftaucht, nicht allein. Wenn Fragen kommen, schreibt ihr uns.</p>
+        </div>
+      </li>
     </ol>
   </div>
 </section>
 
-<section class="sec incl" aria-labelledby="h-duo">
-  <div class="wrap duo-grid">
-    <div class="duo-imgs">
-      <figure><img src="bilder/mirja-zimmermann.webp" width="1000" height="1000" loading="lazy" alt="Mirja Zimmermann"><figcaption>Mirja</figcaption></figure>
-      <figure><img src="bilder/marc-zimmermann-breathwork-hamburg.webp" width="1000" height="1000" loading="lazy" alt="Marc Zimmermann"><figcaption>Marc</figcaption></figure>
+<section class="sec duo" aria-labelledby="h-duo">
+  <div class="wrap">
+    <div class="duo-head">
+      <h2 id="h-duo">Wir sind diese Reise selbst als Paar gegangen. Und uns hat danach etwas gefehlt.</h2>
+      <p class="lead">Wir sind Mirja und Marc. Die gemeinsame Atemreise hat uns tief berührt. Was uns danach gefehlt hat, war jemand, der uns hilft, das Erlebte einzuordnen, jede:n für sich und uns beide zusammen. Deshalb gibt es diese Journey nur mit Integration.</p>
     </div>
-    <div class="duo-copy">
-      <div class="head">
-        <p class="caps rule l">Unsere Geschichte</p>
-        <h2 id="h-duo">Wir haben diese Reise selbst als Paar gemacht.</h2>
+    <div class="people">
+      <div class="person">
+        <img src="bilder/marc-zimmermann-breathwork-hamburg.webp" width="1000" height="1000" loading="lazy" alt="Marc Zimmermann">
+        <div>
+          <h3>Marc</h3>
+          <p class="role">Begleitet eure Atemsession</p>
+          <p>Breathwork-Begleiter im Breathwork Studio Hamburg in Ottensen, traumasensibel ausgebildet. Er hält euch den Raum, gibt Halt, wenn etwas hochkommt, und sorgt dafür, dass ihr gut wieder ankommt.</p>
+        </div>
       </div>
-      <p>Wir sind Mirja und Marc. Wir haben die Atemreise gemeinsam erlebt, und sie hat uns tief berührt. Was uns danach gefehlt hat, war jemand, der uns hilft, das Erlebte einzuordnen. Jede:r für sich und wir beide zusammen.</p>
-      <p>Genau deshalb gibt es diese Journey nur mit Integration. Marc hält euch in der Atemsession den Raum, traumasensibel ausgebildet und mit viel Ruhe. Mirja ist Coachin und Mentorin für Breathwork-Integration und eure Landestation danach.</p>
-      <p class="sign">Mirja und Marc</p>
-      <ul class="trust">
-        <li><b>5,0</b><small><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></small></li>
-        <li><b>380+</b><small>Menschen begleitet</small></li>
-        <li><b>7.600+</b><small>Minuten Offline-Session-Begleitung</small></li>
-        <li><b>200 h</b><small>Ausbildung, traumasensibel</small></li>
-      </ul>
-      <p class="more"><a href="https://www.trulyme.de/breathworkintegration" target="_blank" rel="noopener">Mehr über Mirja und Breathwork-Integration</a></p>
+      <div class="person">
+        <img src="bilder/mirja-zimmermann.webp" width="960" height="1200" loading="lazy" alt="Mirja Zimmermann">
+        <div>
+          <h3>Mirja</h3>
+          <p class="role">Begleitet eure Integration</p>
+          <p>Ausgebildete Spiritual Life Coachin und Mentorin. Kein Fan von spirituellen Floskeln: Sie glaubt an die Kraft der Bewusstwerdung und daran, Veränderung neurologisch zu verankern. Nach der Session ist sie eure Landestation. <a href="https://www.trulyme.de/breathworkintegration" target="_blank" rel="noopener">Mehr über Mirja</a></p>
+        </div>
+      </div>
     </div>
+    <ul class="trust">
+      <li><b>5,0</b><small><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></small></li>
+      <li><b>380+</b><small>Menschen begleitet</small></li>
+      <li><b>7.600+</b><small>Minuten Offline-Session-Begleitung</small></li>
+      <li><b>200 h</b><small>Ausbildung, traumasensibel</small></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="kaufen" aria-labelledby="h-buy">
+  <div class="wrap buy-grid">
+    <div>
+      <h2 id="h-buy">So kommt der Gutschein zu euch.</h2>
+      <ol class="how">
+        <li><div><b>Gutschein kaufen</b><span>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ trägst du Namen oder eine Widmung ein.</span></div></li>
+        <li><div><b>Per Mail erhalten</b><span>Innerhalb von 24 Stunden, zum Ausdrucken oder Weiterleiten.</span></div></li>
+        <li><div><b>Termin abstimmen</b><span>Ihr schreibt uns per Mail oder WhatsApp, wir finden gemeinsam einen Termin.</span></div></li>
+      </ol>
+    </div>
+    <aside class="card" aria-label="Preis und Kauf">
+      <h3>Deep Dive Atem Journey zu zweit</h3>
+      <p class="amount">400 €</p>
+      <p class="per">für zwei Personen, alles inklusive</p>
+      <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
+      <ul>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>90 Min Atemsession zusammen</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>90 Min Integrations-Mentoring via Zoom</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Vor- und Nachbereitung</li>
+        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Rechnung kommt automatisch per Mail</li>
+      </ul>
+    </aside>
   </div>
 </section>
 
 <section class="xmas" aria-labelledby="h-xmas">
   <div class="wrap">
-    <p class="caps rule" style="justify-content:center">Noch rechtzeitig</p>
     <h2 id="h-xmas">Das Weihnachtsgeschenk, das bleibt.</h2>
     <p>Der Gutschein kommt innerhalb von 24 Stunden per Mail. Bestell bis zum 23. Dezember, dann liegt er pünktlich unterm Baum.</p>
     <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-faq">
+<section class="sec faq" aria-labelledby="h-faq">
   <div class="wrap">
-    <div class="head center">
-      <p class="caps rule">Gut zu wissen</p>
-      <h2 id="h-faq">Fragen vor dem Kauf.</h2>
-    </div>
+    <h2 id="h-faq">Fragen vor dem Kauf.</h2>
     <div class="faq-list">
       <details><summary>Brauchen wir Vorerfahrung?</summary><div class="a"><p>Nein. Wir führen euch Schritt für Schritt durch die Session. Ihr braucht nur Neugier und die Bereitschaft, euch auf euren Atem einzulassen.</p></div></details>
-      <details><summary>Wie läuft das Integrations-Mentoring ab?</summary><div class="a"><p>Online per Zoom, nach eurer Atemsession. Jede:r von euch hat zuerst 30 Minuten für sich allein, danach habt ihr 30 Minuten zusammen. So bekommt jede:r Raum für das eigene Erleben, und ihr bringt es dann gemeinsam in euren Alltag.</p></div></details>
+      <details><summary>Wie läuft das Integrations-Mentoring ab?</summary><div class="a"><p>Online per Zoom, nach eurer Atemsession. Jede:r von euch hat zuerst 30 Minuten für sich, danach habt ihr 30 Minuten zusammen. Es geht um Einordnung, ein sicheres Ankommen im Nervensystem und konkrete Schritte für euren Alltag.</p></div></details>
       <details><summary>Wie kommt der Gutschein bei mir an?</summary><div class="a"><p>Per Mail, innerhalb von 24 Stunden nach dem Kauf. Du kannst ihn ausdrucken oder direkt weiterleiten.</p></div></details>
       <details><summary>Kann ich Namen oder eine Widmung eintragen lassen?</summary><div class="a"><p>Ja. Im Checkout gibt es das Feld „Hinweise / Wünsche“. Schreib dort einfach hinein, was auf dem Gutschein stehen soll.</p></div></details>
       <details><summary>Wie vereinbaren wir den Termin?</summary><div class="a"><p>Wer den Gutschein in der Hand hat, schreibt uns per <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Termin%20f%C3%BCr%20die%20Deep%20Dive%20Atem%20Journey">Mail</a> oder <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a>. Dann finden wir gemeinsam einen Termin, der euch beiden passt.</p></div></details>
       <details><summary>Gibt es Gründe, nicht teilzunehmen?</summary><div class="a"><p>Breathwork ist intensiv. Bei einigen Vorerkrankungen ist es nicht geeignet. Lies dir bitte vor dem Kauf die <a href="https://www.breathworkstudio-hamburg.de/storno_und_kontraindikationen" target="_blank" rel="noopener">Kontraindikationen</a> durch. Im Checkout bestätigst du, dass du sie gelesen hast. Bei Unsicherheit schreib uns vorher.</p></div></details>
       <details><summary>Bekomme ich eine Rechnung?</summary><div class="a"><p>Ja. Die Rechnung kommt automatisch per Mail, direkt nach dem Kauf.</p></div></details>
     </div>
-    <p style="text-align:center;margin-top:34px;color:var(--mute)">Noch eine Frage? Schreib uns per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener" style="color:var(--flame)">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zum%20Gutschein%20Deep%20Dive" style="color:var(--flame)">Mail</a>.</p>
+    <p class="ask">Noch eine Frage? Schreib uns per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zum%20Gutschein%20Deep%20Dive">E-Mail</a>.</p>
   </div>
 </section>
 
 <section class="final" aria-labelledby="h-final">
   <div class="wrap">
-    <p class="caps rule">Gutschein für eine individuelle</p>
+    <p class="voucher-line">Gutschein für eine individuelle</p>
     <h2 id="h-final">Deep Dive Atem Journey</h2>
     <hr class="bar">
-    <p>Ein geschützter Raum nur für euch. Tiefer atmen, loslassen, eintauchen.</p>
+    <p class="lead">Ein geschützter Raum nur für euch. Tiefer atmen, loslassen, eintauchen. Und gut wieder ankommen.</p>
     <div class="ctas" id="final-cta">
       <a class="btn btn-gold" href="https://book.stripe.com/6oUeVdbry4tE3BJc1X7EQ0T">Gutschein für 400 € kaufen</a>
     </div>
     <ul class="assure">
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Per Mail innerhalb von 24 Stunden</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Sicher bezahlen über Stripe</li>
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>Per Mail innerhalb von 24 Stunden</li>
+      <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Sicher bezahlen über Stripe</li>
     </ul>
     <div class="lungs" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 6v16M24 18c-2 3-5 4-7 4M24 18c2 3 5 4 7 4"/><path d="M19 13c-5-2-11 6-12 16-.6 6 .8 11 4.5 11 4 0 8-2.5 8-8V16c0-1.3-.2-2.4-.5-3zM29 13c5-2 11 6 12 16 .6 6-.8 11-4.5 11-4 0-8-2.5-8-8V16c0-1.3.2-2.4.5-3z"/></svg></div>
   </div>
@@ -506,17 +535,22 @@ footer a{text-underline-offset:3px}
 
 <script>
 (function(){
-  /* Weihnachtsband nur vom 1. bis 23. Dezember zeigen */
-  var d=new Date(), m=d.getMonth(), t=d.getDate();
-  if(!(m===11 && t<=23)) document.documentElement.classList.add('no-xmas');
+  /* Weihnachtsblock nur vom 1. bis 23. Dezember */
+  var d=new Date();
+  if(!(d.getMonth()===11 && d.getDate()<=23)) document.documentElement.classList.add('no-xmas');
 
-  /* Mobile Kaufleiste: erscheint, sobald der Hero-Button weg ist, verschwindet beim Abschluss */
-  var bar=document.getElementById('buybar'), hero=document.getElementById('hero-cta'), fin=document.getElementById('final-cta');
+  /* Mobile Kaufleiste: erscheint, sobald der Hero-Button weg ist, und weicht dem Kaufbereich und dem Schluss */
+  var bar=document.getElementById('buybar');
   if(!bar||!('IntersectionObserver' in window)) return;
-  var heroGone=false, finSeen=false;
-  function upd(){ var on=heroGone&&!finSeen; bar.classList.toggle('on',on); bar.setAttribute('aria-hidden',on?'false':'true'); bar.querySelector('a').tabIndex=on?0:-1; }
-  new IntersectionObserver(function(e){ heroGone=!e[0].isIntersecting && e[0].boundingClientRect.top<0; upd(); }).observe(hero);
-  new IntersectionObserver(function(e){ finSeen=e[0].isIntersecting; upd(); },{rootMargin:"0px 0px -10% 0px"}).observe(fin);
+  var link=bar.querySelector('a'), heroGone=false, seen={};
+  function upd(){
+    var on=heroGone && !seen.card && !seen.fin;
+    bar.classList.toggle('on',on); bar.setAttribute('aria-hidden',on?'false':'true'); link.tabIndex=on?0:-1;
+  }
+  new IntersectionObserver(function(e){ heroGone=!e[0].isIntersecting && e[0].boundingClientRect.top<0; upd(); }).observe(document.getElementById('hero-cta'));
+  [['card',document.querySelector('.card .btn')],['fin',document.getElementById('final-cta')]].forEach(function(p){
+    new IntersectionObserver(function(e){ seen[p[0]]=e[0].isIntersecting; upd(); }).observe(p[1]);
+  });
 })();
 </script>
 </body>
