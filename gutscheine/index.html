@@ -502,11 +502,7 @@ body.locked{overflow:hidden}
   .tile:after{display:none}
   .offer-top{flex-direction:column;gap:8px}
   .offer-act .btn{width:100%}
-  .feat-visual{grid-template-columns:1fr;justify-items:center;gap:var(--s4)}
-  .feat-visual .vcard{width:170px}
-  .facts-row{gap:8px}
-  .facts-row li{padding:5px 12px;border:1px solid var(--faint);border-radius:999px;font-size:13.5px}
-  .facts-row li+li:before{display:none}
+  .feat-visual{grid-template-columns:110px 1fr;gap:var(--s3)}
 }
 @media (max-width:440px){
   .trustband{grid-template-columns:1fr}
@@ -515,6 +511,50 @@ body.locked{overflow:hidden}
 }
 @media (prefers-reduced-motion:reduce){
   .drawer,.drawer::backdrop{transition:none}
+}
+
+/* ===== Runde 3: Weiche als Ankerlinks, Plus für Details, ruhigere Hierarchie ===== */
+.finder{padding-block:clamp(72px,8vw,120px)}
+.finder .h2{text-align:center}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;margin-top:var(--s4);border-block:1px solid var(--line)}
+.jump a{position:relative;flex:1 1 0;min-width:max-content;padding:clamp(22px,2.4vw,30px) clamp(16px,2vw,28px);text-align:center;text-decoration:none;font:300 clamp(20px,1.7vw,25px)/1.25 MW,serif;color:var(--cream);transition:color .3s,background-color .4s}
+.jump a+a{border-left:1px solid var(--faint)}
+.jump a:after{content:"";position:absolute;left:28%;right:28%;bottom:16px;height:1px;background:var(--flame);transform:scaleX(0);transition:transform .5s var(--ease)}
+.jump a:hover{color:#fff;background:rgba(240,180,90,.04)}
+.jump a:hover:after,.jump a:focus-visible:after{transform:none}
+
+.plus{position:relative;display:inline-grid;place-items:center;width:52px;height:52px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--flame);cursor:pointer;transition:background-color .3s,border-color .3s}
+.plus svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;transition:rotate .5s var(--ease)}
+.plus:hover,.plus:focus-visible{border-color:var(--flame);background:rgba(240,180,90,.1)}
+.plus:hover svg,.plus:focus-visible svg{rotate:90deg}
+.plus .tip{position:absolute;left:calc(100% + 12px);top:50%;translate:0 -50%;white-space:nowrap;font:400 14px/1 G,sans-serif;color:var(--mute);opacity:0;pointer-events:none;transition:opacity .3s}
+.plus:hover .tip,.plus:focus-visible .tip{opacity:1}
+.offer-act{flex-wrap:nowrap}
+
+/* Hierarchie: Bereich > Gutschein > Preis > Text */
+.area-head .h2{font-size:var(--t-h2)}
+.offer h3{font-size:clamp(24px,2vw,30px);line-height:1.2}
+.offer .price{font:300 clamp(22px,1.7vw,26px)/1.2 MW,serif;color:var(--flame)}
+.offer .desc{font-size:var(--t-b)}
+.trustband b{font-size:clamp(38px,3.6vw,52px)}
+.dr-body h2{font-size:clamp(30px,3vw,40px)}
+.me-copy .h2,.finder-head .h2{font-size:var(--t-h2)}
+
+@media (max-width:760px){
+  .jump{flex-direction:column;border-bottom:0}
+  .jump a{text-align:left;padding:18px 0;border-left:0!important;border-bottom:1px solid var(--faint)}
+  .jump a:after{left:0;right:auto;width:40px;bottom:12px}
+  .finder .h2{text-align:left}
+}
+@media (max-width:640px){
+  .offer-act{flex-wrap:nowrap;gap:12px}
+  .offer-act .btn{width:auto;flex:1 1 auto;min-width:0;padding:0 18px;white-space:nowrap;font-size:15.5px}
+  .plus .tip{display:none}
+  .feat-visual{grid-template-columns:1fr;justify-items:center;gap:var(--s4)}
+  .feat-visual .vcard{width:170px}
+  .facts-row{gap:8px}
+  .facts-row li{padding:5px 12px;border:1px solid var(--faint);border-radius:999px;font-size:13.5px}
+  .facts-row li+li:before{display:none}
 }
 </style>
 <script type="application/ld+json">
@@ -547,27 +587,24 @@ body.locked{overflow:hidden}
   <a class="cue" href="#finden" aria-label="Weiter zum Gutschein-Finder"><i></i>Atmen</a>
 </section>
 
-<section class="sec" id="finden" aria-labelledby="h-finden">
+<section class="sec finder" id="finden" aria-labelledby="h-finden">
   <div class="wrap">
-    <div class="finder-head">
-      <h2 class="h2" id="h-finden">Für wen suchst du?</h2>
-      <p class="lead">Wähle, wer beschenkt wird. Alle Gutscheine kommen innerhalb von 24 Stunden per Mail.</p>
-    </div>
-    <ul class="tiles">
-      <li><a class="tile" href="#einsteiger" data-ping="einsteiger"><span class="lvl">Für Einsteiger:innen</span><span class="cp">Zum ersten Mal bewusst atmen, ohne Vorerfahrung.</span><span class="nm">Taste of Breathwork, 1:1 Kennenlernen<span class="pr">ab 49 €</span></span></a></li>
-      <li><a class="tile" href="#erfahrene" data-ping="erfahrene"><span class="lvl">Für Erfahrene</span><span class="cp">Schon einmal verbunden geatmet. Jetzt tiefer.</span><span class="nm">The Journey – Deep Dive<span class="pr">69 €</span></span></a></li>
-      <li><a class="tile" href="#allein" data-ping="allein"><span class="lvl">Für einen Menschen allein</span><span class="cp">Ganz persönlich, mit Begleitung danach.</span><span class="nm">1:1 mit Integration<span class="pr">199 €</span></span></a></li>
-      <li><a class="tile" href="#zu-zweit" data-ping="zu-zweit"><span class="lvl">Für zwei</span><span class="cp">Zeit füreinander, die lange nachwirkt.</span><span class="nm">Atem Journey zu zweit<span class="pr">399 €</span></span></a></li>
-      <li><a class="tile" href="#frei" data-ping="frei"><span class="lvl">Frei wählbar</span><span class="cp">Die Beschenkten entscheiden selbst.</span><span class="nm">Wertgutschein<span class="pr">ab 15 €</span></span></a></li>
-    </ul>
+    <h2 class="h2" id="h-finden">Für wen suchst du?</h2>
+    <nav class="jump" aria-label="Gutscheine nach Bereich">
+      <a href="#ohne" data-ping="ohne">Ohne Atemerfahrung</a>
+      <a href="#mit" data-ping="mit">Mit Atemerfahrung</a>
+      <a href="#einzel" data-ping="einzel">1:1</a>
+      <a href="#zu-zweit" data-ping="zu-zweit">Session für zwei</a>
+      <a href="#frei" data-ping="frei">Wertgutschein</a>
+    </nav>
   </div>
 </section>
 
-<section class="sec area alt" id="einsteiger" aria-labelledby="h-einsteiger">
+<section class="sec area alt" id="ohne" aria-labelledby="h-ohne">
   <div class="wrap area-grid">
     <div class="area-head">
-      <h2 class="h2" id="h-einsteiger">Für Einsteiger:innen</h2>
-      <p class="lead">Für alle, die Breathwork zum ersten Mal erleben. In der Gruppe oder ganz allein, in beiden Fällen ohne Vorerfahrung.</p>
+      <h2 class="h2" id="h-ohne">Ohne Atemerfahrung</h2>
+      <p class="lead">Für alle, die Breathwork zum ersten Mal erleben möchten. Vorerfahrung braucht es nicht.</p>
     </div>
     <div class="offers">
       <article class="offer" aria-labelledby="o-taste">
@@ -576,55 +613,56 @@ body.locked{overflow:hidden}
         <p class="desc">Der Einsteiger-Workshop mit Theorie und Selbsterfahrung. Ideal, um die Magie der Atmung kennenzulernen.</p>
         <div class="offer-act">
           <a class="btn btn-gold" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n">Gutschein für 49 € kaufen</a>
-          <a class="tlink" href="https://tasteofbreathwork.de" target="_blank" rel="noopener">Zum Workshop</a>
-        </div>
-      </article>
-      <article class="offer" aria-labelledby="o-kennen">
-        <div class="offer-top"><h3 id="o-kennen">1:1 Kennenlern-Session</h3><p class="price">125 €</p></div>
-        <ul class="facts-row"><li>Allein</li><li>60 bis 75 Min</li><li>Im Studio</li></ul>
-        <p class="desc">Breathwork, den Raum und Marc in Ruhe kennenlernen. Ohne sich gleich für mehr entscheiden zu müssen.</p>
-        <div class="offer-act">
-          <a class="btn btn-gold" href="https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k">Gutschein für 125 € kaufen</a>
-          <button class="tlink linkbtn" type="button" data-open="d-kennen">Ablauf und Details</button>
+          <button class="plus" type="button" data-open="d-taste" aria-label="Ablauf und Details zu Taste of Breathwork"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="sec area" id="erfahrene" aria-labelledby="h-erfahrene">
+<section class="sec area" id="mit" aria-labelledby="h-mit">
   <div class="wrap area-grid">
     <div class="area-head">
-      <h2 class="h2" id="h-erfahrene">Für Erfahrene</h2>
+      <h2 class="h2" id="h-mit">Mit Atemerfahrung</h2>
       <p class="lead">Für alle, die schon verbunden geatmet haben und tiefer gehen möchten.</p>
     </div>
     <div class="offers">
       <article class="offer" aria-labelledby="o-journey">
         <div class="offer-top"><h3 id="o-journey">The Journey – Deep Dive</h3><p class="price">69 €</p></div>
-        <ul class="facts-row"><li>In der Gruppe</li><li>90 bis 120 Min</li><li>12 Monate gültig</li></ul>
-        <p class="desc">Die monatliche Deep Dive Session im Studio. Länger, tiefer, in einem traumasensiblen Raum. Vorerfahrung ist nötig.</p>
+        <ul class="facts-row"><li>In der Gruppe</li><li>Rund 2 Stunden</li><li>12 Monate gültig</li></ul>
+        <p class="desc">Der monatliche Deep Dive im Studio. Mehr Zeit für den Körper, mehr Raum, damit der Kopf leiser wird.</p>
         <div class="offer-act">
           <a class="btn btn-gold" href="https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o">Gutschein für 69 € kaufen</a>
+          <button class="plus" type="button" data-open="d-journey" aria-label="Ablauf und Details zu The Journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
         </div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="sec area alt" id="allein" aria-labelledby="h-allein">
+<section class="sec area alt" id="einzel" aria-labelledby="h-einzel">
   <div class="wrap area-grid">
     <div class="area-head">
-      <h2 class="h2" id="h-allein">Für einen Menschen allein</h2>
-      <p class="lead">Breathwork öffnet, Integration verankert. Eine Session nur für diesen einen Menschen, und danach Begleitung, damit das Erlebte bleibt.</p>
+      <h2 class="h2" id="h-einzel">1:1</h2>
+      <p class="lead">Eine Session nur für diesen einen Menschen. Zum Kennenlernen oder mit Integration danach, damit das Erlebte bleibt.</p>
     </div>
     <div class="offers">
+      <article class="offer" aria-labelledby="o-kennen">
+        <div class="offer-top"><h3 id="o-kennen">1:1 Kennenlern-Session</h3><p class="price">125 €</p></div>
+        <ul class="facts-row"><li>60 bis 75 Min</li><li>Im Studio</li><li>Ohne Vorerfahrung</li></ul>
+        <p class="desc">Breathwork, den Raum und Marc in Ruhe kennenlernen. Ohne sich gleich für mehr entscheiden zu müssen.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k">Gutschein für 125 € kaufen</a>
+          <button class="plus" type="button" data-open="d-kennen" aria-label="Ablauf und Details zur 1:1 Kennenlern-Session"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
+        </div>
+      </article>
       <article class="offer" aria-labelledby="o-int">
         <div class="offer-top"><h3 id="o-int">1:1 mit Integration</h3><p class="price">199 €</p></div>
-        <ul class="facts-row"><li>60 Min Breathwork</li><li>45 Min Integration</li></ul>
-        <p class="desc">Eine 1:1 Breathwork-Session im Studio und zwei bis drei Tage später ein Integrations-Mentoring per Zoom.</p>
+        <ul class="facts-row"><li>60 Min Breathwork im Studio</li><li>45 Min Integration per Zoom</li></ul>
+        <p class="desc">Eine 1:1 Breathwork-Session und zwei bis drei Tage später ein Integrations-Mentoring, damit das Erlebte im Alltag ankommt.</p>
         <div class="offer-act">
           <a class="btn btn-gold" href="https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l">Gutschein für 199 € kaufen</a>
-          <button class="tlink linkbtn" type="button" data-open="d-int">Ablauf und Details</button>
+          <button class="plus" type="button" data-open="d-int" aria-label="Ablauf und Details zu 1:1 mit Integration"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
         </div>
       </article>
     </div>
@@ -634,7 +672,7 @@ body.locked{overflow:hidden}
 <section class="sec area" id="zu-zweit" aria-labelledby="h-zwei">
   <div class="wrap area-grid">
     <div class="area-head">
-      <h2 class="h2" id="h-zwei">Für zwei</h2>
+      <h2 class="h2" id="h-zwei">Session für zwei</h2>
       <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Für Paare, Freund:innen, Geschwister, Eltern und Kinder.</p>
     </div>
     <div class="offers">
@@ -657,7 +695,7 @@ body.locked{overflow:hidden}
         </div>
         <div class="offer-act">
           <a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein für 399 € kaufen</a>
-          <button class="tlink linkbtn" type="button" data-open="d-zwei">Ablauf und Details</button>
+          <button class="plus" type="button" data-open="d-zwei" aria-label="Ablauf und Details zur Atem Journey zu zweit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
         </div>
       </article>
     </div>
@@ -667,12 +705,12 @@ body.locked{overflow:hidden}
 <section class="sec area alt" id="frei" aria-labelledby="h-frei">
   <div class="wrap area-grid">
     <div class="area-head">
-      <h2 class="h2" id="h-frei">Frei wählbar</h2>
-      <p class="lead">Wenn du dir unsicher bist: Mit dem Wertgutschein entscheiden die Beschenkten selbst, welches Format zu ihnen passt.</p>
+      <h2 class="h2" id="h-frei">Wertgutschein</h2>
+      <p class="lead">Wenn du dir unsicher bist: Hier entscheiden die Beschenkten selbst, welches Format zu ihnen passt.</p>
     </div>
     <div class="offers">
       <article class="offer" aria-labelledby="o-wert">
-        <div class="offer-top"><h3 id="o-wert">Wertgutschein</h3><p class="price"><small>ab</small>15 €</p></div>
+        <div class="offer-top"><h3 id="o-wert">Wertgutschein fürs Studio</h3><p class="price"><small>ab</small>15 €</p></div>
         <ul class="facts-row"><li>Betrag frei wählbar</li><li>18 Monate gültig</li></ul>
         <p class="desc">Anrechenbar auf alle Formate im Studio, außer Specials. Den Betrag trägst du im Checkout selbst ein.</p>
         <div class="offer-act">
@@ -683,7 +721,21 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-stimmen">
+
+
+<section class="sec" id="kaufen" aria-labelledby="h-how">
+  <div class="wrap">
+    <h2 class="h2" id="h-how">So einfach geht's.</h2>
+    <ol class="how-row">
+      <li><b>Gutschein kaufen</b><span>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ kannst du Namen oder eine Widmung eintragen.</span></li>
+      <li><b>Per Mail erhalten</b><span>Innerhalb von 24 Stunden, zum Ausdrucken oder Weiterleiten.</span></li>
+      <li><b>Termin vereinbaren</b><span>Die Beschenkten buchen ihren Wunschtermin oder schreiben uns.</span></li>
+    </ol>
+    <p class="xnote">Bis 23. Dezember bestellt, liegt der Gutschein pünktlich unterm Baum.</p>
+      </div>
+</section>
+
+<section class="sec alt" aria-labelledby="h-stimmen">
   <div class="wrap">
     <div class="finder-head">
       <h2 class="h2" id="h-stimmen">Was passiert, wenn du aufhörst zu funktionieren.</h2>
@@ -704,16 +756,9 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
-<section class="sec alt" id="kaufen" aria-labelledby="h-how">
+<section class="sec" id="fragen" aria-labelledby="h-faq">
   <div class="wrap">
-    <h2 class="h2" id="h-how">So einfach geht's.</h2>
-    <ol class="how-row">
-      <li><b>Gutschein kaufen</b><span>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ kannst du Namen oder eine Widmung eintragen.</span></li>
-      <li><b>Per Mail erhalten</b><span>Innerhalb von 24 Stunden, zum Ausdrucken oder Weiterleiten.</span></li>
-      <li><b>Termin vereinbaren</b><span>Die Beschenkten buchen ihren Wunschtermin oder schreiben uns.</span></li>
-    </ol>
-    <p class="xnote">Bis 23. Dezember bestellt, liegt der Gutschein pünktlich unterm Baum.</p>
-    <div class="faq-wrap">
+    <div class="faq-wrap" style="margin-top:0">
       <h2 class="h2" id="h-faq">Fragen vor dem Kauf.</h2>
       <div class="faq-list">
         <details><summary>Welchen Gutschein soll ich nehmen?</summary><div class="a"><p>Wer noch nie verbunden geatmet hat, startet mit Taste of Breathwork in der Gruppe oder mit der 1:1 Kennenlern-Session. Für Erfahrene passt The Journey. Wer ganz persönlich begleitet werden möchte, bekommt die 1:1 Session mit Integration. Für zwei Menschen die Atem Journey zu zweit. Und wenn du unsicher bist, lässt der Wertgutschein die Wahl offen.</p></div></details>
@@ -726,7 +771,7 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-me">
+<section class="sec alt" aria-labelledby="h-me">
   <div class="wrap me-grid">
     <div>
       <button class="video" type="button" id="video" data-yt="J2iN-lWYYbU" aria-label="Video abspielen: Das bin ich, Marc vom Breathwork Studio Hamburg">
@@ -767,9 +812,48 @@ body.locked{overflow:hidden}
 </footer>
 
 <!-- Off-Canvas: Details zu den Formaten -->
+<dialog class="drawer" id="d-taste" aria-labelledby="dt-h">
+  <div class="dr-in">
+    <div class="dr-head"><p>Ohne Atemerfahrung</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-body">
+      <h2 id="dt-h">Taste of Breathwork</h2>
+      <p class="lead">Der Einsteiger-Workshop gibt einen Überblick über Breathwork in Theorie und Praxis. In einem sicheren Raum erleben die Beschenkten selbst, wie die Atmung wirkt.</p>
+      <h3>So läuft der Workshop</h3>
+      <ol class="dr-steps">
+        <li><div><b>Nach der Buchung</b><span>Alle wichtigen Infos kommen rechtzeitig per Mail. Vorbereiten muss man nichts.</span></div></li>
+        <li><div><b>Einführung</b><span>Ein kurzer Einblick in Breathwork, die Techniken und das Nervensystem.</span></div></li>
+        <li><div><b>Selbsterfahrung</b><span>Die eigene Atemreise. Begleitet, im eigenen Tempo.</span></div></li>
+        <li><div><b>Ausklang</b><span>Nachspüren, die Erfahrung ankommen lassen und gemeinsam ausklingen.</span></div></li>
+      </ol>
+      <h3>Gut zu wissen</h3>
+      <p>In der Gruppe, samstags im Studio in Hamburg-Ottensen. Ohne Vorerfahrung. Der Gutschein gilt 12 Monate, den Termin wählen die Beschenkten selbst.</p>
+    </div>
+    <div class="dr-foot"><p class="p">49 €<small>Taste of Breathwork</small></p><a class="btn btn-gold" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n">Gutschein kaufen</a></div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="d-journey" aria-labelledby="dj-h">
+  <div class="dr-in">
+    <div class="dr-head"><p>Mit Atemerfahrung</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-body">
+      <h2 id="dj-h">The Journey – Deep Dive</h2>
+      <p class="lead">Ein fester Ort im Kalender, um abzutauchen. Nichts leisten, nicht funktionieren, sich um niemanden kümmern. Einfach sein.</p>
+      <h3>Was die Beschenkten erwartet</h3>
+      <ol class="dr-steps">
+        <li><div><b>Ankommen</b><span>Qi Gong und Arbeit mit dem Nervensystem.</span></div></li>
+        <li><div><b>Deep Dive Atemjourney</b><span>Eine geführte, traumasensible verbundene Atemreise im Gruppenraum. Raum für Tiefe, Emotion und Stille.</span></div></li>
+        <li><div><b>Ausklang</b><span>Nachspüren und auf Wunsch ein Sharing in der Gruppe, kein Muss.</span></div></li>
+      </ol>
+      <h3>Gut zu wissen</h3>
+      <p>Für alle, die schon verbunden geatmet haben, ideal nach Taste of Breathwork. Rund zwei Stunden, mindestens einmal im Monat im Studio in Hamburg-Ottensen. Danach etwas Zeit für sich einplanen. Der Gutschein gilt 12 Monate.</p>
+    </div>
+    <div class="dr-foot"><p class="p">69 €<small>The Journey – Deep Dive</small></p><a class="btn btn-gold" href="https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o">Gutschein kaufen</a></div>
+  </div>
+</dialog>
+
 <dialog class="drawer" id="d-kennen" aria-labelledby="dk-h">
   <div class="dr-in">
-    <div class="dr-head"><p>Für Einsteiger:innen</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-head"><p>1:1</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
       <h2 id="dk-h">1:1 Kennenlern-Session</h2>
       <p class="lead">Du musst dich nicht gleich für mehrere Termine entscheiden. Die Kennenlern-Session ist der ruhige Einstieg: Breathwork, den Raum und Marc kennenlernen und danach in Ruhe entscheiden, ob du weitergehen möchtest.</p>
@@ -788,7 +872,7 @@ body.locked{overflow:hidden}
 
 <dialog class="drawer" id="d-int" aria-labelledby="di-h">
   <div class="dr-in">
-    <div class="dr-head"><p>Für einen Menschen allein</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-head"><p>1:1</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
       <h2 id="di-h">1:1 mit Integration</h2>
       <p class="lead">Breathwork öffnet, Integration verankert. Nach einer tiefen Session entstehen oft Fragen, neue Gedanken und Gefühle. Statt damit allein zu sein, wird das Erlebte gemeinsam in den Alltag übersetzt.</p>
@@ -807,7 +891,7 @@ body.locked{overflow:hidden}
 
 <dialog class="drawer" id="d-zwei" aria-labelledby="dz-h">
   <div class="dr-in">
-    <div class="dr-head"><p>Für zwei</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-head"><p>Session für zwei</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
       <h2 id="dz-h">Atem Journey zu zweit</h2>
       <p class="lead">Im Trubel nehmt ihr euch viel zu selten Zeit füreinander. Diese Journey schenkt euch einen geschützten Raum, in dem nichts anderes zählt als ihr beide und euer Atem.</p>
@@ -893,7 +977,7 @@ body.locked{overflow:hidden}
   function upd(){ var on=heroGone&&vis.size===0; bar.classList.toggle('on',on); bar.setAttribute('aria-hidden',on?'false':'true'); link.tabIndex=on?0:-1; }
   new IntersectionObserver(function(e){ heroGone=!e[0].isIntersecting&&e[0].boundingClientRect.top<0; upd(); }).observe(document.getElementById('hero-cta'));
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) vis.add(e.target); else vis.delete(e.target); }); upd(); });
-  document.querySelectorAll('.tiles,.offer-act,#final-cta').forEach(function(el){ io.observe(el); });
+  document.querySelectorAll('.jump,.offer-act,#final-cta').forEach(function(el){ io.observe(el); });
 })();
 </script>
 </body>
