@@ -574,6 +574,46 @@ body.locked{overflow:hidden}
 .duo-price span{font-size:var(--t-s);color:var(--mute);font-family:G,sans-serif}
 .incl-cta .offer-act{justify-content:center;margin-top:var(--s3)}
 @media (max-width:640px){.incl-cta .offer-act{width:100%}}
+
+/* Session für zwei: einladender */
+.duo-area{position:relative;overflow:hidden;isolation:isolate;background:var(--night)}
+.duo-bg{position:absolute;inset:-10% 0 auto;height:75%;z-index:-1;opacity:.38}
+.duo-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 70%;-webkit-mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 55%,transparent);mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 55%,transparent)}
+.duo-hero{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(40px,7vw,112px);align-items:center}
+.duo-claim{margin-top:var(--s3);font:300 italic clamp(22px,2vw,30px)/1.4 MW,serif;color:var(--flame);max-width:22em}
+.duo-copy .lead{margin-top:var(--s3);max-width:34em}
+.duo-copy .who{margin-top:var(--s3)}
+.duo-buy{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3) var(--s4);margin-top:var(--s4)}
+.duo-buy .duo-price{align-items:flex-start}
+.duo-buy .offer-act{margin-top:0;justify-content:flex-start}
+.duo-ticket{position:relative;justify-self:center;width:min(100%,300px)}
+.duo-ticket:before{content:"";position:absolute;inset:-18% -35%;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,rgba(240,160,70,.36),rgba(217,120,40,.1) 55%,transparent)}
+.duo-ticket figcaption{margin-top:var(--s3);text-align:center;font-size:var(--t-s);color:var(--mute)}
+.duo-area .incl-list{margin-top:var(--s5)}
+.duo-area .duo-price{display:flex;flex-direction:column;gap:4px}
+/* 1:1 Integration */
+.integ-block{grid-column:1/-1;display:grid;grid-template-columns:.55fr 1.45fr;gap:clamp(32px,5vw,80px);align-items:start;margin-top:var(--sec);padding-top:var(--s5);border-top:1px solid var(--line)}
+.integ-img{border-radius:var(--rad);overflow:hidden}
+.integ-img img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:sepia(.12) saturate(.9)}
+.integ-img figcaption{padding-top:12px;font:300 italic var(--t-b)/1.4 MW,serif;color:var(--cream)}
+.integ-h{font-size:clamp(26px,2.6vw,40px);line-height:1.18;max-width:20em}
+.integ-copy>p{margin-top:var(--s3);color:var(--mute);max-width:40em}
+/* Bilder in den Details */
+.dr-img{margin:0 0 var(--s4);border-radius:10px;overflow:hidden}
+.dr-img img{width:100%;aspect-ratio:16/9;object-fit:cover;filter:sepia(.1) saturate(.92)}
+#d-int .dr-img img,#d-kennen .dr-img img,#d-taste .dr-img img{object-position:50% 25%}
+@media (max-width:980px){
+  .duo-hero{grid-template-columns:1fr}
+  .duo-ticket{width:min(100%,240px)}
+  .integ-block{grid-template-columns:1fr}
+  .integ-img{max-width:320px}
+}
+@media (max-width:640px){
+  .integ-block{grid-template-columns:1fr}
+  .integ-img{display:flex;align-items:center;gap:16px;max-width:none;border-radius:0}
+  .integ-img img{width:88px;aspect-ratio:1;border-radius:50%}
+  .integ-img figcaption{padding:0}
+}
 </style>
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Gutscheine Breathwork Studio Hamburg", "itemListElement": [{"@type": "Offer", "name": "Taste of Breathwork Gutschein", "price": "49.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n"}, {"@type": "Offer", "name": "Gutschein 1:1 Kennenlern-Session", "price": "125.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k"}, {"@type": "Offer", "name": "The Journey Deep Dive Gutschein", "price": "69.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o"}, {"@type": "Offer", "name": "Gutschein 1:1 mit Integration", "price": "199.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l"}, {"@type": "Offer", "name": "Gutschein Atem Journey zu zweit", "price": "329.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m"}, {"@type": "Offer", "name": "Wertgutschein", "price": "15.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h"}]}
@@ -685,13 +725,50 @@ body.locked{overflow:hidden}
       </article>
     </div>
   </div>
+  <div class="wrap">
+    <div class="integ-block">
+      <figure class="integ-img"><img src="bilder/mirja-zimmermann.webp" width="960" height="1200" loading="lazy" alt="Mirja Zimmermann, Integrations-Mentorin"><figcaption>Mirja begleitet die Integration</figcaption></figure>
+      <div class="integ-copy">
+        <h3 class="integ-h">Die eigentliche Veränderung beginnt, wenn die Musik aufhört.</h3>
+        <p>Eine tiefe Session öffnet Türen. Danach geht es zurück in den Alltag, und genau dort entscheidet sich, ob das Erlebte bleibt. Die „harte Landung“ kann überfordern. Deshalb gehört bei der 1:1 mit Integration das Mentoring mit Mirja dazu, zwei bis drei Tage nach der Session.</p>
+        <ol class="steps3">
+          <li><span class="n" aria-hidden="true">01</span><div><h4>Einordnung</h4><p>Die Erfahrung sachlich besprechen und unbewusste Inhalte greifbar machen. Was hat sich verändert, und was bedeutet das fürs Leben?</p></div></li>
+          <li><span class="n" aria-hidden="true">02</span><div><h4>Nervensystem-Check</h4><p>Das System so regulieren, dass man sicher ankommt. Mit der nötigen Erdung, damit der Prozess stärkt, statt aus der Bahn zu werfen.</p></div></li>
+          <li><span class="n" aria-hidden="true">03</span><div><h4>Alltags-Weben</h4><p>Konkrete Schritte und Anker, um die neue Ausrichtung im eigenen Umfeld sicher zu leben.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section class="sec area duo-area" id="zu-zweit" aria-labelledby="h-zwei">
+  <div class="duo-bg" data-par=".1" aria-hidden="true"><img src="bilder/buehne-kerzenlicht.webp" width="1840" height="1140" loading="lazy" alt=""></div>
   <div class="wrap">
-    <div class="duo-top">
-      <h2 class="h2" id="h-zwei">Session für zwei</h2>
-      <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Die Atem Journey zu zweit schenkt euch einen geschützten Raum nur für euch beide. Für Paare, Freund:innen, Geschwister, Eltern und Kinder.</p>
+    <div class="duo-hero">
+      <div class="duo-copy">
+        <h2 class="h2" id="h-zwei">Session für zwei</h2>
+        <p class="duo-claim">Im Trubel nehmt ihr euch viel zu selten Zeit füreinander. Hier bekommt ihr sie zurück.</p>
+        <p class="lead">Eine Zeit, in der nichts anderes zählt als ihr beide und euer Atem. Ihr atmet zusammen, lasst los, taucht ein. Und danach bringt ihr das Erlebte in euren Alltag, erst jede:r für sich, dann gemeinsam. Oft entsteht so eine neue Ebene der Verbindung und Kommunikation.</p>
+        <ul class="who"><li>Paare</li><li>Beste Freund:innen</li><li>Geschwister</li><li>Eltern und Kinder</li></ul>
+        <div class="duo-buy">
+          <p class="duo-price"><b>329 €</b><span>für zwei, alles inklusive</span></p>
+          <div class="offer-act">
+            <a class="btn btn-gold" href="https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m">Gutschein für 329 € kaufen</a>
+            <button class="plus" type="button" data-open="d-zwei" aria-label="Ablauf und Details zur Atem Journey zu zweit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
+          </div>
+        </div>
+      </div>
+      <figure class="duo-ticket"><div data-par=".06"><div class="vcard" role="img" aria-label="Der Gutschein: Atem Journey zu zweit"><div class="vc-in" aria-hidden="true">
+            <p class="vc-line">Gutschein</p>
+            <p class="vc-sub">Für eine gemeinsame</p>
+            <p class="vc-title">Atem Journey<em>zu zweit</em></p>
+            <hr>
+            <p class="vc-caps">Unsere gemeinsame<br>Breathwork Experience</p>
+            <p class="vc-text">Ein geschützter Raum nur für uns.<br>Tiefer atmen, loslassen, eintauchen.</p>
+            <div class="vc-icons"><span><svg viewBox="0 0 48 48"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg>Zu zweit<br>gemeinsam</span><span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg>90 Min Atem<br>+ 90 Min Integration</span></div>
+            <div class="vc-img"><img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt=""></div>
+            <div class="vc-foot"><svg viewBox="0 0 48 48"><path d="M24 6v16M24 18c-2 3-5 4-7 4M24 18c2 3 5 4 7 4"/><path d="M19 13c-5-2-11 6-12 16-.6 6 .8 11 4.5 11 4 0 8-2.5 8-8V16c0-1.3-.2-2.4-.5-3zM29 13c5-2 11 6 12 16 .6 6-.8 11-4.5 11-4 0-8-2.5-8-8V16c0-1.3.2-2.4.5-3z"/></svg></div>
+          </div></div></div><figcaption>So sieht euer Gutschein aus</figcaption></figure>
     </div>
     <ul class="incl-list">
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg><b>Für zwei Personen</b><span>Paare, Freund:innen, Familie. Ihr erlebt alles gemeinsam.</span></li>
@@ -699,13 +776,6 @@ body.locked{overflow:hidden}
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="26" height="22" rx="3"/><path d="M32 20l10-6v20l-10-6"/></svg><b>90 Min Integrations-Mentoring</b><span>Via Zoom: je 30 Minuten einzeln, dann 30 Minuten zusammen.</span></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11h32v20H22l-9 7v-7H8z"/><path d="M16 19h16M16 24h10"/></svg><b>Vor- und Nachbereitung</b><span>Termin, Fragen, Wünsche vorab. Begleitung, wenn danach etwas auftaucht.</span></li>
     </ul>
-    <div class="incl-cta">
-      <p class="duo-price">Atem Journey zu zweit<b>329 €</b><span>für zwei, alles inklusive</span></p>
-      <div class="offer-act">
-        <a class="btn btn-gold" href="https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m">Gutschein für 329 € kaufen</a>
-        <button class="plus" type="button" data-open="d-zwei" aria-label="Ablauf und Details zur Atem Journey zu zweit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
-      </div>
-    </div>
   </div>
 </section>
 
@@ -825,6 +895,7 @@ body.locked{overflow:hidden}
   <div class="dr-in">
     <div class="dr-head"><p>Ohne Atemerfahrung</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
+      <figure class="dr-img"><img src="bilder/marc-zimmermann-atem-2.webp" width="900" height="900" loading="lazy" alt="Marc beim Breathwork"></figure>
       <h2 id="dt-h">Taste of Breathwork</h2>
       <p class="lead">Der Einsteiger-Workshop gibt einen Überblick über Breathwork in Theorie und Praxis. In einem sicheren Raum erleben die Beschenkten selbst, wie die Atmung wirkt.</p>
       <h3>So läuft der Workshop</h3>
@@ -845,6 +916,7 @@ body.locked{overflow:hidden}
   <div class="dr-in">
     <div class="dr-head"><p>Mit Atemerfahrung</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
+      <figure class="dr-img"><img src="bilder/buehne-kerzenlicht.webp" width="1840" height="1140" loading="lazy" alt=""></figure>
       <h2 id="dj-h">The Journey – Deep Dive</h2>
       <p class="lead">Ein fester Ort im Kalender, um abzutauchen. Nichts leisten, nicht funktionieren, sich um niemanden kümmern. Einfach sein.</p>
       <h3>Was die Beschenkten erwartet</h3>
@@ -864,6 +936,7 @@ body.locked{overflow:hidden}
   <div class="dr-in">
     <div class="dr-head"><p>1:1</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
+      <figure class="dr-img"><img src="bilder/marc-zimmermann-breathwork-hamburg.webp" width="1000" height="1000" loading="lazy" alt="Marc Zimmermann"></figure>
       <h2 id="dk-h">1:1 Kennenlern-Session</h2>
       <p class="lead">Du musst dich nicht gleich für mehrere Termine entscheiden. Die Kennenlern-Session ist der ruhige Einstieg: Breathwork, den Raum und Marc kennenlernen und danach in Ruhe entscheiden, ob du weitergehen möchtest.</p>
       <h3>So läuft die Session</h3>
@@ -883,6 +956,7 @@ body.locked{overflow:hidden}
   <div class="dr-in">
     <div class="dr-head"><p>1:1</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
+      <figure class="dr-img"><img src="bilder/mirja-zimmermann.webp" width="960" height="1200" loading="lazy" alt="Mirja Zimmermann"></figure>
       <h2 id="di-h">1:1 mit Integration</h2>
       <p class="lead">Breathwork öffnet, Integration verankert. Nach einer tiefen Session entstehen oft Fragen, neue Gedanken und Gefühle. Statt damit allein zu sein, wird das Erlebte gemeinsam in den Alltag übersetzt.</p>
       <h3>So läuft es ab</h3>
@@ -890,6 +964,12 @@ body.locked{overflow:hidden}
         <li><div><b>Vorbereitung</b><span>Wir stimmen den Termin ab und klären vorab Fragen und Wünsche.</span></div></li>
         <li><div><b>60 Min Breathwork, 1:1</b><span>Eine Session nur für diesen einen Menschen, im Studio in Hamburg-Ottensen.</span></div></li>
         <li><div><b>45 Min Integrations-Mentoring</b><span>Zwei bis drei Tage später per Zoom mit Mirja: einordnen, im Nervensystem sicher ankommen und konkrete Schritte für den Alltag finden.</span></div></li>
+      </ol>
+      <h3>Was im Mentoring passiert</h3>
+      <ol class="dr-steps">
+        <li><div><b>Einordnung</b><span>Die Erfahrung besprechen und greifbar machen.</span></div></li>
+        <li><div><b>Nervensystem-Check</b><span>Sicher ankommen, mit der nötigen Erdung.</span></div></li>
+        <li><div><b>Alltags-Weben</b><span>Konkrete Schritte und Anker für den Alltag.</span></div></li>
       </ol>
       <h3>Für wen</h3>
       <p>Für Menschen, die eine Erfahrung nicht nur machen, sondern im Alltag spüren möchten. Vorerfahrung ist nicht nötig.</p>
@@ -902,6 +982,7 @@ body.locked{overflow:hidden}
   <div class="dr-in">
     <div class="dr-head"><p>Session für zwei</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
     <div class="dr-body">
+      <figure class="dr-img"><img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt=""></figure>
       <h2 id="dz-h">Atem Journey zu zweit</h2>
       <p class="lead">Im Trubel nehmt ihr euch viel zu selten Zeit füreinander. Diese Journey schenkt euch einen geschützten Raum, in dem nichts anderes zählt als ihr beide und euer Atem.</p>
       <h3>So verläuft eure Journey</h3>
