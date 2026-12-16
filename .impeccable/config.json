@@ -14,7 +14,7 @@
         "rule": "hero-eyebrow-chip",
         "value": "*",
         "files": [
-          "geschenke/index.html"
+          "gutscheine/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.702Z",
         "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein und sind Teil des Markenbilds"
@@ -23,7 +23,7 @@
         "rule": "kicker-above-heading",
         "value": "*",
         "files": [
-          "geschenke/index.html"
+          "gutscheine/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.712Z",
         "reason": "Übernimmt bewusst die Versalzeilen vom gedruckten Gutschein"
@@ -32,7 +32,7 @@
         "rule": "undersized-ui-text",
         "value": "*",
         "files": [
-          "geschenke/index.html"
+          "gutscheine/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.722Z",
         "reason": "Unterzeile ist em-relativ zum H1 (gerendert 20 bis 48px), Detektor rechnet ohne Elterngröße"
@@ -41,7 +41,7 @@
         "rule": "cramped-padding",
         "value": "*",
         "files": [
-          "geschenke/index.html"
+          "gutscheine/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.733Z",
         "reason": "Sektionen mit padding-block und zentriertem wrap, Text liegt an keiner Kante an"
@@ -50,7 +50,7 @@
         "rule": "tight-leading",
         "value": "*",
         "files": [
-          "geschenke/index.html"
+          "gutscheine/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.741Z",
         "reason": "Display-Zitat ab 36px, enger Zeilenabstand gewollt"
@@ -59,7 +59,7 @@
         "rule": "hero-eyebrow-chip",
         "value": "*",
         "files": [
-          "geschenke/zu-zweit/index.html"
+          "gutscheine/zu-zweit/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.751Z",
         "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein und sind Teil des Markenbilds"
@@ -68,7 +68,7 @@
         "rule": "kicker-above-heading",
         "value": "*",
         "files": [
-          "geschenke/zu-zweit/index.html"
+          "gutscheine/zu-zweit/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.763Z",
         "reason": "Übernimmt bewusst die Versalzeilen vom gedruckten Gutschein"
@@ -77,7 +77,7 @@
         "rule": "undersized-ui-text",
         "value": "*",
         "files": [
-          "geschenke/zu-zweit/index.html"
+          "gutscheine/zu-zweit/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.772Z",
         "reason": "Unterzeile ist em-relativ zum H1 (gerendert 20 bis 48px), Detektor rechnet ohne Elterngröße"
@@ -86,7 +86,7 @@
         "rule": "cramped-padding",
         "value": "*",
         "files": [
-          "geschenke/zu-zweit/index.html"
+          "gutscheine/zu-zweit/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.779Z",
         "reason": "Sektionen mit padding-block und zentriertem wrap, Text liegt an keiner Kante an"
@@ -95,7 +95,7 @@
         "rule": "tight-leading",
         "value": "*",
         "files": [
-          "geschenke/zu-zweit/index.html"
+          "gutscheine/zu-zweit/index.html"
         ],
         "createdAt": "2026-12-16T09:41:16.789Z",
         "reason": "Display-Zitat ab 36px, enger Zeilenabstand gewollt"

@@ -1,5 +1,5 @@
 GUTSCHEIN-SEITE ZU WEIHNACHTEN: SO GEHT SIE LIVE
-Ziel-Adresse: https://geschenke.breathworkstudio-hamburg.de
+Ziel-Adresse: https://gutscheine.breathworkstudio-hamburg.de
 
 Inhalt dieses Ordners
   index.html            Übersicht mit allen vier Gutscheinen
@@ -11,12 +11,12 @@ Daran änderst du nichts. Die Einträge für "@" und "www" bleiben, wie sie sind
 
 1. In Hostinger eine Website für die Subdomain anlegen
    hPanel > Websites > Website hinzufügen > "Eigene Domain verwenden"
-   Domain: geschenke.breathworkstudio-hamburg.de
+   Domain: gutscheine.breathworkstudio-hamburg.de
    Hostinger zeigt dir danach eine IP-Adresse (A-Eintrag) an. Notier sie dir.
 
 2. Beim Domain-Anbieter EINEN neuen DNS-Eintrag setzen
    Dort, wo du für Framer die DNS-Einträge eingetragen hast:
-   Typ: A    Name/Host: geschenke    Wert: die IP aus Schritt 1    TTL: Standard
+   Typ: A    Name/Host: gutscheine    Wert: die IP aus Schritt 1    TTL: Standard
    Sonst nichts ändern. Das kann bis zu einigen Stunden dauern, meist geht es schneller.
 
 3. Dateien hochladen
@@ -28,13 +28,13 @@ Daran änderst du nichts. Die Einträge für "@" und "www" bleiben, wie sie sind
    ausgestellt, sobald der DNS-Eintrag wirkt. Sonst dort auf "Installieren".
 
 5. Testen
-   https://geschenke.breathworkstudio-hamburg.de
-   https://geschenke.breathworkstudio-hamburg.de/zu-zweit/
+   https://gutscheine.breathworkstudio-hamburg.de
+   https://gutscheine.breathworkstudio-hamburg.de/zu-zweit/
    Einmal jeden Kauf-Button antippen (nicht bezahlen), ob der richtige Stripe-Checkout aufgeht.
 
 6. In Framer verlinken
    Auf /gutscheine oben einen Hinweis oder Button "Weihnachts-Gutscheine" mit Link auf
-   https://geschenke.breathworkstudio-hamburg.de
+   https://gutscheine.breathworkstudio-hamburg.de
    Optional ein Menüpunkt "Gutscheine" mit demselben Link, bis Weihnachten.
 
 Stripe-Links auf der Seite
