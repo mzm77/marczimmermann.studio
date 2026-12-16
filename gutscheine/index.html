@@ -500,7 +500,7 @@ body.locked{overflow:hidden}
   .tile .cp{grid-column:1;margin-top:6px}
   .tile .nm{grid-column:2;grid-row:1/3;align-self:center;padding:0;margin:0;text-align:right}
   .tile:after{display:none}
-  .offer-top{flex-direction:column;gap:8px}
+  .offer-top{gap:14px;align-items:baseline}
   .offer-act .btn{width:100%}
   .feat-visual{grid-template-columns:110px 1fr;gap:var(--s3)}
 }
@@ -521,6 +521,13 @@ body.locked{overflow:hidden}
 .jump a+a{border-left:1px solid var(--faint)}
 .jump a:after{content:"";position:absolute;left:28%;right:28%;bottom:16px;height:1px;background:var(--flame);transform:scaleX(0);transition:transform .5s var(--ease)}
 .jump a:hover{color:#fff;background:rgba(240,180,90,.04)}
+.jump a{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+@media (min-width:761px){.jump{flex-wrap:nowrap}.jump a{flex:1 1 auto;min-width:0;padding-inline:clamp(10px,1.2vw,20px);font-size:clamp(17px,1.45vw,23px);white-space:nowrap}}
+.jump a:before{content:"";flex:none;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background-color:transparent;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F0B45A' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 6v12M7 13l5 5 5-5'/%3E%3C/svg%3E");background-size:16px 16px;background-repeat:no-repeat;background-position:center;transition:transform .45s var(--ease),border-color .3s,background-color .3s}
+.jump a:hover:before,.jump a:focus-visible:before{transform:translateY(3px);border-color:var(--flame);background-color:rgba(240,180,90,.12)}
+.jump a span{text-decoration:underline;text-decoration-color:rgba(240,180,90,.45);text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-color .3s}
+.jump a:hover span{text-decoration-color:var(--flame)}
+.jump a:after{display:none}
 .jump a:hover:after,.jump a:focus-visible:after{transform:none}
 
 .plus{position:relative;display:inline-grid;place-items:center;width:52px;height:52px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--flame);cursor:pointer;transition:background-color .3s,border-color .3s}
@@ -534,7 +541,7 @@ body.locked{overflow:hidden}
 /* Hierarchie: Bereich > Gutschein > Preis > Text */
 .area-head .h2{font-size:var(--t-h2)}
 .offer h3{font-size:clamp(24px,2vw,30px);line-height:1.2}
-.offer .price{font:300 clamp(22px,1.7vw,26px)/1.2 MW,serif;color:var(--flame)}
+.offer .price{flex:none;font:300 clamp(22px,1.7vw,26px)/1.2 MW,serif;color:var(--flame)}
 .offer .desc{font-size:var(--t-b)}
 .trustband b{font-size:clamp(38px,3.6vw,52px)}
 .dr-body h2{font-size:clamp(30px,3vw,40px)}
@@ -542,7 +549,7 @@ body.locked{overflow:hidden}
 
 @media (max-width:760px){
   .jump{flex-direction:column;border-bottom:0}
-  .jump a{text-align:left;padding:18px 0;border-left:0!important;border-bottom:1px solid var(--faint)}
+  .jump a{justify-content:flex-start;text-align:left;padding:16px 0;border-left:0!important;border-bottom:1px solid var(--faint)}
   .jump a:after{left:0;right:auto;width:40px;bottom:12px}
   .finder .h2{text-align:left}
 }
@@ -591,11 +598,11 @@ body.locked{overflow:hidden}
   <div class="wrap">
     <h2 class="h2" id="h-finden">Für wen suchst du?</h2>
     <nav class="jump" aria-label="Gutscheine nach Bereich">
-      <a href="#ohne" data-ping="ohne">Ohne Atemerfahrung</a>
-      <a href="#mit" data-ping="mit">Mit Atemerfahrung</a>
-      <a href="#einzel" data-ping="einzel">1:1</a>
-      <a href="#zu-zweit" data-ping="zu-zweit">Session für zwei</a>
-      <a href="#frei" data-ping="frei">Wertgutschein</a>
+      <a href="#ohne" data-ping="ohne"><span>Ohne Atemerfahrung</span></a>
+      <a href="#mit" data-ping="mit"><span>Mit Atemerfahrung</span></a>
+      <a href="#einzel" data-ping="einzel"><span>1:1</span></a>
+      <a href="#zu-zweit" data-ping="zu-zweit"><span>Session für zwei</span></a>
+      <a href="#frei" data-ping="frei"><span>Wertgutschein</span></a>
     </nav>
   </div>
 </section>
