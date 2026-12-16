@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gutscheine zu Weihnachten | Breathwork Studio Hamburg</title>
-<meta name="description" content="Verschenke Zeit in Verbindung: Breathwork-Gutscheine vom Breathwork Studio Hamburg. Taste of Breathwork 49 €, 1:1 Kennenlern-Session 125 €, The Journey 69 €, 1:1 mit Integration 199 €, Atem Journey zu zweit 399 €, Wertgutschein ab 15 €. Per Mail innerhalb von 24 Stunden.">
+<meta name="description" content="Verschenke Zeit in Verbindung: Breathwork-Gutscheine vom Breathwork Studio Hamburg. Taste of Breathwork 49 €, 1:1 Kennenlern-Session 125 €, The Journey 69 €, 1:1 mit Integration 199 €, Atem Journey zu zweit 329 €, Wertgutschein ab 15 €. Per Mail innerhalb von 24 Stunden.">
 <meta name="theme-color" content="#1A110C">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gutscheine zu Weihnachten: Zeit in Verbindung">
@@ -563,9 +563,20 @@ body.locked{overflow:hidden}
   .facts-row li{padding:5px 12px;border:1px solid var(--faint);border-radius:999px;font-size:13.5px}
   .facts-row li+li:before{display:none}
 }
+
+/* Session für zwei im Stil "Das steckt im Gutschein" */
+.duo-top{max-width:760px}
+.duo-top .lead{margin-top:var(--s3)}
+.duo-area .incl-list{transition:border-color 1s var(--ease)}
+.area.ping .incl-list{border-top-color:var(--flame)}
+.duo-price{display:flex;flex-direction:column;align-items:center;gap:6px;font:300 var(--t-h3)/1.3 MW,serif;color:var(--cream)}
+.duo-price b{font:300 var(--t-num)/1 MW,serif;font-weight:300;color:var(--flame)}
+.duo-price span{font-size:var(--t-s);color:var(--mute);font-family:G,sans-serif}
+.incl-cta .offer-act{justify-content:center;margin-top:var(--s3)}
+@media (max-width:640px){.incl-cta .offer-act{width:100%}}
 </style>
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Gutscheine Breathwork Studio Hamburg", "itemListElement": [{"@type": "Offer", "name": "Taste of Breathwork Gutschein", "price": "49.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n"}, {"@type": "Offer", "name": "Gutschein 1:1 Kennenlern-Session", "price": "125.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k"}, {"@type": "Offer", "name": "The Journey Deep Dive Gutschein", "price": "69.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o"}, {"@type": "Offer", "name": "Gutschein 1:1 mit Integration", "price": "199.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l"}, {"@type": "Offer", "name": "Gutschein Atem Journey zu zweit", "price": "399.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j"}, {"@type": "Offer", "name": "Wertgutschein", "price": "15.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h"}]}
+{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Gutscheine Breathwork Studio Hamburg", "itemListElement": [{"@type": "Offer", "name": "Taste of Breathwork Gutschein", "price": "49.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n"}, {"@type": "Offer", "name": "Gutschein 1:1 Kennenlern-Session", "price": "125.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k"}, {"@type": "Offer", "name": "The Journey Deep Dive Gutschein", "price": "69.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o"}, {"@type": "Offer", "name": "Gutschein 1:1 mit Integration", "price": "199.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l"}, {"@type": "Offer", "name": "Gutschein Atem Journey zu zweit", "price": "329.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m"}, {"@type": "Offer", "name": "Wertgutschein", "price": "15.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h"}]}
 </script>
 </head>
 <body>
@@ -676,35 +687,24 @@ body.locked{overflow:hidden}
   </div>
 </section>
 
-<section class="sec area" id="zu-zweit" aria-labelledby="h-zwei">
-  <div class="wrap area-grid">
-    <div class="area-head">
+<section class="sec area duo-area" id="zu-zweit" aria-labelledby="h-zwei">
+  <div class="wrap">
+    <div class="duo-top">
       <h2 class="h2" id="h-zwei">Session für zwei</h2>
-      <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Für Paare, Freund:innen, Geschwister, Eltern und Kinder.</p>
+      <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Die Atem Journey zu zweit schenkt euch einen geschützten Raum nur für euch beide. Für Paare, Freund:innen, Geschwister, Eltern und Kinder.</p>
     </div>
-    <div class="offers">
-      <article class="offer" aria-labelledby="o-zwei">
-        <div class="offer-top"><h3 id="o-zwei">Atem Journey zu zweit</h3><p class="price">399 €</p></div>
-        <ul class="facts-row"><li>Für zwei</li><li>90 Min Atemsession</li><li>90 Min Integration</li></ul>
-        <div class="feat-visual">
-          <div class="vcard" role="img" aria-label="Der Gutschein: Atem Journey zu zweit"><div class="vc-in" aria-hidden="true">
-            <p class="vc-line">Gutschein</p>
-            <p class="vc-sub">Für eine gemeinsame</p>
-            <p class="vc-title">Atem Journey<em>zu zweit</em></p>
-            <hr>
-            <p class="vc-caps">Unsere gemeinsame<br>Breathwork Experience</p>
-            <p class="vc-text">Ein geschützter Raum nur für uns.<br>Tiefer atmen, loslassen, eintauchen.</p>
-            <div class="vc-icons"><span><svg viewBox="0 0 48 48"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg>Zu zweit<br>gemeinsam</span><span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg>90 Min Atem<br>+ 90 Min Integration</span></div>
-            <div class="vc-img"><img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt=""></div>
-            <div class="vc-foot"><svg viewBox="0 0 48 48"><path d="M24 6v16M24 18c-2 3-5 4-7 4M24 18c2 3 5 4 7 4"/><path d="M19 13c-5-2-11 6-12 16-.6 6 .8 11 4.5 11 4 0 8-2.5 8-8V16c0-1.3-.2-2.4-.5-3zM29 13c5-2 11 6 12 16 .6 6-.8 11-4.5 11-4 0-8-2.5-8-8V16c0-1.3.2-2.4.5-3z"/></svg></div>
-          </div></div>
-          <p class="desc" style="margin:0">Eine Atemsession nur für euch beide, begleitet von Klangwelten. Danach Integrations-Mentoring: erst jede:r für sich, dann gemeinsam. Oft entsteht so eine neue Ebene der Verbindung und Kommunikation.</p>
-        </div>
-        <div class="offer-act">
-          <a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein für 399 € kaufen</a>
-          <button class="plus" type="button" data-open="d-zwei" aria-label="Ablauf und Details zur Atem Journey zu zweit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
-        </div>
-      </article>
+    <ul class="incl-list">
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg><b>Für zwei Personen</b><span>Paare, Freund:innen, Familie. Ihr erlebt alles gemeinsam.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg><b>90 Min Atemsession</b><span>Zusammen im geschützten Raum, begleitet von Klangwelten.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="26" height="22" rx="3"/><path d="M32 20l10-6v20l-10-6"/></svg><b>90 Min Integrations-Mentoring</b><span>Via Zoom: je 30 Minuten einzeln, dann 30 Minuten zusammen.</span></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 11h32v20H22l-9 7v-7H8z"/><path d="M16 19h16M16 24h10"/></svg><b>Vor- und Nachbereitung</b><span>Termin, Fragen, Wünsche vorab. Begleitung, wenn danach etwas auftaucht.</span></li>
+    </ul>
+    <div class="incl-cta">
+      <p class="duo-price">Atem Journey zu zweit<b>329 €</b><span>für zwei, alles inklusive</span></p>
+      <div class="offer-act">
+        <a class="btn btn-gold" href="https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m">Gutschein für 329 € kaufen</a>
+        <button class="plus" type="button" data-open="d-zwei" aria-label="Ablauf und Details zur Atem Journey zu zweit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="tip" aria-hidden="true">Ablauf und Details</span></button>
+      </div>
     </div>
   </div>
 </section>
@@ -790,7 +790,9 @@ body.locked{overflow:hidden}
     </div>
     <div class="me-copy">
       <h2 class="h2" id="h-me">Moin, ich bin Marc.</h2>
-      <p class="lead">Ich habe das Breathwork Studio Hamburg in Ottensen gegründet und begleite Menschen traumasensibel durch ihre Atemreisen. In der Gruppe, allein oder zu zweit. Mit Mirja an meiner Seite, die die Integration danach begleitet.</p>
+      <p class="lead">In der Alten Druckerei in Ottensen halte ich den Raum, damit andere loslassen können. Offline, von Mensch zu Mensch, traumasensibel. Über 380 Menschen haben hier schon mit mir geatmet.</p>
+      <p class="lead">Meine Frau Mirja begleitet die Integration danach. Denn unsere Arbeit endet nicht mit der letzten Atemphase. Sie beginnt dort.</p>
+      <p class="lead">Wer einen Gutschein von uns verschenkt, verschenkt keinen Termin, sondern einen Raum, in dem man nichts erklären muss. Man muss nur auftauchen.</p>
       <p class="sign">Moin. Atme Perle.</p>
     </div>
   </div>
@@ -918,7 +920,7 @@ body.locked{overflow:hidden}
       <h3>Für wen</h3>
       <p>Für Paare, beste Freund:innen, Geschwister, Eltern und Kinder. Vorerfahrung ist nicht nötig.</p>
     </div>
-    <div class="dr-foot"><p class="p">399 €<small>für zwei, alles inklusive</small></p><a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein kaufen</a></div>
+    <div class="dr-foot"><p class="p">329 €<small>für zwei, alles inklusive</small></p><a class="btn btn-gold" href="https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m">Gutschein kaufen</a></div>
   </div>
 </dialog>
 

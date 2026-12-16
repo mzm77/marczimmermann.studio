@@ -42,7 +42,7 @@ Stripe-Links auf der Seite
   1:1 Kennenlern-Session 125 €      https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k  (neu)
   The Journey Deep Dive 69 €        https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o
   1:1 mit Integration 199 €         https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l  (neu)
-  Atem Journey zu zweit 399 €       https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j
+  Atem Journey zu zweit 329 €       https://buy.stripe.com/aFafZhfHOe4eb4b1nj7EQ1m
   Wertgutschein ab 15 €             https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h
 
 Der Weihnachts-Hinweis "Bis 23. Dezember bestellt ..." blendet sich ab dem 24.12. von selbst aus.
