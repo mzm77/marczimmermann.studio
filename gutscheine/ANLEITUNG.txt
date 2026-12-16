@@ -2,7 +2,7 @@ GUTSCHEIN-SEITE ZU WEIHNACHTEN: SO GEHT SIE LIVE
 Ziel-Adresse: https://gutscheine.breathworkstudio-hamburg.de
 
 Inhalt dieses Ordners
-  index.html            Übersicht mit allen vier Gutscheinen
+  index.html            Übersicht mit allen sechs Gutscheinen
   zu-zweit/index.html   Detailseite "Atem Journey zu zweit"
   bilder/, fonts/       Bilder und Schriften (für beide Seiten)
 
@@ -38,9 +38,11 @@ Daran änderst du nichts. Die Einträge für "@" und "www" bleiben, wie sie sind
    Optional ein Menüpunkt "Gutscheine" mit demselben Link, bis Weihnachten.
 
 Stripe-Links auf der Seite
-  Taste of Breathwork 49 €        https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n
-  The Journey Deep Dive 69 €      https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o
-  Atem Journey zu zweit 399 €     https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j  (neu, ohne Kauf-Limit)
-  Wertgutschein ab 15 €           https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h
+  Taste of Breathwork 49 €          https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n
+  1:1 Kennenlern-Session 125 €      https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k  (neu)
+  The Journey Deep Dive 69 €        https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o
+  1:1 mit Integration 199 €         https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l  (neu)
+  Atem Journey zu zweit 399 €       https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j
+  Wertgutschein ab 15 €             https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h
 
 Der Weihnachts-Hinweis "Bis 23. Dezember bestellt ..." blendet sich ab dem 24.12. von selbst aus.

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Gutscheine zu Weihnachten | Breathwork Studio Hamburg</title>
-<meta name="description" content="Verschenke Zeit in Verbindung: Breathwork-Gutscheine vom Breathwork Studio Hamburg. Taste of Breathwork 49 €, The Journey 69 €, Atem Journey zu zweit 399 €, Wertgutschein ab 15 €. Per Mail innerhalb von 24 Stunden.">
+<meta name="description" content="Verschenke Zeit in Verbindung: Breathwork-Gutscheine vom Breathwork Studio Hamburg. Taste of Breathwork 49 €, 1:1 Kennenlern-Session 125 €, The Journey 69 €, 1:1 mit Integration 199 €, Atem Journey zu zweit 399 €, Wertgutschein ab 15 €. Per Mail innerhalb von 24 Stunden.">
 <meta name="theme-color" content="#1A110C">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gutscheine zu Weihnachten: Zeit in Verbindung">
@@ -366,82 +366,159 @@ footer a{display:inline-flex;align-items:center;min-height:44px;text-underline-o
   .btn-gold:hover:before{transition:transform .9s var(--ease);transform:translateX(120%)}
 }
 
-/* ================= Weihnachtsseite: zusätzliche Bausteine ================= */
+/* ================= Gutschein-Übersicht ================= */
 .stage h1 .two{font-size:.36em;margin-top:.32em}
-.deadline{display:inline-flex;align-items:center;gap:10px;margin-top:var(--s3);padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:var(--t-s);color:var(--cream)}
-.deadline i{width:7px;height:7px;border-radius:50%;background:var(--flame)}
-html.no-xmas .deadline{display:none}
+.deadline{margin-top:var(--s3);font-size:var(--t-s);color:var(--flame)}
+html.no-xmas .deadline,html.no-xmas .xnote{display:none}
 
-/* Geschenk-Finder */
-.finder-head{text-align:center;max-width:760px;margin:0 auto}
+/* Finder: das Level trägt, der Name ist Nebensache */
+.finder-head{max-width:760px}
 .finder-head .lead{margin-top:var(--s3)}
-.tiles{list-style:none;padding:0;margin-top:var(--s5);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,20px)}
-.tile{position:relative;display:flex;flex-direction:column;gap:10px;height:100%;padding:clamp(24px,2.4vw,32px) clamp(20px,2vw,28px);border:1px solid var(--faint);border-radius:var(--rad);text-decoration:none;background:linear-gradient(180deg,rgba(255,236,205,.035),transparent);transition:border-color .4s,background-color .4s,transform .5s var(--ease)}
-.tile:hover{border-color:var(--line);background-color:rgba(240,180,90,.05);transform:translateY(-3px)}
-.tile svg{width:34px;height:34px;stroke:var(--ember);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-.tile .for{font:500 var(--t-xs)/1.4 G,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
-.tile b{font:300 var(--t-h3)/1.25 MW,serif;font-weight:300}
-.tile .pr{margin-top:auto;padding-top:8px;font-size:var(--t-s);color:var(--flame)}
-.tile.feat{border-color:var(--line)}
+.tiles{list-style:none;padding:0;margin-top:var(--s5);display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line)}
+.tiles li+li .tile{border-left:1px solid var(--faint)}
+.tile{position:relative;display:flex;flex-direction:column;height:100%;padding:var(--s4) clamp(16px,1.8vw,26px) var(--s3);text-decoration:none;transition:background-color .5s var(--ease)}
+.tile:after{content:"";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--flame);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--ease)}
+.tile:hover{background:rgba(240,180,90,.045)}
+.tile:hover:after,.tile:focus-visible:after{transform:none}
+.tile .lvl{font:300 clamp(24px,2.1vw,32px)/1.12 MW,serif;letter-spacing:-.01em;color:var(--cream)}
+.tile .cp{margin-top:12px;font-size:var(--t-s);line-height:1.5;color:var(--mute)}
+.tile .nm{margin-top:auto;padding-top:var(--s3);font-size:13.5px;line-height:1.4;color:var(--mute)}
+.tile .pr{display:block;margin-top:4px;font-size:var(--t-s);color:var(--flame)}
 
-/* Highlight: zu zweit */
-.feat-sec{background:var(--umber)}
-.feat-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(48px,8vw,128px);align-items:center}
-.badge{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font:500 var(--t-xs)/1.3 G,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--flame)}
-.feat-grid .h2{margin:var(--s3) 0}
-.ticks{list-style:none;padding:0;margin-top:var(--s4);display:grid;gap:12px}
-.ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--cream)}
-.buyrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:var(--s4)}
-.buyrow .amt{font:300 var(--t-num)/1 MW,serif;letter-spacing:-.01em}
-.buyrow .amt small{display:block;margin-top:6px;font:400 var(--t-s)/1.3 G,sans-serif;color:var(--mute)}
+/* Bereiche: Überschrift links, Gutscheine rechts */
+.area{scroll-margin-top:0}
+.alt{background:var(--umber)}
+.area-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,112px);align-items:start}
+.area-head{position:sticky;top:clamp(32px,6vh,64px)}
+.area-head .h2{font-size:clamp(36px,4.2vw,64px)}
+.area-head .lead{margin-top:var(--s3);max-width:26em}
+.offers{display:grid;gap:clamp(18px,2vw,26px)}
+.offer{position:relative;padding:clamp(28px,3vw,40px);border:1px solid var(--line);border-radius:4px;background:linear-gradient(180deg,rgba(255,236,205,.04),rgba(255,236,205,.01));transition:box-shadow 1s var(--ease),border-color 1s var(--ease)}
+.offer:before{content:"";position:absolute;inset:7px;border:1px solid rgba(217,149,47,.16);border-radius:2px;pointer-events:none}
+.area.ping .offer{border-color:var(--flame);box-shadow:0 18px 50px -30px rgba(240,160,70,.45)}
+.offer-top{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.offer h3{font-size:clamp(24px,2.1vw,31px);line-height:1.2}
+.offer .price{font:300 clamp(34px,3vw,44px)/1 MW,serif;letter-spacing:-.01em;white-space:nowrap}
+.offer .price small{font:400 var(--t-s) G,sans-serif;color:var(--mute);margin-right:4px}
+.facts-row{list-style:none;padding:0;margin-top:14px;display:flex;flex-wrap:wrap;gap:6px 0;font-size:var(--t-s);color:var(--mute)}
+.facts-row li+li:before{content:"";display:inline-block;width:1px;height:12px;margin:0 12px;vertical-align:-1px;background:var(--line)}
+.offer .desc{margin-top:var(--s2);color:var(--mute);max-width:36em}
+.offer-act{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:var(--s3)}
+.offer-act .btn{min-height:52px;padding:0 26px;font-size:16px}
+.linkbtn{appearance:none;border:0;background:none;padding:0;font:inherit;cursor:pointer}
+.feat-visual{margin-top:var(--s4);display:grid;grid-template-columns:150px 1fr;gap:var(--s4);align-items:center}
+.feat-visual .vcard{transform:rotate(-4deg)}
 
-/* Gutschein-Karten */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,28px);margin-top:var(--s5);align-items:stretch}
-.cards .card{display:flex;flex-direction:column;text-align:left;scroll-margin-top:24px;transition:box-shadow .8s var(--ease)}
-.cards .card .vline{justify-content:flex-start}
-.cards .card .vline:before,.cards .card .vline:after{display:none}
-.cards .card .vline{letter-spacing:.26em}
-.cards .card h3{margin-top:var(--s3)}
-.cards .card .desc{margin-top:12px;color:var(--mute)}
-.cards .card .amount{margin:var(--s3) 0 4px;font-size:clamp(48px,4vw,60px)}
-.cards .card ul{margin-top:var(--s3);margin-bottom:var(--s4)}
-.cards .card .btn{margin-top:auto}
-.cards .card.ping,.feat-sec.ping .feat-buy{box-shadow:0 0 0 1px var(--flame),0 0 0 8px rgba(240,180,90,.12)}
-.more-link{display:inline-block;margin-top:14px;font-size:var(--t-s);color:var(--mute)}
-
-/* Stimmen */
-.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,4vw,64px) clamp(32px,5vw,80px);margin-top:var(--s5)}
+/* Stimmen und Vertrauen */
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,4vw,56px) clamp(32px,5vw,80px);margin-top:var(--s5)}
 .quotes figure{border-top:1px solid var(--line);padding-top:var(--s3)}
 .quotes blockquote{font:300 clamp(19px,1.5vw,23px)/1.5 MW,serif;color:var(--cream)}
 .quotes figcaption{margin-top:14px;font-size:var(--t-s);color:var(--mute)}
 .quotes figcaption b{color:var(--cream);font-weight:500}
-.proof{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 36px;margin-top:var(--s5);font-size:var(--t-s);color:var(--mute)}
-.proof b{font:300 clamp(24px,2vw,30px)/1 MW,serif;color:var(--cream);margin-right:8px}
-.proof a{color:var(--mute);text-underline-offset:3px}
+.trustband{list-style:none;margin:var(--s5) 0 0;padding:clamp(28px,3vw,40px) 0;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;border-block:1px solid var(--line)}
+.trustband li{padding:0 clamp(16px,2.4vw,36px)}
+.trustband li+li{border-left:1px solid var(--faint)}
+.trustband b{display:block;font:300 clamp(40px,4.4vw,64px)/1 MW,serif;letter-spacing:-.02em;color:var(--cream)}
+.trustband span{display:block;margin-top:10px;font-size:var(--t-s);line-height:1.45;color:var(--mute)}
+.stars{display:flex;gap:4px;margin-top:12px}
+.stars svg{width:18px;height:18px;fill:var(--flame)}
+.trustband a{color:var(--cream);text-underline-offset:3px}
 
-/* Studio-Bild */
-.place{position:relative;border-radius:var(--rad);overflow:hidden;margin-top:var(--s5)}
-.place img{width:100%;aspect-ratio:21/8;object-fit:cover;filter:sepia(.35) saturate(.85) brightness(.72);transform:scale(1.1);will-change:transform}
-.place figcaption{position:absolute;left:clamp(20px,3vw,40px);bottom:clamp(18px,2.6vw,34px);font:300 clamp(20px,1.8vw,28px)/1.3 MW,serif;color:var(--cream);text-shadow:0 1px 18px rgba(0,0,0,.6)}
-.place figcaption small{display:block;margin-top:4px;font:400 var(--t-s)/1.4 G,sans-serif;color:var(--mute)}
+/* Ablauf in einer Zeile */
+.how-row{list-style:none;padding:0;margin-top:var(--s5);display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px);counter-reset:h}
+.how-row li{counter-increment:h;border-top:1px solid var(--line);padding-top:var(--s3)}
+.how-row li:before{content:counter(h);display:block;font:300 var(--t-num)/1 MW,serif;color:var(--ember);margin-bottom:var(--s2)}
+.how-row b{display:block;font:300 var(--t-h3)/1.3 MW,serif}
+.how-row span{display:block;margin-top:8px;color:var(--mute)}
+.xnote{margin-top:var(--s4);font-size:var(--t-s);color:var(--flame)}
+.faq-wrap{margin-top:var(--sec)}
+.faq-wrap .h2{text-align:center}
 
+/* Über Marc mit Video */
+.me-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,112px);align-items:center}
+.video{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:var(--rad);overflow:hidden;background:#000;cursor:pointer}
+.video img{width:100%;height:100%;object-fit:cover;filter:sepia(.15) brightness(.82);transition:transform 1.2s var(--ease),filter .6s}
+.video:hover img{transform:scale(1.03);filter:sepia(.1) brightness(.9)}
+.video .play{position:absolute;left:50%;top:50%;translate:-50% -50%;display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:rgba(26,17,12,.55);border:1px solid rgba(240,180,90,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:scale .5s var(--ease)}
+.video:hover .play{scale:1.06}
+.video .play svg{width:26px;height:26px;margin-left:4px;fill:var(--flame)}
+.video .vt{position:absolute;left:20px;bottom:16px;font-size:var(--t-s);color:var(--cream);text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vnote{margin-top:10px;font-size:13px;color:var(--mute)}
+.me-copy .h2{margin-bottom:var(--s3)}
+.me-copy .sign{margin-top:var(--s3);font:300 italic clamp(20px,1.6vw,24px)/1.4 MW,serif}
+
+/* Off-Canvas */
+.drawer{position:fixed;inset:0 0 0 auto;margin:0;width:min(560px,100vw);max-width:100vw;height:100dvh;max-height:100dvh;padding:0;border:0;border-left:1px solid var(--line);background:var(--umber);color:var(--cream);overflow:hidden;translate:100% 0;transition:translate .55s var(--ease),overlay .55s allow-discrete,display .55s allow-discrete}
+.drawer[open]{translate:0 0}
+@starting-style{.drawer[open]{translate:100% 0}}
+.drawer::backdrop{background:rgba(12,8,5,0);-webkit-backdrop-filter:blur(0);backdrop-filter:blur(0);transition:background-color .55s,backdrop-filter .55s,overlay .55s allow-discrete,display .55s allow-discrete}
+.drawer[open]::backdrop{background:rgba(12,8,5,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+@starting-style{.drawer[open]::backdrop{background:rgba(12,8,5,0);backdrop-filter:blur(0)}}
+.dr-in{display:flex;flex-direction:column;height:100%}
+.dr-head{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px clamp(20px,3vw,36px);border-bottom:1px solid var(--faint)}
+.dr-head p{font-size:var(--t-s);color:var(--mute)}
+.dr-close{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--cream);cursor:pointer;transition:background-color .3s}
+.dr-close:hover{background:rgba(240,180,90,.1)}
+.dr-close svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.6}
+.dr-body{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:clamp(28px,4vw,44px) clamp(20px,3vw,36px)}
+.dr-body h2{font-size:clamp(32px,3.4vw,44px);line-height:1.1}
+.dr-body h3{margin-top:var(--s4);font-size:var(--t-h3);line-height:1.3}
+.dr-body p{margin-top:12px;color:var(--mute)}
+.dr-body .lead{color:var(--cream);opacity:.9}
+.dr-steps{list-style:none;padding:0;margin-top:var(--s3);border-top:1px solid var(--faint);counter-reset:d}
+.dr-steps li{counter-increment:d;display:grid;grid-template-columns:36px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--faint)}
+.dr-steps li:before{content:counter(d);font:300 22px/1.2 MW,serif;color:var(--ember)}
+.dr-steps b{display:block;font-weight:500}
+.dr-steps span{color:var(--mute)}
+.dr-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px clamp(20px,3vw,36px) calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--faint);background:rgba(26,17,12,.6)}
+.dr-foot .p{font:300 30px/1 MW,serif}
+.dr-foot .p small{display:block;margin-top:4px;font:400 13px/1.3 G,sans-serif;color:var(--mute)}
+.dr-foot .btn{min-height:52px;padding:0 26px;font-size:16px}
+.dr-body .split{margin-top:var(--s3)}
+body.locked{overflow:hidden}
+
+@media (max-width:1100px){
+  .tiles{grid-template-columns:repeat(3,1fr)}
+  .tiles li:nth-child(4) .tile{border-left:0}
+  .tiles li:nth-child(n+4){border-top:1px solid var(--faint)}
+}
 @media (max-width:980px){
-  .tiles{grid-template-columns:1fr 1fr}
-  .feat-grid,.cards{grid-template-columns:1fr}
-  .cards .card{max-width:560px;width:100%;margin-inline:auto}
+  .area-grid,.me-grid{grid-template-columns:1fr}
+  .area-head{position:static}
   .quotes{grid-template-columns:1fr}
-  .place img{aspect-ratio:16/9}
+  .trustband{grid-template-columns:1fr 1fr;row-gap:var(--s4)}
+  .trustband li:nth-child(3){border-left:0}
+  .how-row{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .tiles{grid-template-columns:1fr;border-top:1px solid var(--line)}
+  .tiles li .tile{border-left:0!important;border-top:0}
+  .tiles li+li{border-top:1px solid var(--faint)!important}
+  .tile{display:grid;grid-template-columns:1fr auto;column-gap:16px;padding:20px 0}
+  .tile .lvl{grid-column:1}
+  .tile .cp{grid-column:1;margin-top:6px}
+  .tile .nm{grid-column:2;grid-row:1/3;align-self:center;padding:0;margin:0;text-align:right}
+  .tile:after{display:none}
+  .offer-top{flex-direction:column;gap:8px}
+  .offer-act .btn{width:100%}
+  .feat-visual{grid-template-columns:1fr;justify-items:center;gap:var(--s4)}
+  .feat-visual .vcard{width:170px}
+  .facts-row{gap:8px}
+  .facts-row li{padding:5px 12px;border:1px solid var(--faint);border-radius:999px;font-size:13.5px}
+  .facts-row li+li:before{display:none}
 }
 @media (max-width:440px){
-  .tiles{gap:10px}
-  .tile{padding:18px 16px}
-  .tile .for{letter-spacing:.14em}
-  .buyrow .btn{width:100%}
-  .place img{aspect-ratio:4/3}
+  .trustband{grid-template-columns:1fr}
+  .trustband li{border-left:0!important;padding:0}
+  .dr-foot .btn{padding:0 18px;font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .drawer,.drawer::backdrop{transition:none}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"OfferCatalog","name":"Gutscheine Breathwork Studio Hamburg","itemListElement":[{"@type":"Offer","name":"Taste of Breathwork Gutschein","price":"49.00","priceCurrency":"EUR","url":"https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n"},{"@type":"Offer","name":"The Journey Deep Dive Gutschein","price":"69.00","priceCurrency":"EUR","url":"https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o"},{"@type":"Offer","name":"Gutschein Atem Journey zu zweit","price":"399.00","priceCurrency":"EUR","url":"https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j"},{"@type":"Offer","name":"Wertgutschein","price":"15.00","priceCurrency":"EUR","url":"https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h"}]}
+{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Gutscheine Breathwork Studio Hamburg", "itemListElement": [{"@type": "Offer", "name": "Taste of Breathwork Gutschein", "price": "49.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n"}, {"@type": "Offer", "name": "Gutschein 1:1 Kennenlern-Session", "price": "125.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k"}, {"@type": "Offer", "name": "The Journey Deep Dive Gutschein", "price": "69.00", "priceCurrency": "EUR", "url": "https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o"}, {"@type": "Offer", "name": "Gutschein 1:1 mit Integration", "price": "199.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l"}, {"@type": "Offer", "name": "Gutschein Atem Journey zu zweit", "price": "399.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j"}, {"@type": "Offer", "name": "Wertgutschein", "price": "15.00", "priceCurrency": "EUR", "url": "https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h"}]}
 </script>
 </head>
 <body>
@@ -460,116 +537,153 @@ html.no-xmas .deadline{display:none}
     <p class="vline in">Gutscheine zu Weihnachten</p>
     <h1 id="h1" class="in" style="--d:1"><span>Verschenke</span><span>das Wertvollste.</span><em class="two">Zeit in Verbindung.</em></h1>
     <hr class="bar in" style="--d:2">
-    <p class="sub in" style="--d:3">Geschenke, die wirken und bleiben, statt im Regal zu verstauben. Für Einsteiger:innen, für Erfahrene und für zwei Menschen, die sich wichtig sind.</p>
+    <p class="sub in" style="--d:3">Breathwork-Gutscheine, die wirken und bleiben. Für Einsteiger:innen und Erfahrene, für einen Menschen allein oder für zwei.</p>
     <div class="stage-cta in" id="hero-cta" style="--d:4">
       <a class="btn btn-gold" href="#finden">Gutschein finden</a>
       <a class="tlink" href="#zu-zweit">Neu: Atem Journey zu zweit</a>
     </div>
-    <p class="deadline in" style="--d:5"><i aria-hidden="true"></i>Bis 23. Dezember bestellt, liegt er pünktlich unterm Baum</p>
+    <p class="deadline in" style="--d:5">Bis 23. Dezember bestellt, liegt der Gutschein pünktlich unterm Baum.</p>
   </div>
-  <a class="cue" href="#finden" aria-label="Weiter nach unten"><i></i>Atmen</a>
+  <a class="cue" href="#finden" aria-label="Weiter zum Gutschein-Finder"><i></i>Atmen</a>
 </section>
 
 <section class="sec" id="finden" aria-labelledby="h-finden">
   <div class="wrap">
     <div class="finder-head">
       <h2 class="h2" id="h-finden">Für wen suchst du?</h2>
-      <p class="lead">Ein Tipp, und du landest beim passenden Gutschein. Alle kommen innerhalb von 24 Stunden per Mail.</p>
+      <p class="lead">Wähle, wer beschenkt wird. Alle Gutscheine kommen innerhalb von 24 Stunden per Mail.</p>
     </div>
     <ul class="tiles">
-      <li><a class="tile" href="#taste" data-ping="taste"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 40c-8-6-14-11-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 7-6 12-14 18z"/></svg><span class="for">Für Einsteiger:innen</span><b>Taste of Breathwork</b><span class="pr">49 €</span></a></li>
-      <li><a class="tile" href="#journey" data-ping="journey"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 30c5 0 5-6 10-6s5 6 10 6 5-6 10-6 5 6 6 6"/><path d="M6 38c5 0 5-6 10-6s5 6 10 6 5-6 10-6 5 6 6 6"/><circle cx="24" cy="13" r="5"/></svg><span class="for">Für Erfahrene</span><b>The Journey – Deep Dive</b><span class="pr">69 €</span></a></li>
-      <li><a class="tile feat" href="#zu-zweit" data-ping="zu-zweit"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="24" r="11"/><circle cx="30" cy="24" r="11"/></svg><span class="for">Für zwei</span><b>Atem Journey zu zweit</b><span class="pr">399 €</span></a></li>
-      <li><a class="tile" href="#wert" data-ping="wert"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="16" width="34" height="24" rx="2"/><path d="M7 23h34M24 16v24M24 16c-3-6-10-6-10-1 0 3 6 1 10 1zM24 16c3-6 10-6 10-1 0 3-6 1-10 1z"/></svg><span class="for">Selbst entscheiden lassen</span><b>Wertgutschein</b><span class="pr">ab 15 €</span></a></li>
+      <li><a class="tile" href="#einsteiger" data-ping="einsteiger"><span class="lvl">Für Einsteiger:innen</span><span class="cp">Zum ersten Mal bewusst atmen, ohne Vorerfahrung.</span><span class="nm">Taste of Breathwork, 1:1 Kennenlernen<span class="pr">ab 49 €</span></span></a></li>
+      <li><a class="tile" href="#erfahrene" data-ping="erfahrene"><span class="lvl">Für Erfahrene</span><span class="cp">Schon einmal verbunden geatmet. Jetzt tiefer.</span><span class="nm">The Journey – Deep Dive<span class="pr">69 €</span></span></a></li>
+      <li><a class="tile" href="#allein" data-ping="allein"><span class="lvl">Für einen Menschen allein</span><span class="cp">Ganz persönlich, mit Begleitung danach.</span><span class="nm">1:1 mit Integration<span class="pr">199 €</span></span></a></li>
+      <li><a class="tile" href="#zu-zweit" data-ping="zu-zweit"><span class="lvl">Für zwei</span><span class="cp">Zeit füreinander, die lange nachwirkt.</span><span class="nm">Atem Journey zu zweit<span class="pr">399 €</span></span></a></li>
+      <li><a class="tile" href="#frei" data-ping="frei"><span class="lvl">Frei wählbar</span><span class="cp">Die Beschenkten entscheiden selbst.</span><span class="nm">Wertgutschein<span class="pr">ab 15 €</span></span></a></li>
     </ul>
   </div>
 </section>
 
-<section class="sec feat-sec" id="zu-zweit" aria-labelledby="h-zwei">
-  <div class="wrap feat-grid">
-    <figure class="obj">
-      <div class="obj-in" data-par=".08"><div class="vcard" role="img" aria-label="Der Gutschein: Atem Journey zu zweit, unsere gemeinsame Breathwork Experience"><div class="vc-in" aria-hidden="true">
-        <p class="vc-line">Gutschein</p>
-        <p class="vc-sub">Für eine gemeinsame</p>
-        <p class="vc-title">Atem Journey<em>zu zweit</em></p>
-        <hr>
-        <p class="vc-caps">Unsere gemeinsame<br>Breathwork Experience</p>
-        <p class="vc-text">Ein geschützter Raum nur für uns.<br>Tiefer atmen, loslassen, eintauchen.</p>
-        <div class="vc-icons"><span><svg viewBox="0 0 48 48"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg>Zu zweit<br>gemeinsam</span><span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg>90 Min Atem<br>+ 90 Min Integration</span></div>
-        <div class="vc-img"><img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt=""></div>
-        <div class="vc-foot"><svg viewBox="0 0 48 48"><path d="M24 6v16M24 18c-2 3-5 4-7 4M24 18c2 3 5 4 7 4"/><path d="M19 13c-5-2-11 6-12 16-.6 6 .8 11 4.5 11 4 0 8-2.5 8-8V16c0-1.3-.2-2.4-.5-3zM29 13c5-2 11 6 12 16 .6 6-.8 11-4.5 11-4 0-8-2.5-8-8V16c0-1.3.2-2.4.5-3z"/></svg></div>
-      </div></div></div>
-    </figure>
-    <div class="feat-buy" style="border-radius:var(--rad);transition:box-shadow .8s var(--ease)">
-      <span class="badge">Neu · Für zwei</span>
-      <h2 class="h2" id="h-zwei">Atem Journey zu zweit</h2>
-      <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Diese Journey schenkt euch einen geschützten Raum nur für euch zwei. Ihr atmet zusammen, und danach begleiten wir euch, damit das Erlebte im Alltag ankommt. Oft entsteht eine neue Ebene der Verbindung und Kommunikation.</p>
-      <ul class="ticks">
-        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>90 Min Atemsession zusammen, begleitet von Klangwelten</li>
-        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>90 Min Integrations-Mentoring via Zoom, je 30 Min einzeln, 30 Min zusammen</li>
-        <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Für Paare, Freund:innen, Geschwister, Eltern und Kinder</li>
-      </ul>
-      <div class="buyrow">
-        <p class="amt">399 €<small>für zwei, alles inklusive</small></p>
-        <a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein für 399 € kaufen</a>
-        <a class="tlink" href="zu-zweit/">Alles zur Journey</a>
-      </div>
+<section class="sec area alt" id="einsteiger" aria-labelledby="h-einsteiger">
+  <div class="wrap area-grid">
+    <div class="area-head">
+      <h2 class="h2" id="h-einsteiger">Für Einsteiger:innen</h2>
+      <p class="lead">Für alle, die Breathwork zum ersten Mal erleben. In der Gruppe oder ganz allein, in beiden Fällen ohne Vorerfahrung.</p>
+    </div>
+    <div class="offers">
+      <article class="offer" aria-labelledby="o-taste">
+        <div class="offer-top"><h3 id="o-taste">Taste of Breathwork</h3><p class="price">49 €</p></div>
+        <ul class="facts-row"><li>In der Gruppe</li><li>Im Studio</li><li>12 Monate gültig</li></ul>
+        <p class="desc">Der Einsteiger-Workshop mit Theorie und Selbsterfahrung. Ideal, um die Magie der Atmung kennenzulernen.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n">Gutschein für 49 € kaufen</a>
+          <a class="tlink" href="https://tasteofbreathwork.de" target="_blank" rel="noopener">Zum Workshop</a>
+        </div>
+      </article>
+      <article class="offer" aria-labelledby="o-kennen">
+        <div class="offer-top"><h3 id="o-kennen">1:1 Kennenlern-Session</h3><p class="price">125 €</p></div>
+        <ul class="facts-row"><li>Allein</li><li>60 bis 75 Min</li><li>Im Studio</li></ul>
+        <p class="desc">Breathwork, den Raum und Marc in Ruhe kennenlernen. Ohne sich gleich für mehr entscheiden zu müssen.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k">Gutschein für 125 € kaufen</a>
+          <button class="tlink linkbtn" type="button" data-open="d-kennen">Ablauf und Details</button>
+        </div>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="sec" aria-labelledby="h-more">
-  <div class="wrap">
-    <div class="finder-head">
-      <h2 class="h2" id="h-more">Gutscheine fürs Studio.</h2>
-      <p class="lead">Drei stilvolle Designs zur Auswahl, als PDF zum Selbstausdrucken. Innerhalb von 24 Stunden in deinem Postfach.</p>
+<section class="sec area" id="erfahrene" aria-labelledby="h-erfahrene">
+  <div class="wrap area-grid">
+    <div class="area-head">
+      <h2 class="h2" id="h-erfahrene">Für Erfahrene</h2>
+      <p class="lead">Für alle, die schon verbunden geatmet haben und tiefer gehen möchten.</p>
     </div>
-    <div class="cards">
-      <article class="card" id="taste" aria-labelledby="h-taste">
-        <p class="vline">Für Einsteiger:innen</p>
-        <h3 id="h-taste">Taste of Breathwork</h3>
-        <p class="desc">Der Einsteiger-Workshop. Ideal, um die Magie der Atmung mit Selbsterfahrung kennenzulernen. <a href="https://tasteofbreathwork.de" target="_blank" rel="noopener" style="color:var(--flame);text-underline-offset:3px">Mehr zum Workshop</a></p>
-        <p class="amount">49 €</p>
-        <ul>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>In der Gruppe, offline im Studio</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Keine Vorkenntnisse nötig</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>12 Monate gültig, Termin frei wählbar</li>
-        </ul>
-        <a class="btn btn-gold" href="https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n">Gutschein für 49 € kaufen</a>
-      </article>
-      <article class="card" id="journey" aria-labelledby="h-journey">
-        <p class="vline">Für Erfahrene</p>
-        <h3 id="h-journey">The Journey – Deep Dive</h3>
-        <p class="desc">Für alle, die schon verbunden geatmet haben. Hier geht es tiefer und länger.</p>
-        <p class="amount">69 €</p>
-        <ul>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Deep Dive, offline im Studio, 90 bis 120 Min</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nur mit Vorerfahrung</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>12 Monate gültig, Termin frei wählbar</li>
-        </ul>
-        <a class="btn btn-gold" href="https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o">Gutschein für 69 € kaufen</a>
-      </article>
-      <article class="card" id="wert" aria-labelledby="h-wert">
-        <p class="vline">Betrag frei wählbar</p>
-        <h3 id="h-wert">Wertgutschein</h3>
-        <p class="desc">Manche Geschenke sind leise und wirken trotzdem sehr tief. Du bestimmst die Summe.</p>
-        <p class="amount">ab 15 €</p>
-        <ul>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Anrechenbar auf alle Formate im Studio, außer Specials</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Betrag im Checkout selbst eintragen</li>
-          <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>18 Monate gültig</li>
-        </ul>
-        <a class="btn btn-gold" href="https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h">Wertgutschein kaufen</a>
+    <div class="offers">
+      <article class="offer" aria-labelledby="o-journey">
+        <div class="offer-top"><h3 id="o-journey">The Journey – Deep Dive</h3><p class="price">69 €</p></div>
+        <ul class="facts-row"><li>In der Gruppe</li><li>90 bis 120 Min</li><li>12 Monate gültig</li></ul>
+        <p class="desc">Die monatliche Deep Dive Session im Studio. Länger, tiefer, in einem traumasensiblen Raum. Vorerfahrung ist nötig.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o">Gutschein für 69 € kaufen</a>
+        </div>
       </article>
     </div>
-    <figure class="place">
-      <img data-par=".06" src="bilder/breathwork-studio-hamburg-ottensen.webp" width="1600" height="900" loading="lazy" alt="Das Breathwork Studio Hamburg in der Alten Druckerei Ottensen">
-      <figcaption>Breathwork Studio Hamburg<small>Alte Druckerei, Hamburg-Ottensen</small></figcaption>
-    </figure>
   </div>
 </section>
 
-<section class="sec duo" aria-labelledby="h-stimmen">
+<section class="sec area alt" id="allein" aria-labelledby="h-allein">
+  <div class="wrap area-grid">
+    <div class="area-head">
+      <h2 class="h2" id="h-allein">Für einen Menschen allein</h2>
+      <p class="lead">Breathwork öffnet, Integration verankert. Eine Session nur für diesen einen Menschen, und danach Begleitung, damit das Erlebte bleibt.</p>
+    </div>
+    <div class="offers">
+      <article class="offer" aria-labelledby="o-int">
+        <div class="offer-top"><h3 id="o-int">1:1 mit Integration</h3><p class="price">199 €</p></div>
+        <ul class="facts-row"><li>60 Min Breathwork</li><li>45 Min Integration</li></ul>
+        <p class="desc">Eine 1:1 Breathwork-Session im Studio und zwei bis drei Tage später ein Integrations-Mentoring per Zoom.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l">Gutschein für 199 € kaufen</a>
+          <button class="tlink linkbtn" type="button" data-open="d-int">Ablauf und Details</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec area" id="zu-zweit" aria-labelledby="h-zwei">
+  <div class="wrap area-grid">
+    <div class="area-head">
+      <h2 class="h2" id="h-zwei">Für zwei</h2>
+      <p class="lead">Im Trubel nehmen wir uns viel zu selten Zeit füreinander. Für Paare, Freund:innen, Geschwister, Eltern und Kinder.</p>
+    </div>
+    <div class="offers">
+      <article class="offer" aria-labelledby="o-zwei">
+        <div class="offer-top"><h3 id="o-zwei">Atem Journey zu zweit</h3><p class="price">399 €</p></div>
+        <ul class="facts-row"><li>Für zwei</li><li>90 Min Atemsession</li><li>90 Min Integration</li></ul>
+        <div class="feat-visual">
+          <div class="vcard" role="img" aria-label="Der Gutschein: Atem Journey zu zweit"><div class="vc-in" aria-hidden="true">
+            <p class="vc-line">Gutschein</p>
+            <p class="vc-sub">Für eine gemeinsame</p>
+            <p class="vc-title">Atem Journey<em>zu zweit</em></p>
+            <hr>
+            <p class="vc-caps">Unsere gemeinsame<br>Breathwork Experience</p>
+            <p class="vc-text">Ein geschützter Raum nur für uns.<br>Tiefer atmen, loslassen, eintauchen.</p>
+            <div class="vc-icons"><span><svg viewBox="0 0 48 48"><circle cx="17" cy="16" r="6"/><circle cx="32" cy="16" r="6"/><path d="M5 38c0-7 5.4-12 12-12s12 5 12 12M24 30c1.8-2.5 4.7-4 8-4 6.6 0 11 5 11 12"/></svg>Zu zweit<br>gemeinsam</span><span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="M24 13v11l7 5"/></svg>90 Min Atem<br>+ 90 Min Integration</span></div>
+            <div class="vc-img"><img src="bilder/kerzenlicht-studio.webp" width="920" height="552" loading="lazy" alt=""></div>
+            <div class="vc-foot"><svg viewBox="0 0 48 48"><path d="M24 6v16M24 18c-2 3-5 4-7 4M24 18c2 3 5 4 7 4"/><path d="M19 13c-5-2-11 6-12 16-.6 6 .8 11 4.5 11 4 0 8-2.5 8-8V16c0-1.3-.2-2.4-.5-3zM29 13c5-2 11 6 12 16 .6 6-.8 11-4.5 11-4 0-8-2.5-8-8V16c0-1.3.2-2.4.5-3z"/></svg></div>
+          </div></div>
+          <p class="desc" style="margin:0">Eine Atemsession nur für euch beide, begleitet von Klangwelten. Danach Integrations-Mentoring: erst jede:r für sich, dann gemeinsam. Oft entsteht so eine neue Ebene der Verbindung und Kommunikation.</p>
+        </div>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein für 399 € kaufen</a>
+          <button class="tlink linkbtn" type="button" data-open="d-zwei">Ablauf und Details</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec area alt" id="frei" aria-labelledby="h-frei">
+  <div class="wrap area-grid">
+    <div class="area-head">
+      <h2 class="h2" id="h-frei">Frei wählbar</h2>
+      <p class="lead">Wenn du dir unsicher bist: Mit dem Wertgutschein entscheiden die Beschenkten selbst, welches Format zu ihnen passt.</p>
+    </div>
+    <div class="offers">
+      <article class="offer" aria-labelledby="o-wert">
+        <div class="offer-top"><h3 id="o-wert">Wertgutschein</h3><p class="price"><small>ab</small>15 €</p></div>
+        <ul class="facts-row"><li>Betrag frei wählbar</li><li>18 Monate gültig</li></ul>
+        <p class="desc">Anrechenbar auf alle Formate im Studio, außer Specials. Den Betrag trägst du im Checkout selbst ein.</p>
+        <div class="offer-act">
+          <a class="btn btn-gold" href="https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h">Wertgutschein kaufen</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="h-stimmen">
   <div class="wrap">
     <div class="finder-head">
       <h2 class="h2" id="h-stimmen">Was passiert, wenn du aufhörst zu funktionieren.</h2>
@@ -581,29 +695,53 @@ html.no-xmas .deadline{display:none}
       <figure><blockquote>„Die einfühlsame Begleitung gab mir Sicherheit, mich ganz zu zeigen. Auch wenn es meine erste Erfahrung mit Breathwork war.“</blockquote><figcaption><b>Birgit</b>, Gruppensession</figcaption></figure>
       <figure><blockquote>„Wer sich auf eine Reise zu sich selbst machen möchte, sollte Breathwork mit Marc machen.“</blockquote><figcaption><b>Mark</b>, Gruppen- und Einzelsessions</figcaption></figure>
     </div>
-    <p class="proof"><span><b>5,0</b><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Google-Bewertungen</a></span><span><b>380+</b>Menschen begleitet</span><span><b>200 h</b>Ausbildung, traumasensibel</span></p>
+    <ul class="trustband" aria-label="Vertrauen">
+      <li><b>5,0</b><div class="stars" role="img" aria-label="5 von 5 Sternen"><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg><svg viewBox="0 0 20 20"><path d="M10 1.6l2.5 5.3 5.8.7-4.3 4 1.1 5.7L10 14.5l-5.1 2.8 1.1-5.7-4.3-4 5.8-.7z"/></svg></div><span><a href="https://share.google/LJv7OcoAgf3GY5l0S" target="_blank" rel="noopener">Bewertungen auf Google</a></span></li>
+      <li><b>380+</b><span>Menschen begleitet</span></li>
+      <li><b>7.600+</b><span>Minuten Begleitung in Präsenz</span></li>
+      <li><b>200 h</b><span>Ausbildung, traumasensibel</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="sec" id="kaufen" aria-labelledby="h-how">
-  <div class="wrap buy-grid">
-    <div>
-      <h2 class="h2" id="h-how">So einfach geht's.</h2>
-      <ol class="how">
-        <li><div><b>Gutschein wählen und kaufen</b><span>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ kannst du Namen oder eine Widmung eintragen.</span></div></li>
-        <li><div><b>Per Mail erhalten</b><span>Innerhalb von 24 Stunden, zum Ausdrucken oder Weiterleiten.</span></div></li>
-        <li><div><b>Termin wählen</b><span>Die Beschenkten buchen ihren Wunschtermin oder schreiben uns.</span></div></li>
-      </ol>
-      <p class="xnote">Bis zum 23. Dezember bestellt, liegt der Gutschein pünktlich unterm Baum.</p>
-    </div>
-    <div class="faq-list" style="margin-top:0">
-      <details><summary>Wie lange sind die Gutscheine gültig?</summary><div class="a"><p>Der Wertgutschein 18 Monate, Taste of Breathwork und The Journey 12 Monate ab Kauf.</p></div></details>
-      <details><summary>Welchen Gutschein soll ich nehmen?</summary><div class="a"><p>Wer noch nie verbunden geatmet hat, startet mit Taste of Breathwork. Für Erfahrene passt The Journey. Wenn ihr es gemeinsam erleben wollt, die Atem Journey zu zweit. Und wenn du unsicher bist, lass mit dem Wertgutschein die Beschenkten selbst wählen.</p></div></details>
-      <details><summary>Gibt es Gründe, nicht teilzunehmen?</summary><div class="a"><p>Breathwork ist intensiv und bei einigen Vorerkrankungen nicht geeignet. Bitte lies vorher die <a href="https://www.breathworkstudio-hamburg.de/storno_und_kontraindikationen" target="_blank" rel="noopener">Kontraindikationen</a>. Bei Unsicherheit schreib uns.</p></div></details>
-      <details><summary>Wo findet alles statt?</summary><div class="a"><p>Im Breathwork Studio Hamburg in der Alten Druckerei in Ottensen. Das Integrations-Mentoring der Journey zu zweit läuft online per Zoom.</p></div></details>
+<section class="sec alt" id="kaufen" aria-labelledby="h-how">
+  <div class="wrap">
+    <h2 class="h2" id="h-how">So einfach geht's.</h2>
+    <ol class="how-row">
+      <li><b>Gutschein kaufen</b><span>Sicher über Stripe. Im Feld „Hinweise / Wünsche“ kannst du Namen oder eine Widmung eintragen.</span></li>
+      <li><b>Per Mail erhalten</b><span>Innerhalb von 24 Stunden, zum Ausdrucken oder Weiterleiten.</span></li>
+      <li><b>Termin vereinbaren</b><span>Die Beschenkten buchen ihren Wunschtermin oder schreiben uns.</span></li>
+    </ol>
+    <p class="xnote">Bis 23. Dezember bestellt, liegt der Gutschein pünktlich unterm Baum.</p>
+    <div class="faq-wrap">
+      <h2 class="h2" id="h-faq">Fragen vor dem Kauf.</h2>
+      <div class="faq-list">
+        <details><summary>Welchen Gutschein soll ich nehmen?</summary><div class="a"><p>Wer noch nie verbunden geatmet hat, startet mit Taste of Breathwork in der Gruppe oder mit der 1:1 Kennenlern-Session. Für Erfahrene passt The Journey. Wer ganz persönlich begleitet werden möchte, bekommt die 1:1 Session mit Integration. Für zwei Menschen die Atem Journey zu zweit. Und wenn du unsicher bist, lässt der Wertgutschein die Wahl offen.</p></div></details>
+        <details><summary>Wie lange sind die Gutscheine gültig?</summary><div class="a"><p>Der Wertgutschein 18 Monate, Taste of Breathwork und The Journey 12 Monate ab Kauf. Für die 1:1 Gutscheine und die Journey zu zweit stimmen wir den Termin individuell ab.</p></div></details>
+        <details><summary>Gibt es Gründe, nicht teilzunehmen?</summary><div class="a"><p>Breathwork ist intensiv und bei einigen Vorerkrankungen nicht geeignet. Bitte lies vorher die <a href="https://www.breathworkstudio-hamburg.de/storno_und_kontraindikationen" target="_blank" rel="noopener">Kontraindikationen</a>. Bei Unsicherheit schreib uns.</p></div></details>
+        <details><summary>Wo findet alles statt?</summary><div class="a"><p>Im Breathwork Studio Hamburg in der Alten Druckerei in Ottensen. Die Integrations-Mentorings laufen online per Zoom.</p></div></details>
+      </div>
+      <p class="ask">Noch eine Frage? Schreib uns per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zu%20den%20Gutscheinen">E-Mail</a>.</p>
     </div>
   </div>
-  <p class="ask wrap">Noch eine Frage? Schreib uns per <a href="https://wa.me/message/6W6DUJHG5WB3P1" target="_blank" rel="noopener">WhatsApp</a> oder <a href="mailto:moin@breathworkstudio-hamburg.de?subject=Frage%20zu%20den%20Gutscheinen">E-Mail</a>.</p>
+</section>
+
+<section class="sec" aria-labelledby="h-me">
+  <div class="wrap me-grid">
+    <div>
+      <button class="video" type="button" id="video" data-yt="J2iN-lWYYbU" aria-label="Video abspielen: Das bin ich, Marc vom Breathwork Studio Hamburg">
+        <img src="bilder/video-marc.webp" width="720" height="405" loading="lazy" alt="">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+        <span class="vt">Das bin ich, Marc</span>
+      </button>
+      <p class="vnote">Das Video lädt erst beim Abspielen von YouTube.</p>
+    </div>
+    <div class="me-copy">
+      <h2 class="h2" id="h-me">Moin, ich bin Marc.</h2>
+      <p class="lead">Ich habe das Breathwork Studio Hamburg in Ottensen gegründet und begleite Menschen traumasensibel durch ihre Atemreisen. In der Gruppe, allein oder zu zweit. Mit Mirja an meiner Seite, die die Integration danach begleitet.</p>
+      <p class="sign">Moin. Atme Perle.</p>
+    </div>
+  </div>
 </section>
 
 <section class="final" aria-labelledby="h-final">
@@ -628,6 +766,71 @@ html.no-xmas .deadline{display:none}
   </div>
 </footer>
 
+<!-- Off-Canvas: Details zu den Formaten -->
+<dialog class="drawer" id="d-kennen" aria-labelledby="dk-h">
+  <div class="dr-in">
+    <div class="dr-head"><p>Für Einsteiger:innen</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-body">
+      <h2 id="dk-h">1:1 Kennenlern-Session</h2>
+      <p class="lead">Du musst dich nicht gleich für mehrere Termine entscheiden. Die Kennenlern-Session ist der ruhige Einstieg: Breathwork, den Raum und Marc kennenlernen und danach in Ruhe entscheiden, ob du weitergehen möchtest.</p>
+      <h3>So läuft die Session</h3>
+      <ol class="dr-steps">
+        <li><div><b>Ankommen und Einführung</b><span>Ein kurzes Gespräch, etwas Theorie und eine Einführung in die Technik.</span></div></li>
+        <li><div><b>Verbundene Atmung</b><span>30 bis 40 Minuten geführte Atmung, in deinem Tempo, in einem sicheren, traumasensiblen Raum.</span></div></li>
+        <li><div><b>Nachbesprechung</b><span>Gemeinsam ordnet ihr ein, was du erlebt hast.</span></div></li>
+      </ol>
+      <h3>Gut zu wissen</h3>
+      <p>60 bis 75 Minuten, im Studio in Hamburg-Ottensen. Keine Vorerfahrung nötig. Den Termin stimmen die Beschenkten direkt mit uns ab.</p>
+    </div>
+    <div class="dr-foot"><p class="p">125 €<small>1:1 Kennenlern-Session</small></p><a class="btn btn-gold" href="https://buy.stripe.com/dRm8wPdzGf8i1tB1nj7EQ1k">Gutschein kaufen</a></div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="d-int" aria-labelledby="di-h">
+  <div class="dr-in">
+    <div class="dr-head"><p>Für einen Menschen allein</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-body">
+      <h2 id="di-h">1:1 mit Integration</h2>
+      <p class="lead">Breathwork öffnet, Integration verankert. Nach einer tiefen Session entstehen oft Fragen, neue Gedanken und Gefühle. Statt damit allein zu sein, wird das Erlebte gemeinsam in den Alltag übersetzt.</p>
+      <h3>So läuft es ab</h3>
+      <ol class="dr-steps">
+        <li><div><b>Vorbereitung</b><span>Wir stimmen den Termin ab und klären vorab Fragen und Wünsche.</span></div></li>
+        <li><div><b>60 Min Breathwork, 1:1</b><span>Eine Session nur für diesen einen Menschen, im Studio in Hamburg-Ottensen.</span></div></li>
+        <li><div><b>45 Min Integrations-Mentoring</b><span>Zwei bis drei Tage später per Zoom mit Mirja: einordnen, im Nervensystem sicher ankommen und konkrete Schritte für den Alltag finden.</span></div></li>
+      </ol>
+      <h3>Für wen</h3>
+      <p>Für Menschen, die eine Erfahrung nicht nur machen, sondern im Alltag spüren möchten. Vorerfahrung ist nicht nötig.</p>
+    </div>
+    <div class="dr-foot"><p class="p">199 €<small>1:1 mit Integration</small></p><a class="btn btn-gold" href="https://buy.stripe.com/3cI6oHfHO9NYa07fe97EQ1l">Gutschein kaufen</a></div>
+  </div>
+</dialog>
+
+<dialog class="drawer" id="d-zwei" aria-labelledby="dz-h">
+  <div class="dr-in">
+    <div class="dr-head"><p>Für zwei</p><button class="dr-close" type="button" data-close aria-label="Schließen"><svg viewBox="0 0 16 16"><path d="M2 2l12 12M14 2L2 14"/></svg></button></div>
+    <div class="dr-body">
+      <h2 id="dz-h">Atem Journey zu zweit</h2>
+      <p class="lead">Im Trubel nehmt ihr euch viel zu selten Zeit füreinander. Diese Journey schenkt euch einen geschützten Raum, in dem nichts anderes zählt als ihr beide und euer Atem.</p>
+      <h3>So verläuft eure Journey</h3>
+      <ol class="dr-steps">
+        <li><div><b>Vorbereitung</b><span>Wir stimmen euren Termin ab und klären eure Fragen und Wünsche.</span></div></li>
+        <li><div><b>90 Min Atemsession zusammen</b><span>Im Studio in Hamburg-Ottensen, begleitet von Klangwelten, in eurem Tempo.</span></div></li>
+        <li><div><b>90 Min Integrations-Mentoring per Zoom</b><span>Erst jede:r 30 Minuten für sich, dann 30 Minuten zusammen.</span></div></li>
+        <li><div><b>Nachbereitung</b><span>Wenn danach Fragen auftauchen, seid ihr nicht allein.</span></div></li>
+      </ol>
+      <div class="split" role="img" aria-label="Integrations-Mentoring: 30 Minuten einzeln, 30 Minuten einzeln, 30 Minuten zusammen">
+        <div class="split-bar"><span></span><span></span><span></span></div>
+        <ul class="split-lab" aria-hidden="true"><li><b>30 Min</b>du, einzeln</li><li><b>30 Min</b>dein Gegenüber</li><li><b>30 Min</b>ihr zusammen</li></ul>
+      </div>
+      <h3>Warum mit Integration</h3>
+      <p>Die eigentliche Veränderung beginnt, wenn die Musik aufhört. Mirja und Marc sind diese Reise selbst als Paar gegangen, und danach hat ihnen genau diese Begleitung gefehlt. Deshalb gibt es die Journey zu zweit nur mit Integration.</p>
+      <h3>Für wen</h3>
+      <p>Für Paare, beste Freund:innen, Geschwister, Eltern und Kinder. Vorerfahrung ist nicht nötig.</p>
+    </div>
+    <div class="dr-foot"><p class="p">399 €<small>für zwei, alles inklusive</small></p><a class="btn btn-gold" href="https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j">Gutschein kaufen</a></div>
+  </div>
+</dialog>
+
 <div class="buybar" id="buybar" aria-hidden="true">
   <p class="bb-t">Gutscheine<b>ab 15 €</b></p>
   <a class="btn btn-gold" href="#finden" tabindex="-1">Gutschein finden</a>
@@ -639,15 +842,40 @@ html.no-xmas .deadline{display:none}
   var d=new Date(); if(!(d.getMonth()===11 && d.getDate()<=23)) root.classList.add('no-xmas');
   requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.add('ready'); }); });
 
-  /* Finder: Ziel kurz aufleuchten lassen */
+  /* Finder: gewählten Bereich kurz hervorheben */
   document.querySelectorAll('[data-ping]').forEach(function(a){
     a.addEventListener('click',function(){
-      var id=a.getAttribute('data-ping'), el=document.getElementById(id); if(!el) return;
-      var t=el.classList.contains('card')?el:el; t.classList.remove('ping');
-      setTimeout(function(){ t.classList.add('ping'); setTimeout(function(){ t.classList.remove('ping'); },2200); },reduce.matches?0:650);
+      var el=document.getElementById(a.getAttribute('data-ping')); if(!el) return;
+      el.classList.remove('ping');
+      setTimeout(function(){ el.classList.add('ping'); setTimeout(function(){ el.classList.remove('ping'); },2400); },reduce.matches?0:700);
     });
   });
 
+  /* Off-Canvas */
+  var lastBtn=null;
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var dlg=document.getElementById(b.getAttribute('data-open')); if(!dlg||!dlg.showModal) return;
+      lastBtn=b; dlg.showModal(); document.body.classList.add('locked');
+      var body=dlg.querySelector('.dr-body'); if(body) body.scrollTop=0;
+    });
+  });
+  document.querySelectorAll('dialog.drawer').forEach(function(dlg){
+    dlg.addEventListener('close',function(){ document.body.classList.remove('locked'); if(lastBtn) lastBtn.focus(); });
+    dlg.addEventListener('click',function(e){ if(e.target===dlg) dlg.close(); });
+    dlg.querySelectorAll('[data-close]').forEach(function(c){ c.addEventListener('click',function(){ dlg.close(); }); });
+  });
+
+  /* Video erst beim Klick laden */
+  var v=document.getElementById('video');
+  if(v) v.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.getAttribute('data-yt'))+'?autoplay=1&rel=0&playsinline=1&modestbranding=1';
+    f.title='Das bin ich, Marc vom Breathwork Studio Hamburg'; f.allow='autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen=true;
+    v.replaceChildren(f); v.style.cursor='default';
+  },{once:true});
+
+  /* Parallax */
   var par=Array.prototype.slice.call(document.querySelectorAll('[data-par]')), ticking=false;
   function frame(){
     ticking=false; if(reduce.matches) return; var vh=innerHeight;
@@ -659,14 +887,13 @@ html.no-xmas .deadline{display:none}
   function req(){ if(!ticking){ ticking=true; requestAnimationFrame(frame); } }
   addEventListener('scroll',req,{passive:true}); addEventListener('resize',req); req();
 
-  /* Kaufleiste mobil: nach der Bühne, nicht über Finder, Karten oder Schluss */
+  /* Kaufleiste mobil: nach der Bühne, nicht über Finder, Angeboten oder Schluss */
   var bar=document.getElementById('buybar'); if(!('IntersectionObserver' in window)) return;
-  var link=bar.querySelector('a'), heroGone=false, seen={};
-  function upd(){ var on=heroGone&&!seen.f&&!seen.c&&!seen.z&&!seen.e; bar.classList.toggle('on',on); bar.setAttribute('aria-hidden',on?'false':'true'); link.tabIndex=on?0:-1; }
+  var link=bar.querySelector('a'), heroGone=false, vis=new Set();
+  function upd(){ var on=heroGone&&vis.size===0; bar.classList.toggle('on',on); bar.setAttribute('aria-hidden',on?'false':'true'); link.tabIndex=on?0:-1; }
   new IntersectionObserver(function(e){ heroGone=!e[0].isIntersecting&&e[0].boundingClientRect.top<0; upd(); }).observe(document.getElementById('hero-cta'));
-  [['f','.tiles'],['c','.cards'],['z','.buyrow'],['e','#final-cta']].forEach(function(p){
-    new IntersectionObserver(function(e){ seen[p[0]]=e[0].isIntersecting; upd(); }).observe(document.querySelector(p[1]));
-  });
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting) vis.add(e.target); else vis.delete(e.target); }); upd(); });
+  document.querySelectorAll('.tiles,.offer-act,#final-cta').forEach(function(el){ io.observe(el); });
 })();
 </script>
 </body>
