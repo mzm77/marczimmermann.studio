@@ -1,0 +1,46 @@
+GUTSCHEIN-SEITE ZU WEIHNACHTEN: SO GEHT SIE LIVE
+Ziel-Adresse: https://geschenke.breathworkstudio-hamburg.de
+
+Inhalt dieses Ordners
+  index.html            Übersicht mit allen vier Gutscheinen
+  zu-zweit/index.html   Detailseite "Atem Journey zu zweit"
+  bilder/, fonts/       Bilder und Schriften (für beide Seiten)
+
+Wichtig: Deine Hauptseite breathworkstudio-hamburg.de läuft bei Framer.
+Daran änderst du nichts. Die Einträge für "@" und "www" bleiben, wie sie sind.
+
+1. In Hostinger eine Website für die Subdomain anlegen
+   hPanel > Websites > Website hinzufügen > "Eigene Domain verwenden"
+   Domain: geschenke.breathworkstudio-hamburg.de
+   Hostinger zeigt dir danach eine IP-Adresse (A-Eintrag) an. Notier sie dir.
+
+2. Beim Domain-Anbieter EINEN neuen DNS-Eintrag setzen
+   Dort, wo du für Framer die DNS-Einträge eingetragen hast:
+   Typ: A    Name/Host: geschenke    Wert: die IP aus Schritt 1    TTL: Standard
+   Sonst nichts ändern. Das kann bis zu einigen Stunden dauern, meist geht es schneller.
+
+3. Dateien hochladen
+   hPanel > Dateimanager der neuen Website > Ordner public_html
+   ZIP hochladen und dort entpacken, sodass index.html direkt in public_html liegt.
+
+4. SSL prüfen
+   hPanel > Sicherheit > SSL: Das kostenlose Zertifikat wird meist automatisch
+   ausgestellt, sobald der DNS-Eintrag wirkt. Sonst dort auf "Installieren".
+
+5. Testen
+   https://geschenke.breathworkstudio-hamburg.de
+   https://geschenke.breathworkstudio-hamburg.de/zu-zweit/
+   Einmal jeden Kauf-Button antippen (nicht bezahlen), ob der richtige Stripe-Checkout aufgeht.
+
+6. In Framer verlinken
+   Auf /gutscheine oben einen Hinweis oder Button "Weihnachts-Gutscheine" mit Link auf
+   https://geschenke.breathworkstudio-hamburg.de
+   Optional ein Menüpunkt "Gutscheine" mit demselben Link, bis Weihnachten.
+
+Stripe-Links auf der Seite
+  Taste of Breathwork 49 €        https://book.stripe.com/cNi3cvdzG2lwc8f8PL7EQ0n
+  The Journey Deep Dive 69 €      https://book.stripe.com/9B6fZhfHObW6b4bea57EQ0o
+  Atem Journey zu zweit 399 €     https://buy.stripe.com/6oUfZh7bi2lwc8f5Dz7EQ1j  (neu, ohne Kauf-Limit)
+  Wertgutschein ab 15 €           https://buy.stripe.com/fZueVdfHO8JU2xF3vr7EQ0h
+
+Der Weihnachts-Hinweis "Bis 23. Dezember bestellt ..." blendet sich ab dem 24.12. von selbst aus.

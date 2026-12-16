@@ -14,46 +14,91 @@
         "rule": "hero-eyebrow-chip",
         "value": "*",
         "files": [
-          "gutschein-deep-dive/index.html"
+          "geschenke/index.html"
         ],
-        "createdAt": "2026-12-15T10:48:24.054Z",
-        "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein selbst und sind Teil des Markenbilds"
+        "createdAt": "2026-12-16T09:41:16.702Z",
+        "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein und sind Teil des Markenbilds"
       },
       {
         "rule": "kicker-above-heading",
         "value": "*",
         "files": [
-          "gutschein-deep-dive/index.html"
+          "geschenke/index.html"
         ],
-        "createdAt": "2026-12-15T10:48:24.061Z",
-        "reason": "Übernimmt bewusst die Zeile FÜR EINE INDIVIDUELLE vom gedruckten Gutschein"
-      },
-      {
-        "rule": "tight-leading",
-        "value": "*",
-        "files": [
-          "gutschein-deep-dive/index.html"
-        ],
-        "createdAt": "2026-12-15T10:48:24.068Z",
-        "reason": "Großes Display-Zitat ab 36px, Zeilenabstand 1.16 ist für Display-Typo gewollt"
-      },
-      {
-        "rule": "cramped-padding",
-        "value": "*",
-        "files": [
-          "gutschein-deep-dive/index.html"
-        ],
-        "createdAt": "2026-12-15T10:48:24.075Z",
-        "reason": "Sektionen mit Trennlinie oben und padding-block; Text liegt nicht an der Linie an"
+        "createdAt": "2026-12-16T09:41:16.712Z",
+        "reason": "Übernimmt bewusst die Versalzeilen vom gedruckten Gutschein"
       },
       {
         "rule": "undersized-ui-text",
         "value": "*",
         "files": [
-          "gutschein-deep-dive/index.html"
+          "geschenke/index.html"
         ],
-        "createdAt": "2026-12-15T20:31:58.202Z",
-        "reason": "zu zweit ist .42em vom H1 (gerendert 23 bis 55px), der Detektor rechnet ohne Elterngröße"
+        "createdAt": "2026-12-16T09:41:16.722Z",
+        "reason": "Unterzeile ist em-relativ zum H1 (gerendert 20 bis 48px), Detektor rechnet ohne Elterngröße"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "geschenke/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.733Z",
+        "reason": "Sektionen mit padding-block und zentriertem wrap, Text liegt an keiner Kante an"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "geschenke/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.741Z",
+        "reason": "Display-Zitat ab 36px, enger Zeilenabstand gewollt"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "geschenke/zu-zweit/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.751Z",
+        "reason": "Gesperrte Versalien stammen vom gedruckten Gutschein und sind Teil des Markenbilds"
+      },
+      {
+        "rule": "kicker-above-heading",
+        "value": "*",
+        "files": [
+          "geschenke/zu-zweit/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.763Z",
+        "reason": "Übernimmt bewusst die Versalzeilen vom gedruckten Gutschein"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          "geschenke/zu-zweit/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.772Z",
+        "reason": "Unterzeile ist em-relativ zum H1 (gerendert 20 bis 48px), Detektor rechnet ohne Elterngröße"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "geschenke/zu-zweit/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.779Z",
+        "reason": "Sektionen mit padding-block und zentriertem wrap, Text liegt an keiner Kante an"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "geschenke/zu-zweit/index.html"
+        ],
+        "createdAt": "2026-12-16T09:41:16.789Z",
+        "reason": "Display-Zitat ab 36px, enger Zeilenabstand gewollt"
       }
     ]
   }
