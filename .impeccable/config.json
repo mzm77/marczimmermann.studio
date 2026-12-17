@@ -99,6 +99,24 @@
         ],
         "createdAt": "2026-12-16T09:41:16.789Z",
         "reason": "Display-Zitat ab 36px, enger Zeilenabstand gewollt"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "taste-of-breathwork/edel/index.html"
+        ],
+        "createdAt": "2026-12-17T10:15:11.469Z",
+        "reason": "Sektionen mit padding-block und zentriertem wrap, Text liegt an keiner Kante an"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "taste-of-breathwork/edel/index.html"
+        ],
+        "createdAt": "2026-12-17T10:15:11.479Z",
+        "reason": "Display-Zeilen ab 28px, enger Zeilenabstand gewollt"
       }
     ]
   }
