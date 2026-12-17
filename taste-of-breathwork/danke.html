@@ -91,6 +91,9 @@ h2{margin-top:10px;font-family:MW,Georgia,serif;font-weight:300;font-size:var(--
 footer{margin-top:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;font-size:14px;color:var(--muted)}
 footer a{display:inline-block;padding:11px 0;color:var(--muted)}
 footer .legal{display:flex;gap:18px}
+footer .made{flex-basis:100%;color:var(--muted)}
+footer .made a{display:inline;padding:0;color:var(--text)}
+footer .to-studio{font-size:16px;color:var(--ink,#0B0B0F)}
 @media (max-width:440px){
   :root{--rad:28px;--pad:24px}
   .wrap{padding-left:16px;padding-right:16px}
@@ -217,6 +220,8 @@ footer .legal{display:flex;gap:18px}
   <footer>
     <span>© <span id="y">2026</span> Breathwork Studio Hamburg, Marc Zimmermann</span>
     <span class="legal"><a href="https://www.instagram.com/breathworkstudio.hh/" target="_blank" rel="noopener">Instagram</a><a href="https://breathworkstudio-hamburg.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="https://breathworkstudio-hamburg.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></span>
+    <span class="made"><a class="to-studio" href="https://www.breathworkstudio-hamburg.de" target="_blank" rel="noopener">Zum Breathwork Studio Hamburg</a></span>
+    <span class="made">Made with Love &amp; Flow by MZ Studios, <a href="https://marczimmermann.studio" target="_blank" rel="noopener">marczimmermann.studio</a></span>
   </footer>
 </main>
 <script>document.getElementById("y").textContent=new Date().getFullYear()</script>

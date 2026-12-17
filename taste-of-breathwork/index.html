@@ -2863,6 +2863,17 @@ main .closing h2{margin:0;font-family:MW,Georgia,serif;font-weight:300;font-size
 .glow-stmt .words span.mk{background-image:linear-gradient(var(--mark),var(--mark))!important}
 .ticket{background:linear-gradient(170deg,#FBF9FE 0%,#F5F0FD 100%)!important}
 .mg-glints i{box-shadow:0 0 12px 4px rgba(255,255,255,.85),0 0 28px 8px rgba(160,120,236,.35)!important}
+
+/* Footer: Absprung zum Studio und Signatur */
+footer .ft-top{align-items:center;padding-bottom:18px!important;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.ft-studio{display:inline-flex!important;align-items:center;gap:10px;font:300 clamp(20px,1.7vw,26px)/1.3 MW,Georgia,serif;color:var(--ink)!important;text-decoration:underline;text-decoration-color:rgba(122,75,201,.35);text-underline-offset:6px;text-decoration-thickness:1px;transition:text-decoration-color .25s}
+.ft-studio:hover{text-decoration-color:var(--accent)}
+.ft-studio svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.ft-studio:hover svg{transform:translate(2px,-2px)}
+footer .ft-bottom{align-items:center}
+footer .made{color:var(--muted)}
+footer .made a{display:inline!important;padding:0!important;color:var(--text);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+footer .made a:hover{text-decoration-color:var(--accent)}
 </style>
 </head>
 <body>
@@ -3262,9 +3273,13 @@ main .closing h2{margin:0;font-family:MW,Georgia,serif;font-weight:300;font-size
 </main>
 
 <footer>
-  <div class="row">
-    <span>© <span id="y">2026</span> Breathwork Studio Hamburg, Marc Zimmermann. Zuletzt aktualisiert: <time datetime="2026-12-17">17. Dezember 2026</time></span>
+  <div class="row ft-top">
+    <a class="ft-studio" href="https://www.breathworkstudio-hamburg.de" target="_blank" rel="noopener">Zum Breathwork Studio Hamburg<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
     <span class="legal"><a href="https://breathworkstudio-hamburg.de/impressum" target="_blank" rel="noopener">Impressum</a><a href="https://breathworkstudio-hamburg.de/datenschutz" target="_blank" rel="noopener">Datenschutz</a></span>
+  </div>
+  <div class="row ft-bottom">
+    <span>© <span id="y">2026</span> Breathwork Studio Hamburg, Marc Zimmermann. Zuletzt aktualisiert: <time datetime="2026-12-17">17. Dezember 2026</time></span>
+    <span class="made">Made with Love &amp; Flow by MZ Studios, <a href="https://marczimmermann.studio" target="_blank" rel="noopener">marczimmermann.studio</a></span>
   </div>
 </footer>
 
