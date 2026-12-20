@@ -172,6 +172,47 @@
       "@type": "Event",
       "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
       "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
+      "startDate": "2027-01-17T15:15:00+01:00",
+      "endDate": "2027-01-17T17:45:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "de",
+      "image": "https://tasteofbreathwork.de/bilder/og-taste-of-breathwork.jpg",
+      "location": {
+        "@type": "Place",
+        "name": "Breathwork Studio Hamburg, Alte Druckerei",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Alte Druckerei",
+          "addressLocality": "Hamburg",
+          "postalCode": "22765",
+          "addressCountry": "DE"
+        }
+      },
+      "organizer": {
+        "@id": "https://breathworkstudio-hamburg.de/#studio"
+      },
+      "performer": {
+        "@id": "https://breathworkstudio-hamburg.de/#marc"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "49",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://book.stripe.com/bJecN5anu8JU6NVgid7EQ1n",
+        "validFrom": "2026-12-01T00:00:00+01:00"
+      },
+      "audience": {
+        "@type": "PeopleAudience",
+        "audienceType": "Breathwork-Einsteiger und Anfänger ohne Vorerfahrung"
+      },
+      "keywords": "Breathwork, Breathwork Hamburg, Breathwork für Anfänger, Breathwork Einsteiger, verbundenes Atmen"
+    },
+    {
+      "@type": "Event",
+      "name": "Taste of Breathwork: Breathwork für Einsteiger in Hamburg",
+      "description": "Einsteiger-Workshop für transformatives, verbundenes Atmen in Hamburg-Ottensen. Für absolute Beginner ohne Vorerfahrung, in kleiner Gruppe, begleitet von Marc Zimmermann.",
       "startDate": "2027-02-13T15:00:00+01:00",
       "endDate": "2027-02-13T17:30:00+01:00",
       "eventStatus": "https://schema.org/EventScheduled",
@@ -3154,6 +3195,11 @@ footer .made a:hover{text-decoration-color:var(--accent)}
               <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
               <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
             </a></li>
+            <li class="fio"><a class="date" href="https://book.stripe.com/bJecN5anu8JU6NVgid7EQ1n" rel="noopener" target="_blank">
+              <span class="tp-when"><time datetime="2027-01-17T15:15">17. Januar</time><span class="m">Sonntag, 15:15 bis 17:45 Uhr</span></span>
+              <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
+              <span class="go">Platz sichern<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
+            </a></li>
             <li class="fio"><a class="date" href="https://book.stripe.com/5kQ6oHfHO2lwc8f3vr7EQ0I" rel="noopener" target="_blank">
               <span class="tp-when"><time datetime="2027-02-13T15:00">13. Februar</time><span class="m">Samstag, 15 bis 17:30 Uhr</span></span>
               <span class="tp-price"><b>49&nbsp;€</b><small>inkl. MwSt.</small></span>
@@ -3349,12 +3395,13 @@ footer .made a:hover{text-decoration-color:var(--accent)}
     var nb = document.createElement("span"); nb.className = "next"; nb.textContent = "Nächster Termin";
     var nw = firstDate.querySelector(".tp-when") || firstDate; nw.insertBefore(nb, nw.firstChild);
     var tt = firstDate.querySelector("time"), d = tt ? new Date(tt.getAttribute("datetime")) : null;
+    var hm = d ? d.getHours() + (d.getMinutes() ? ":" + ("0" + d.getMinutes()).slice(-2) : "") + " Uhr" : "";
     var sb = document.querySelector("#sticky .info b");
-    if (d && sb) sb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"short"}) + ", 15 Uhr";
+    if (d && sb) sb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"short"}) + ", " + hm;
     var mb = document.querySelector(".m-next b");
-    if (d && mb) mb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"long"}) + ", 15 Uhr";
+    if (d && mb) mb.textContent = d.toLocaleDateString("de-DE", {weekday:"short", day:"numeric", month:"long"}) + ", " + hm;
     var fm = document.querySelector(".closing .meta");
-    if (d && fm) fm.textContent = "Nächster Termin: " + d.toLocaleDateString("de-DE", {weekday:"long", day:"numeric", month:"long"}) + ", 15 Uhr";
+    if (d && fm) fm.textContent = "Nächster Termin: " + d.toLocaleDateString("de-DE", {weekday:"long", day:"numeric", month:"long"}) + ", " + hm;
   }
   else {
     /* alle Termine vorbei: nichts Veraltetes zeigen */

@@ -18,6 +18,7 @@ Einsteiger-Session für Breathwork mit Selbsterfahrung im Breathwork Studio Hamb
 |---|---|---|
 | 5. Dezember 2026 | 15 bis 17:30 Uhr | https://book.stripe.com/00weVd7bi6BM5JR5Dz7EQ0v |
 | 9. Januar 2027 | 15 bis 17:30 Uhr | https://book.stripe.com/9B614n0MUe4eegn3vr7EQ0G |
+| 17. Januar 2027 (Sonntag) | 15:15 bis 17:45 Uhr | https://book.stripe.com/bJecN5anu8JU6NVgid7EQ1n |
 | 13. Februar 2027 | 15 bis 17:30 Uhr | https://book.stripe.com/5kQ6oHfHO2lwc8f3vr7EQ0I |
 | 20. März 2027 | 15 bis 17:30 Uhr | https://book.stripe.com/8x2dR9dzGaS2fkr9TP7EQ0K |
 
