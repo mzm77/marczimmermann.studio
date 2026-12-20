@@ -3588,14 +3588,16 @@ document.querySelectorAll('a[href*="DEIN-LINK"], a[href*="wa.me/49XXX"]').forEac
   addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true}); upd();
 })();
 
-/* Vorher/Nachher: einmal von selbst umlegen, wenn der Vergleich in die Mitte scrollt */
+/* Vorher/Nachher folgt dem Scrollen: in der Mitte "nachher", wieder darüber "vorher".
+   Ein Klick gilt, bis der Vergleich das nächste Mal die Schwelle überquert. */
 (function(){
   var box = document.getElementById("flip"), sw = document.getElementById("flipT"); if (!box || !sw) return;
-  var done = false, t = false;
-  sw.addEventListener("change", function(){ done = true; });
-  function upd(){ t = false; if (done) return; var r = box.getBoundingClientRect();
-    if (r.top < innerHeight * 0.38){ sw.checked = true; done = true; } }
+  var zone = null, t = false;
+  function upd(){ t = false; var top = box.getBoundingClientRect().top, z = zone;
+    if (top < innerHeight * 0.38) z = "nach"; else if (top > innerHeight * 0.62) z = "vor";
+    if (z !== zone){ if (zone !== null || z === "nach") sw.checked = (z === "nach"); zone = z; } }
   addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true});
+  upd();
 })();
 
 /* Klicks zählen, sobald eine Statistik eingebunden ist */

@@ -32,10 +32,10 @@ rep('ctx.strokeStyle = "rgba(255,255,255," + (.55 * (1 - q)', 'ctx.strokeStyle =
 rep('ctx.fillStyle = "rgba(255,255,255," + a.toFixed(3) + ")";', 'ctx.fillStyle = "rgba(244,243,236," + (a * .7).toFixed(3) + ")";', 1)
 # Konfetti
 rep('["#7A4BC9","#B99CF0","#EE8DBE","#F6B8D3","#F3C98B","#FFFFFF","#C77BE6"]',
-    '["#E2B86B","#C8B6F2","#FFFFFF","#F0D08E","#E4DAFA","#FFFFFF","#B8924E"]', 1)
+    '["#DDB46C","#EFD39A","#FFFFFF","#C79A52","#F6E6C4","#FFFFFF","#B8924E"]', 1)
 rep('ctx.shadowColor = "rgba(122,75,201,.35)"', 'ctx.shadowColor = "rgba(226,184,107,.35)"', 1)
 
-rep('rgb(122 75 201 / calc(', 'rgb(200 182 242 / calc(', 1)
+rep('rgb(122 75 201 / calc(', 'rgb(221 180 108 / calc(', 1)
 rep('rgba(11,11,15,calc(', 'rgba(234,233,227,calc(', 2)
 # Override-Schicht vor dem letzten </style>
 i = s.rfind('</style>')

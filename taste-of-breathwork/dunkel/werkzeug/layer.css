@@ -1,51 +1,57 @@
-/* ===== Testversion dunkel: Nacht, Limette nur für Buttons, Gold für Licht, Flieder für Akzente ===== */
-:root{--night:#131116;--surface:#1B1920;--raised:#23202A;--lime:#F2FF93;--on-lime:#17160F;--gold:#E2B86B;--gold-l:#F0D08E;--lilac:#C8B6F2;--mark:rgba(200,182,242,.12);--cta:#F2FF93;--cta-h:#FBFFE0}
-html{background:var(--night)}
-body{background:var(--night)}
-::selection{background:var(--lilac);color:var(--night)}
-/* Logo ist dunkel gezeichnet: auf Nacht hell stellen */
+/* ===== Testversion dunkel: Nacht, Gold als Akzent, Limette nur für Buttons ===== */
+:root{--night:#131116;--lime:#F2FF93;--on-lime:#17160F;--gold:#DDB46C;--gold-l:#EFD39A;--gold-d:#B8924E;--mark:rgba(255,255,255,.06);--cta:#F2FF93;--cta-h:#FBFFE0}
+html,body{background:var(--night)}
+::selection{background:var(--gold);color:var(--night)}
 .logo img{filter:invert(1) brightness(1.05)}
 
-/* Buttons: einzige Stelle in Limette, Schrift dunkel */
-.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn{background:var(--lime)!important;border-color:var(--lime)!important}
-.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn,
-.pill:not(.ghost-pill) span,.offer .tp-list .go span,.sd-go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
+/* --- Buttons: die einzige Stelle in Limette --- */
+.pill:not(.ghost-pill),.offer .tp-list .go,.sd-go,.g4-btn,html body .m-foot .pill:not(.ghost-pill){background:var(--lime)!important;border-color:var(--lime)!important;box-shadow:0 14px 30px -14px rgba(0,0,0,.7)!important}
+.pill:not(.ghost-pill),.pill:not(.ghost-pill) span,.offer .tp-list .go,.offer .tp-list .go span,.offer .tp-list .date.first .go,.offer .tp-list .date.first .go span,.sd-go,.sd-go span,.g4-btn,html body .m-foot .pill:not(.ghost-pill){color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
 .pill:not(.ghost-pill) svg,.offer .tp-list .go svg,.sd-go svg{stroke:currentColor}
-.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go{box-shadow:0 14px 30px -14px rgba(0,0,0,.7)!important}
-@media (hover:hover){.pill:not(.ghost-pill):hover,.offer .tp-list .date:hover .go,.g4-btn:hover,.sheet-date:hover .sd-go{background:var(--cta-h)!important;border-color:var(--cta-h)!important}}
-html body .m-foot .pill:not(.ghost-pill){background:var(--lime)!important;border-color:var(--lime)!important;color:var(--on-lime)!important}
-/* Termine: nur der nächste Termin voll, die übrigen als feine Kontur */
+/* spätere Termine: feine Kontur, voll erst beim Zeigen */
 html body .offer .tp-list .date:not(.first) .go,html body .sheet-list li:not(:first-child) .sd-go{background:transparent!important;border:1px solid rgba(242,255,147,.55)!important;box-shadow:none!important}
-html body .offer .tp-list .date:not(.first) .go,html body .offer .tp-list .date:not(.first) .go span,
-html body .sheet-list li:not(:first-child) .sd-go,html body .sheet-list li:not(:first-child) .sd-go span{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)}
+html body .offer .tp-list .date:not(.first) .go,html body .offer .tp-list .date:not(.first) .go span,html body .sheet-list li:not(:first-child) .sd-go,html body .sheet-list li:not(:first-child) .sd-go span{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)}
 @media (hover:hover){
-  html body .offer .tp-list .date:not(.first):hover .go{background:var(--lime)!important;border-color:var(--lime)!important}
-  html body .offer .tp-list .date:not(.first):hover .go,html body .offer .tp-list .date:not(.first):hover .go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
+  .pill:not(.ghost-pill):hover,.g4-btn:hover,html body .offer .tp-list .date:hover .go,html body .sheet-list .sheet-date:hover .sd-go{background:var(--cta-h)!important;border-color:var(--cta-h)!important}
+  html body .offer .tp-list .date:hover .go,html body .offer .tp-list .date:hover .go span,html body .sheet-list .sheet-date:hover .sd-go,html body .sheet-list .sheet-date:hover .sd-go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
 }
-/* Atem-Knopf: hell mit dunkler Schrift */
-.atem-btn,.atem-btn .go{color:var(--night)!important}
+.atem-btn{background:rgba(19,17,22,.6)!important;border:1px solid rgba(221,180,108,.6)!important;color:var(--gold-l)!important;backdrop-filter:blur(4px)}
+.atem-btn span{color:inherit!important}
+@media (hover:hover){.atem-btn:hover{border-color:var(--gold)!important;color:#fff!important}}
 
-/* Mitfahrende Linie in warmem Gold */
-#bgl stop:nth-child(1){stop-color:#B8924E}#bgl stop:nth-child(2){stop-color:#E2B86B}#bgl stop:nth-child(3){stop-color:#C9A05A}
-html body .bgglow .g1{stroke:#F0D08E}html body .bgglow .g2,html body .bgglow .g3{stroke:#E2B86B}html body .bgglow .g4{stroke:#F5DCA4}
-/* Atemkreis: warmer Lichtring */
-html body .atem-orb .a1{background:radial-gradient(circle at 50% 50%,#141217 0%,#1B1820 44%,rgba(226,184,107,.2) 58%,rgba(226,184,107,.85) 70%,rgba(226,184,107,.45) 82%,rgba(226,184,107,.06) 100%)!important;box-shadow:0 0 0 1px rgba(226,184,107,.18),0 0 70px 6px rgba(226,184,107,.12)!important}
-.mg-glints i{background:#FFF3D6}
-
-/* Häkchen und Vorteile in Flieder */
-.ic.ok circle{fill:var(--lilac)}.ic.ok path{stroke:var(--night)}
-.cmp .hd.good{background:rgba(200,182,242,.1);color:var(--lilac)}
-.cmp td:last-child{background:rgba(200,182,242,.03)}
+/* --- Gold: Linie, Akzente, Häkchen --- */
+#bgl stop:nth-child(1){stop-color:var(--gold-d)}#bgl stop:nth-child(2){stop-color:var(--gold)}#bgl stop:nth-child(3){stop-color:#C9A05A}
+html body .bgglow .g1{stroke:var(--gold-l)}html body .bgglow .g2,html body .bgglow .g3{stroke:var(--gold)}html body .bgglow .g4{stroke:#F5DCA4}
+.ic.ok circle{fill:var(--gold)}.ic.ok path{stroke:var(--night)}
+.cmp .hd.good{background:rgba(221,180,108,.1);color:var(--gold)}
 .ic.x path{stroke:#E58C84}
 .flip-rows .fv .tx{color:#D9D7D0}
-/* Markierungen: Fliederschimmer, Schrift in Flieder */
-.hero h1 .h1p .serif{color:var(--lilac)!important;-webkit-text-fill-color:var(--lilac)!important}
-.qa-a .accg.on .w.lit{color:var(--lilac)!important}
-.glow-stmt .words span.mk.lit{color:var(--lilac)}
-.magic.done .mg-mark,.magic.done .mg-mark .w{color:var(--lilac)!important}
+.hero h1 .h1p .serif{background:none!important;padding:0!important;color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important}
+.qa-a .accg.on .w.lit,.magic.done .mg-mark,.magic.done .mg-mark .w{color:var(--gold)!important}
+.glow-stmt .words span.mk.lit{color:var(--gold)}
+.mg-glints i{background:#FFF3D6}
 
-/* Leuchtflächen leise und warm */
-html body .glow-stmt:before{background:radial-gradient(closest-side,rgba(30,27,35,.6),rgba(226,184,107,.06) 58%,transparent)!important}
-html body .mg-aura{background:radial-gradient(circle closest-side,rgba(19,17,22,.96) 0%,rgba(27,24,31,.8) 38%,rgba(200,182,242,.12) 60%,rgba(226,184,107,.05) 80%,rgba(226,184,107,0) 100%)!important}
+/* --- Atemkreis: feine Goldlinien statt Leuchtring --- */
+html body .atem-orb{filter:none!important}
+html body .atem-orb .a1{background:radial-gradient(circle closest-side,rgba(221,180,108,.07),rgba(221,180,108,.02) 72%,transparent)!important;border:1px solid rgba(221,180,108,.7);box-shadow:none!important}
+html body .atem-orb .a3{inset:-6%!important;background:none!important;filter:none!important;border:1px solid rgba(221,180,108,.22);animation:none!important}
+html body .atem-orb .a2{background:radial-gradient(circle closest-side,rgba(239,211,154,.26),rgba(221,180,108,.1) 62%,rgba(221,180,108,0))!important}
+html body .atem-orb:before,html body .atem-orb:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+html body .atem-orb:before{inset:-12%;border:1px solid rgba(221,180,108,.1)}
+html body .atem-orb:after{inset:9%;border:1px dashed rgba(221,180,108,.18)}
+html body .atem-rings .r-hold{stroke:var(--gold-l)}
+
+/* --- Leuchtflächen leise und warm --- */
+html body .glow-stmt:before{background:radial-gradient(closest-side,rgba(30,27,35,.6),rgba(221,180,108,.06) 58%,transparent)!important}
+html body .mg-aura{background:radial-gradient(circle closest-side,rgba(19,17,22,.96) 0%,rgba(27,24,31,.8) 38%,rgba(221,180,108,.1) 60%,rgba(221,180,108,.04) 80%,rgba(221,180,108,0) 100%)!important}
 .magic .mg-pin{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%)}
 html body .o1{background:radial-gradient(circle at 35% 35%,#241F2B,#1D1A23 45%,rgba(29,26,35,0) 72%)!important}
+
+/* --- Einstieg: Überschrift oben links, die Wendung versetzt darunter rechts --- */
+.es-not s{color:rgba(234,233,227,calc(.85 - var(--sp) * .38))!important;background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 56%/calc(var(--sp) * 100%) 1.5px!important}
+@media (min-width:900px){
+  .es-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;column-gap:clamp(20px,2.4vw,40px)!important;row-gap:0!important}
+  main .es-h{grid-column:1 / span 8;max-width:15ch}
+  .es-body{grid-column:6 / -1;border-top:0!important;padding-top:0!important;margin-top:clamp(28px,3.4vw,56px)}
+  .es-lead{max-width:52ch}
+}

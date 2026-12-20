@@ -34,8 +34,8 @@ def oklch2rgb(L, C, h):
     return l2s(r), l2s(g), l2s(b)
 
 LIME = rgb2oklch(0xF2, 0xFF, 0x93)          # nur Buttons
-ACC = rgb2oklch(0xC8, 0xB6, 0xF2)           # Flieder: zweiter Akzent
-ACC_L = rgb2oklch(0xE4, 0xDA, 0xFA)         # helles Flieder
+ACC = rgb2oklch(0xDD, 0xB4, 0x6C)           # Gold: zweiter Akzent
+ACC_L = rgb2oklch(0xEF, 0xD3, 0x9A)         # helles Gold
 BG_H, BG_C = 300, 0.012                     # Nacht mit Hauch Pflaume
 FG_H, FG_C = 100, 0.008                     # warmes Off-White
 
