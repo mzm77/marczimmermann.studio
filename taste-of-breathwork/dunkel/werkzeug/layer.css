@@ -1,0 +1,49 @@
+/* ===== Testversion dunkel: Nacht + Limette #F2FF93 ===== */
+:root{--night:#131116;--surface:#1B1920;--raised:#23202A;--lime:#F2FF93;--on-lime:#17160F;--mark:rgba(242,255,147,.14)}
+html{background:var(--night)}
+body{background:var(--night)}
+::selection{background:var(--lime);color:var(--on-lime)}
+/* Logo ist dunkel gezeichnet: auf Nacht hell stellen */
+.logo img{filter:invert(1) brightness(1.05)}
+/* Schrift auf Limette immer dunkel */
+:root{--cta-h:#FBFFE0}
+.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn,
+.pill:not(.ghost-pill) span,.offer .tp-list .go span,.sd-go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
+.pill:not(.ghost-pill) svg,.offer .tp-list .go svg,.sd-go svg{stroke:currentColor}
+.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go{box-shadow:0 14px 30px -14px rgba(0,0,0,.7)!important}
+/* Atem-Knopf: hell mit dunkler Schrift */
+.atem-btn,.atem-btn .go{color:var(--night)!important}
+/* Häkchen und Vorteile: Limette statt Grün */
+.ic.ok circle{fill:var(--lime)}.ic.ok path{stroke:var(--on-lime)}
+.cmp .hd.good{background:rgba(242,255,147,.1);color:var(--lime)}
+.cmp td:last-child{background:rgba(242,255,147,.03)}
+/* Rot zurückhaltender */
+.ic.x path{stroke:#E58C84}
+.flip-rows .fv .tx{color:#D9D7D0}
+/* Markierungen: zarter Limettenschimmer, Schrift in Limette */
+:root{--mark:rgba(255,255,255,.075)}
+.hero h1 .h1p .serif{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)!important}
+.qa-a .accg.on .w.lit{color:var(--lime)!important}
+.glow-stmt .words span.mk.lit{color:var(--lime)}
+.magic.done .mg-mark,.magic.done .mg-mark .w{color:var(--lime)!important}
+/* Atemkreis: Lichtring statt Vollfläche */
+html body .atem-orb .a1{background:radial-gradient(circle at 50% 50%,#141217 0%,#1B1820 44%,rgba(242,255,147,.22) 58%,rgba(242,255,147,.85) 70%,rgba(242,255,147,.5) 82%,rgba(242,255,147,.08) 100%)!important;box-shadow:0 0 0 1px rgba(242,255,147,.18),0 0 70px 6px rgba(242,255,147,.14)!important}
+/* Leuchtflächen leiser, damit nichts olivgrün wirkt */
+html body .glow-stmt:before{background:radial-gradient(closest-side,rgba(30,27,35,.6),rgba(250,248,232,.06) 58%,transparent)!important}
+html body .mg-aura{background:radial-gradient(circle closest-side,rgba(19,17,22,.96) 0%,rgba(27,24,31,.8) 38%,rgba(250,248,232,.11) 60%,rgba(242,255,147,.05) 80%,rgba(242,255,147,0) 100%)!important}
+.magic .mg-pin{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%)}
+.mg-glints i{background:#FBFFE6}
+/* Hintergrund-Lichter: Pflaume statt Braun */
+html body .o1{background:radial-gradient(circle at 35% 35%,#241F2B,#1D1A23 45%,rgba(29,26,35,0) 72%)!important}
+/* Termine: nur der nächste Termin voll in Limette, die übrigen als feine Kontur */
+html body .offer .tp-list .date:not(.first) .go{background:transparent!important;border:1px solid rgba(242,255,147,.55)!important;box-shadow:none!important}
+html body .offer .tp-list .date:not(.first) .go,html body .offer .tp-list .date:not(.first) .go span{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)}
+@media (hover:hover){
+  html body .offer .tp-list .date:not(.first):hover .go{background:var(--lime)!important;border-color:var(--lime)!important}
+  html body .offer .tp-list .date:not(.first):hover .go,html body .offer .tp-list .date:not(.first):hover .go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
+}
+/* Menü: Hauptknopf in Limette */
+html body .m-foot .pill:not(.ghost-pill){background:var(--lime)!important;border-color:var(--lime)!important;color:var(--on-lime)!important}
+/* Terminauswahl im Sheet: gleiche Rangfolge wie in der Liste */
+html body .sheet-list li:not(:first-child) .sd-go{background:transparent!important;border:1px solid rgba(242,255,147,.55)!important}
+html body .sheet-list li:not(:first-child) .sd-go,html body .sheet-list li:not(:first-child) .sd-go span{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)}
