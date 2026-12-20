@@ -33,7 +33,9 @@ def oklch2rgb(L, C, h):
     b = -0.0041960863*l - 0.7034186147*m + 1.7076147010*s
     return l2s(r), l2s(g), l2s(b)
 
-LIME = rgb2oklch(0xF2, 0xFF, 0x93)          # ~ L .97 C .14 h 115
+LIME = rgb2oklch(0xF2, 0xFF, 0x93)          # nur Buttons
+ACC = rgb2oklch(0xC8, 0xB6, 0xF2)           # Flieder: zweiter Akzent
+ACC_L = rgb2oklch(0xE4, 0xDA, 0xFA)         # helles Flieder
 BG_H, BG_C = 300, 0.012                     # Nacht mit Hauch Pflaume
 FG_H, FG_C = 100, 0.008                     # warmes Off-White
 
@@ -44,7 +46,7 @@ def bg(L, C, h, a):
     if violetish(C, h):
         if L > 0.8:   # Pastell-Lavendel/Rosa -> dunkle Fläche
             return (0.18 + (1 - L) * 0.5, 0.02, 305), a
-        return LIME, (a if a >= 0.999 else a * 0.75)   # kräftiges Violett -> Limette
+        return ACC, (a if a >= 0.999 else a * 0.75)   # kräftiges Violett -> Limette
     if C >= 0.035:   # andere Farbtöne: Mint, Pfirsich, Rot
         if L > 0.8:
             return (0.18 + (1 - L) * 0.5, 0.016, h), a
@@ -60,7 +62,7 @@ def bg(L, C, h, a):
 
 def fg(L, C, h, a):
     if violetish(C, h):
-        return (LIME if L <= 0.75 else (0.95, 0.09, LIME[2])), a
+        return (ACC if L <= 0.75 else ACC_L), a
     if C >= 0.035:
         return (L, C, h), a
     if L < 0.6:
@@ -70,7 +72,7 @@ def fg(L, C, h, a):
 
 def line(L, C, h, a):
     if violetish(C, h):
-        return LIME, a * 0.8
+        return ACC, a * 0.8
     if C < 0.035 and L < 0.6:
         return (0.93, FG_C, FG_H), a
     if C < 0.035 and L >= 0.6 and a >= 0.5:   # helle Linie auf hellem Grund -> dunkle Linie
@@ -128,6 +130,7 @@ def rule_for(prop, val):
     p = prop.strip().lower()
     if p in FG_VARS: return fg
     if p == '--line': return line
+    if p in ('--cta', '--cta-h'): return lambda L, C, h, a: (LIME, a)
     if p in BG_VARS: return bg
     if p.startswith('--'):
         return bg if 'gradient' in val else fg
