@@ -1,6 +1,8 @@
-"""Erzeugt die dunkle Testvariante (Akzent #F2FF93) aus taste-of-breathwork/index.html.
+"""Erzeugt die dunkle Testvariante aus taste-of-breathwork/index.html (Gold als Akzent, Limette nur für Buttons).
 Farben werden je nach CSS-Eigenschaft umgerechnet (Hintergrund, Vordergrund, Linie)."""
-import re, math, sys
+import re, math, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from palette import LIME as _LIME, LIME_H as _LIME_H, ON_LIME as _ON, GOLD as _GOLD, GOLD_L as _GOLD_L
 
 SRC, DST = sys.argv[1], sys.argv[2]
 
@@ -33,9 +35,11 @@ def oklch2rgb(L, C, h):
     b = -0.0041960863*l - 0.7034186147*m + 1.7076147010*s
     return l2s(r), l2s(g), l2s(b)
 
-LIME = rgb2oklch(0xF2, 0xFF, 0x93)          # nur Buttons
-ACC = rgb2oklch(0xDD, 0xB4, 0x6C)           # Gold: zweiter Akzent
-ACC_L = rgb2oklch(0xEF, 0xD3, 0x9A)         # helles Gold
+LIME = rgb2oklch(*_LIME)        # nur Buttons
+LIME_H = rgb2oklch(*_LIME_H)
+ON_LIME = rgb2oklch(*_ON)
+ACC = rgb2oklch(*_GOLD)         # Gold: Akzent
+ACC_L = rgb2oklch(*_GOLD_L)     # helles Gold
 BG_H, BG_C = 300, 0.012                     # Nacht mit Hauch Pflaume
 FG_H, FG_C = 100, 0.008                     # warmes Off-White
 
@@ -46,7 +50,7 @@ def bg(L, C, h, a):
     if violetish(C, h):
         if L > 0.8:   # Pastell-Lavendel/Rosa -> dunkle Fläche
             return (0.18 + (1 - L) * 0.5, 0.02, 305), a
-        return ACC, (a if a >= 0.999 else a * 0.75)   # kräftiges Violett -> Limette
+        return ACC, (a if a >= 0.999 else a * 0.75)   # kräftiges Violett -> Gold
     if C >= 0.035:   # andere Farbtöne: Mint, Pfirsich, Rot
         if L > 0.8:
             return (0.18 + (1 - L) * 0.5, 0.016, h), a
@@ -124,13 +128,14 @@ FG_PROPS = {'color', 'fill', 'stroke', 'caret-color', '-webkit-text-fill-color',
             'text-decoration', 'stop-color', 'accent-color', '-webkit-text-stroke', '-webkit-text-stroke-color', 'text-shadow'}
 LINE_PROPS = ('border', 'outline', 'column-rule')
 FG_VARS = {'--ink', '--text', '--muted', '--accent', '--from', '--to'}
-BG_VARS = {'--dawn', '--rose', '--mint', '--lav', '--soft', '--mark', '--cta', '--cta-h'}
+BG_VARS = {'--dawn', '--rose', '--mint', '--lav', '--soft', '--mark'}
 
 def rule_for(prop, val):
     p = prop.strip().lower()
     if p in FG_VARS: return fg
     if p == '--line': return line
-    if p in ('--cta', '--cta-h'): return lambda L, C, h, a: (LIME, a)
+    fixed = {'--cta': LIME, '--cta-h': LIME_H, '--on-cta': ON_LIME}
+    if p in fixed: return lambda L, C, h, a, v=fixed[p]: (v, a)
     if p in BG_VARS: return bg
     if p.startswith('--'):
         return bg if 'gradient' in val else fg

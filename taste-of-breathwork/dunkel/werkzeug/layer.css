@@ -1,57 +1,41 @@
-/* ===== Testversion dunkel: Nacht, Gold als Akzent, Limette nur für Buttons ===== */
-:root{--night:#131116;--lime:#F2FF93;--on-lime:#17160F;--gold:#DDB46C;--gold-l:#EFD39A;--gold-d:#B8924E;--mark:rgba(255,255,255,.06);--cta:#F2FF93;--cta-h:#FBFFE0}
+/* ===== Testversion dunkel: Nacht, Gold als Akzent, Limette nur für Hauptbuttons =====
+   Farbwerte kommen aus palette.py (post.py schreibt sie als :root-Variablen davor). */
 html,body{background:var(--night)}
 ::selection{background:var(--gold);color:var(--night)}
 .logo img{filter:invert(1) brightness(1.05)}
 
-/* --- Buttons: die einzige Stelle in Limette --- */
-.pill:not(.ghost-pill),.offer .tp-list .go,.sd-go,.g4-btn,html body .m-foot .pill:not(.ghost-pill){background:var(--lime)!important;border-color:var(--lime)!important;box-shadow:0 14px 30px -14px rgba(0,0,0,.7)!important}
-.pill:not(.ghost-pill),.pill:not(.ghost-pill) span,.offer .tp-list .go,.offer .tp-list .go span,.offer .tp-list .date.first .go,.offer .tp-list .date.first .go span,.sd-go,.sd-go span,.g4-btn,html body .m-foot .pill:not(.ghost-pill){color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
-.pill:not(.ghost-pill) svg,.offer .tp-list .go svg,.sd-go svg{stroke:currentColor}
-/* spätere Termine: feine Kontur, voll erst beim Zeigen */
-html body .offer .tp-list .date:not(.first) .go,html body .sheet-list li:not(:first-child) .sd-go{background:transparent!important;border:1px solid rgba(242,255,147,.55)!important;box-shadow:none!important}
-html body .offer .tp-list .date:not(.first) .go,html body .offer .tp-list .date:not(.first) .go span,html body .sheet-list li:not(:first-child) .sd-go,html body .sheet-list li:not(:first-child) .sd-go span{color:var(--lime)!important;-webkit-text-fill-color:var(--lime)}
-@media (hover:hover){
-  .pill:not(.ghost-pill):hover,.g4-btn:hover,html body .offer .tp-list .date:hover .go,html body .sheet-list .sheet-date:hover .sd-go{background:var(--cta-h)!important;border-color:var(--cta-h)!important}
-  html body .offer .tp-list .date:hover .go,html body .offer .tp-list .date:hover .go span,html body .sheet-list .sheet-date:hover .sd-go,html body .sheet-list .sheet-date:hover .sd-go span{color:var(--on-lime)!important;-webkit-text-fill-color:var(--on-lime)}
-}
-.atem-btn{background:rgba(19,17,22,.6)!important;border:1px solid rgba(221,180,108,.6)!important;color:var(--gold-l)!important;backdrop-filter:blur(4px)}
-.atem-btn span{color:inherit!important}
-@media (hover:hover){.atem-btn:hover{border-color:var(--gold)!important;color:#fff!important}}
+/* --- Hauptbuttons: Limette (Farben kommen über --cta/--on-cta aus darkify) --- */
+.menu .m-foot .pill:not(.ghost-pill){background:var(--lime)!important;border-color:var(--lime)!important;color:var(--on-lime)!important}
+
+/* --- Zweitbuttons: weiße Kontur auf Schwarz --- */
+.offer .tp-list .date:not(.first):not(:hover) .go,.sheet-list li:not(:first-child) .sheet-date:not(:hover) .sd-go,
+.atem-btn{background:transparent!important;border:1px solid rgba(255,255,255,.7)!important;color:#fff!important;box-shadow:none!important}
+@media (hover:hover){.atem-btn:hover{border-color:#fff!important}}
 
 /* --- Gold: Linie, Akzente, Häkchen --- */
-#bgl stop:nth-child(1){stop-color:var(--gold-d)}#bgl stop:nth-child(2){stop-color:var(--gold)}#bgl stop:nth-child(3){stop-color:#C9A05A}
-html body .bgglow .g1{stroke:var(--gold-l)}html body .bgglow .g2,html body .bgglow .g3{stroke:var(--gold)}html body .bgglow .g4{stroke:#F5DCA4}
+.bgglow .g4{stroke:var(--gold-l)}
 .ic.ok circle{fill:var(--gold)}.ic.ok path{stroke:var(--night)}
-.cmp .hd.good{background:rgba(221,180,108,.1);color:var(--gold)}
+.cmp .hd.good{background:rgb(var(--gold-rgb) / .1);color:var(--gold)}
 .ic.x path{stroke:#E58C84}
 .flip-rows .fv .tx{color:#D9D7D0}
+.flip,.flip:has(.flip-in:checked){box-shadow:none!important}
 .hero h1 .h1p .serif{background:none!important;padding:0!important;color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important}
 .qa-a .accg.on .w.lit,.magic.done .mg-mark,.magic.done .mg-mark .w{color:var(--gold)!important}
 .glow-stmt .words span.mk.lit{color:var(--gold)}
+:root{--mark:rgba(255,255,255,.06)}
 .mg-glints i{background:#FFF3D6}
 
-/* --- Atemkreis: feine Goldlinien statt Leuchtring --- */
-html body .atem-orb{filter:none!important}
-html body .atem-orb .a1{background:radial-gradient(circle closest-side,rgba(221,180,108,.07),rgba(221,180,108,.02) 72%,transparent)!important;border:1px solid rgba(221,180,108,.7);box-shadow:none!important}
-html body .atem-orb .a3{inset:-6%!important;background:none!important;filter:none!important;border:1px solid rgba(221,180,108,.22);animation:none!important}
-html body .atem-orb .a2{background:radial-gradient(circle closest-side,rgba(239,211,154,.26),rgba(221,180,108,.1) 62%,rgba(221,180,108,0))!important}
-html body .atem-orb:before,html body .atem-orb:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
-html body .atem-orb:before{inset:-12%;border:1px solid rgba(221,180,108,.1)}
-html body .atem-orb:after{inset:9%;border:1px dashed rgba(221,180,108,.18)}
-html body .atem-rings .r-hold{stroke:var(--gold-l)}
+/* --- Atemkreis: eine Kontur, beim Atmen füllt sie sich ganz, wird gehalten und leert sich --- */
+.atem-orb .a1{background:none!important;border:1.5px solid rgb(var(--gold-rgb) / .8);box-shadow:none!important}
+.atem-orb .a2{inset:0!important;background:radial-gradient(circle closest-side,rgb(var(--gold-rgb) / .42),rgb(var(--gold-rgb) / .3) 82%,rgb(var(--gold-rgb) / .5) 100%)!important}
+.atem-orb .a3,.atem-orb .a4,.atem-rings{display:none!important}
 
 /* --- Leuchtflächen leise und warm --- */
-html body .glow-stmt:before{background:radial-gradient(closest-side,rgba(30,27,35,.6),rgba(221,180,108,.06) 58%,transparent)!important}
-html body .mg-aura{background:radial-gradient(circle closest-side,rgba(19,17,22,.96) 0%,rgba(27,24,31,.8) 38%,rgba(221,180,108,.1) 60%,rgba(221,180,108,.04) 80%,rgba(221,180,108,0) 100%)!important}
+.glow-stmt:before{background:radial-gradient(closest-side,rgb(var(--night-rgb) / .6),rgb(var(--gold-rgb) / .06) 58%,transparent)!important}
+.mg-aura{background:radial-gradient(circle closest-side,rgb(var(--night-rgb) / .96) 0%,rgb(var(--night-rgb) / .8) 38%,rgb(var(--gold-rgb) / .1) 60%,rgb(var(--gold-rgb) / .04) 80%,transparent 100%)!important}
 .magic .mg-pin{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 10%,#000 80%,transparent 100%)}
-html body .o1{background:radial-gradient(circle at 35% 35%,#241F2B,#1D1A23 45%,rgba(29,26,35,0) 72%)!important}
+.orbs .o1{background:radial-gradient(circle at 35% 35%,#241F2B,#1D1A23 45%,transparent 72%)!important}
 
-/* --- Einstieg: Überschrift oben links, die Wendung versetzt darunter rechts --- */
-.es-not s{color:rgba(234,233,227,calc(.85 - var(--sp) * .38))!important;background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 56%/calc(var(--sp) * 100%) 1.5px!important}
-@media (min-width:900px){
-  .es-grid{grid-template-columns:repeat(12,minmax(0,1fr))!important;column-gap:clamp(20px,2.4vw,40px)!important;row-gap:0!important}
-  main .es-h{grid-column:1 / span 8;max-width:15ch}
-  .es-body{grid-column:6 / -1;border-top:0!important;padding-top:0!important;margin-top:clamp(28px,3.4vw,56px)}
-  .es-lead{max-width:52ch}
-}
+/* --- Einstieg: dünne Goldlinie zum Durchstreichen --- */
+.es-not s{color:rgba(234,233,227,calc(.85 - var(--sp) * .38));background-size:calc(var(--sp) * 100%) 1.5px;background-position:0 56%}
+.atem-say small{color:#F6EBD6!important}.atem-say .ico{stroke:#F6EBD6}

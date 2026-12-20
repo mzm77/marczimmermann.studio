@@ -2737,7 +2737,7 @@ main > .chapter > .blk.bridge + .blk{margin-top:calc(var(--gap) + 100px)!importa
 /* ===== Runde 82: ein System für Typo, Flächen, Farben und Buttons ===== */
 :root{
   --rad:36px;--rad-s:24px;
-  --cta:#7A4BC9;--cta-h:#6B3EBA;
+  --cta:#7A4BC9;--cta-h:#6B3EBA;--on-cta:#fff;
   --note:16px;--micro:13px;
 }
 @media (max-width:1023px){:root{--rad:32px;--rad-s:22px;--h1:44px;--mega:52px;--disp:36px;--stmt:30px;--h2:28px;--h3:19px;--lead:17px;--note:15px}}
@@ -2754,7 +2754,7 @@ main p.fio:not(.eyebrow):not(.note):not(.meta):not(.bring):not(.tp-sub),.flip-ro
 .fio.note,.fio.meta,.fio.bring,.flip-hint,.g4-note,.sheet-note,.cc-why li,.hchecks li,.offer .tp-when .m,.final .meta{font-size:var(--note)!important;line-height:1.5!important}
 main small,.offer .pay li,.vid .vt small,.offer .tp-price small{font-size:var(--micro)!important}
 .atem-say small{font-size:clamp(13px,1vw,15px)!important}
-.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn{background:var(--cta)!important;border:1px solid var(--cta)!important;color:#fff!important;font-family:G,system-ui,sans-serif!important;font-size:16px!important;font-weight:600!important;line-height:1!important;box-shadow:none!important}
+.pill:not(.ghost-pill),.offer .tp-list .go,.offer .tp-list .date.first .go,.sd-go,.g4-btn{background:var(--cta)!important;border:1px solid var(--cta)!important;color:var(--on-cta)!important;font-family:G,system-ui,sans-serif!important;font-size:16px!important;font-weight:600!important;line-height:1!important;box-shadow:none!important}
 .pill,.offer .tp-list .go,.g4-btn{min-height:54px!important}
 .sd-go{min-height:48px}
 .sticky .pill{min-height:46px!important}
@@ -2855,6 +2855,13 @@ main .es-h{margin:0;font-family:MW,Georgia,serif;font-weight:300;font-size:var(-
 .es-yes{color:var(--ink)}
 .es-yes b{font-family:MWB,MW,Georgia,serif;font-weight:700;color:var(--accent)}
 .es-lead{margin:clamp(24px,2.6vw,36px) 0 0;max-width:46ch;font-size:var(--lead);line-height:1.6;color:var(--text)}
+/* Desktop: Überschrift oben links, die Wendung versetzt darunter rechts */
+@media (min-width:900px){
+  .es-grid{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(20px,2.4vw,40px);row-gap:0}
+  main .es-h{grid-column:1 / span 8;max-width:15ch}
+  .es-body{grid-column:6 / -1;border-top:0;padding-top:0;margin-top:clamp(28px,3.4vw,56px)}
+  .es-lead{max-width:52ch}
+}
 
 .closing{padding:0 var(--side);margin-bottom:clamp(24px,4vw,48px)}
 .cl-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(320px,.9fr);gap:clamp(36px,6vw,112px);align-items:center;max-width:1240px;margin:0 auto;padding-top:clamp(40px,5vw,72px);border-top:1px solid var(--line)}
@@ -2876,7 +2883,7 @@ main .closing h2{margin:0;font-family:MW,Georgia,serif;font-weight:300;font-size
 .closing .price{margin:0;display:flex;align-items:baseline;gap:8px}
 .closing .price b{font-family:G,system-ui,sans-serif;font-weight:400;font-size:clamp(40px,3.4vw,54px);line-height:1;letter-spacing:-.03em;color:var(--ink)}
 .closing .price span{font-size:var(--note);color:var(--muted);line-height:1.3;white-space:nowrap}
-.closing .pill{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff}
+.closing .pill{background:var(--cta)!important;border-color:var(--cta)!important;color:var(--on-cta)}
 
 @media (max-width:900px){
   .es-grid,.cl-grid{grid-template-columns:1fr}
@@ -3592,10 +3599,10 @@ document.querySelectorAll('a[href*="DEIN-LINK"], a[href*="wa.me/49XXX"]').forEac
    Ein Klick gilt, bis der Vergleich das nächste Mal die Schwelle überquert. */
 (function(){
   var box = document.getElementById("flip"), sw = document.getElementById("flipT"); if (!box || !sw) return;
-  var zone = null, t = false;
-  function upd(){ t = false; var top = box.getBoundingClientRect().top, z = zone;
-    if (top < innerHeight * 0.38) z = "nach"; else if (top > innerHeight * 0.62) z = "vor";
-    if (z !== zone){ if (zone !== null || z === "nach") sw.checked = (z === "nach"); zone = z; } }
+  var after = null, t = false;
+  function upd(){ t = false; var top = box.getBoundingClientRect().top;
+    var a = top < innerHeight * .38 ? true : top > innerHeight * .62 ? false : after;
+    if (a !== after) sw.checked = after = a; }
   addEventListener("scroll", function(){ if (!t){ t = true; requestAnimationFrame(upd); } }, {passive:true});
   upd();
 })();
